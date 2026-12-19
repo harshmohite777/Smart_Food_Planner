@@ -290,7 +290,7 @@ const Sidebar = ({ isOpen = false, onClose }) => {
         </div>
         <div>
           <div style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--forest-900)' }}>
-            NourishLink ZeroWaste
+            MealMitra ZeroWaste
           </div>
           <div style={{ fontSize: '0.68rem', color: 'var(--text-muted)' }}>
             Community Rescue Network

@@ -11,16 +11,16 @@ const FAQPage = () => {
       icon: '🚀',
       items: [
         {
-          q: 'How do I register on NourishLink?',
+          q: 'How do I register on MealMitra?',
           a: 'Click "Register" in the navigation bar. Choose your role (Donor, NGO/Receiver, or Volunteer), fill in your details, and create your account. You can start using the platform immediately after registration.',
         },
         {
           q: 'What roles are available on the platform?',
-          a: 'NourishLink supports four roles: Donor (individuals or organizations donating surplus food), NGO/Receiver (organizations collecting food for distribution), Volunteer/Pickup Partner (individuals helping with food pickup and delivery), and Admin (platform administrators).',
+          a: 'MealMitra supports four roles: Donor (individuals or organizations donating surplus food), NGO/Receiver (organizations collecting food for distribution), Volunteer/Pickup Partner (individuals helping with food pickup and delivery), and Admin (platform administrators).',
         },
         {
-          q: 'Is there a cost to use NourishLink?',
-          a: 'No, NourishLink is completely free for all users. Our mission is to reduce food waste and fight hunger, so there are no charges for listing donations, requesting food, or volunteering.',
+          q: 'Is there a cost to use MealMitra?',
+          a: 'No, MealMitra is completely free for all users. Our mission is to reduce food waste and fight hunger, so there are no charges for listing donations, requesting food, or volunteering.',
         },
         {
           q: 'Can I use the platform anonymously?',
@@ -94,7 +94,7 @@ const FAQPage = () => {
         },
         {
           q: 'Is donated food inspected?',
-          a: 'NourishLink is a technology platform that connects donors and receivers. We do not inspect food directly. Receivers are encouraged to verify food quality upon collection. Donors must ensure food is safe for consumption at the time of listing.',
+          a: 'MealMitra is a technology platform that connects donors and receivers. We do not inspect food directly. Receivers are encouraged to verify food quality upon collection. Donors must ensure food is safe for consumption at the time of listing.',
         },
       ],
     },
@@ -116,7 +116,7 @@ const FAQPage = () => {
         },
         {
           q: 'Can I delete my account?',
-          a: 'Yes, contact support at support@nourishlink.org to request account deletion. Your personal data will be removed within 30 days, though anonymized donation records may be retained for impact reporting.',
+          a: 'Yes, contact support at support@mealmitra.org to request account deletion. Your personal data will be removed within 30 days, though anonymized donation records may be retained for impact reporting.',
         },
       ],
     },
@@ -169,7 +169,7 @@ const FAQPage = () => {
         <HelpCircle size={36} style={{ color: 'var(--primary-400)', marginBottom: '1rem' }} />
         <h1 style={{ fontSize: '2.25rem', fontWeight: 800, marginBottom: '0.75rem' }}>Frequently Asked Questions</h1>
         <p style={{ color: '#94a3b8', fontSize: '1rem', maxWidth: '500px', margin: '0 auto 2rem' }}>
-          Find answers to common questions about using NourishLink
+          Find answers to common questions about using MealMitra
         </p>
 
         <div style={{ maxWidth: '500px', margin: '0 auto', position: 'relative' }}>
@@ -288,7 +288,7 @@ const FAQPage = () => {
               Our support team is happy to help you with any questions or issues.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="mailto:support@nourishlink.org" className="btn btn-primary" style={{ gap: '0.5rem' }}>
+              <a href="mailto:support@mealmitra.org" className="btn btn-primary" style={{ gap: '0.5rem' }}>
                 <Mail size={16} /> Email Support
               </a>
               <a href="tel:+919876543210" className="btn btn-secondary" style={{ gap: '0.5rem' }}>

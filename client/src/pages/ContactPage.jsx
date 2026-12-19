@@ -21,7 +21,7 @@ const ContactPage = () => {
   };
 
   const contactInfo = [
-    { icon: Mail, title: 'Email Us', value: 'support@nourishlink.org', sub: 'We respond within 24 hours' },
+    { icon: Mail, title: 'Email Us', value: 'support@mealmitra.org', sub: 'We respond within 24 hours' },
     { icon: Phone, title: 'Call Us', value: '+91 98765 43210', sub: 'Mon–Sat, 9 AM – 6 PM IST' },
     { icon: MapPin, title: 'Visit Us', value: 'Green Park Avenue', sub: 'New Delhi — 110016, India' },
     { icon: Clock, title: 'Office Hours', value: 'Mon – Sat', sub: '9:00 AM – 6:00 PM IST' },

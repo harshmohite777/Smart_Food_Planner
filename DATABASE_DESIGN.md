@@ -1,7 +1,7 @@
 # Database Design & Schema Documentation
-## Smart Food Donation Platform (NourishLink)
+## Smart Food Donation Platform (MealMitra)
 
-NourishLink utilizes **MongoDB** with **Mongoose ODM** structured into **8 distinct collections** optimized with indexes and references.
+MealMitra utilizes **MongoDB** with **Mongoose ODM** structured into **8 distinct collections** optimized with indexes and references.
 
 ---
 

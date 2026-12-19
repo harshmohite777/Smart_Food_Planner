@@ -19,7 +19,7 @@ const DashboardLayout = ({ children }) => {
           <span>{sidebarOpen ? 'Close Menu' : 'Dashboard Menu'}</span>
         </button>
         <span style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--text-muted)' }}>
-          NourishLink Portal
+          MealMitra Portal
         </span>
       </div>
 

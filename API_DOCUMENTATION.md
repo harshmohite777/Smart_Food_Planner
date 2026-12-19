@@ -1,5 +1,5 @@
 # REST API Documentation
-## Smart Food Donation Platform (NourishLink)
+## Smart Food Donation Platform (MealMitra)
 
 Base URL: `http://localhost:5000/api`
 

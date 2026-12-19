@@ -8,7 +8,7 @@ import { Sliders, Save, Shield, Bell, Clock, Mail, Globe, CheckCircle2 } from 'l
 const AdminSettingsPage = () => {
   const { showToast } = useToast();
   const [settings, setSettings] = useState({
-    platformName: 'NourishLink Smart Food Donation',
+    platformName: 'MealMitra Smart Food Donation',
     supportEmail: 'support@fooddonation.org',
     autoExpiryHours: 24,
     enableEmailNotifications: true,

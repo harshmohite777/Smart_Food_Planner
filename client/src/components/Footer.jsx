@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { HeartHandshake, Mail, Phone, MapPin, Heart, ShieldCheck, Sprout } from 'lucide-react';
+import { Mail, Phone, MapPin, Heart, ShieldCheck, Sprout } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -28,18 +28,23 @@ const Footer = () => {
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem', marginBottom: '1rem' }}>
               <div
                 style={{
-                  width: '38px',
-                  height: '38px',
+                  width: '42px',
+                  height: '42px',
                   borderRadius: '11px',
-                  background: 'rgba(255, 255, 255, 0.12)',
-                  border: '1px solid rgba(255, 255, 255, 0.18)',
+                  background: '#FFFFFF',
+                  border: '1px solid rgba(255, 255, 255, 0.2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#FAF8F5',
+                  padding: '4px',
+                  flexShrink: 0,
                 }}
               >
-                <HeartHandshake size={20} />
+                <img
+                  src="/mealmitra-icon.png"
+                  alt="MealMitra logo"
+                  style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }}
+                />
               </div>
               <span
                 style={{
@@ -49,7 +54,7 @@ const Footer = () => {
                   color: '#FAF8F5',
                 }}
               >
-                Nourish<span style={{ color: '#9AC7B3' }}>Link</span>
+                Meal<span style={{ color: '#7ED957' }}>Mitra</span>
               </span>
             </div>
             <p style={{ lineHeight: 1.65, fontSize: '0.86rem', marginBottom: '1.25rem', color: '#A9BCB2' }}>
@@ -148,7 +153,7 @@ const Footer = () => {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.86rem', color: '#A9BCB2' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
                 <Mail size={15} style={{ color: '#9AC7B3', flexShrink: 0 }} />
-                <span>support@nourishlink.org</span>
+                <span>support@mealmitra.org</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
                 <Phone size={15} style={{ color: '#9AC7B3', flexShrink: 0 }} />
@@ -175,7 +180,7 @@ const Footer = () => {
             color: '#8FA69A',
           }}
         >
-          <div>© {new Date().getFullYear()} NourishLink. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} MealMitra. All rights reserved.</div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
             <Link
               to="/privacy-policy"

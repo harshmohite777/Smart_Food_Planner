@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import {
-  HeartHandshake,
   Lock,
   Mail,
   ArrowRight,
@@ -85,23 +84,22 @@ const LoginPage = () => {
           }}
         >
           <div>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.65rem', marginBottom: '2rem' }}>
-              <div
-                style={{
-                  width: '40px',
-                  height: '40px',
-                  borderRadius: '11px',
-                  background: 'rgba(255, 255, 255, 0.14)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                }}
-              >
-                <HeartHandshake size={22} />
-              </div>
-              <span style={{ fontSize: '1.2rem', fontWeight: 800, fontFamily: 'var(--font-heading)' }}>
-                NourishLink
-              </span>
+            <div
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                background: '#FFFFFF',
+                borderRadius: '14px',
+                padding: '0.65rem 1.1rem',
+                marginBottom: '1.75rem',
+                boxShadow: '0 8px 24px rgba(0, 0, 0, 0.16)',
+              }}
+            >
+              <img
+                src="/mealmitra-logo.png"
+                alt="MealMitra - Every Meal Deserves a Purpose."
+                style={{ height: '64px', width: 'auto', display: 'block' }}
+              />
             </div>
 
             <h1 style={{ fontSize: '1.95rem', fontWeight: 800, color: '#FAF8F5', lineHeight: 1.2, marginBottom: '0.9rem' }}>

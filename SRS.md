@@ -1,12 +1,12 @@
 # Software Requirements Specification (SRS)
-## Smart Food Donation Platform (NourishLink)
+## Smart Food Donation Platform (MealMitra)
 
 ---
 
 ## 1. Introduction
 
 ### 1.1 Purpose
-This document provides the complete Software Requirements Specification (SRS) for the **Smart Food Donation Platform (NourishLink)**. The system is designed to streamline surplus food redistribution by connecting food donors (restaurants, caterers, banquet halls, and individual donors) with verified recipient organizations (NGOs, community kitchens, charitable trusts, and orphanages) to eradicate food waste and alleviate community hunger.
+This document provides the complete Software Requirements Specification (SRS) for the **Smart Food Donation Platform (MealMitra)**. The system is designed to streamline surplus food redistribution by connecting food donors (restaurants, caterers, banquet halls, and individual donors) with verified recipient organizations (NGOs, community kitchens, charitable trusts, and orphanages) to eradicate food waste and alleviate community hunger.
 
 ### 1.2 Scope
 The web application encompasses:
@@ -29,7 +29,7 @@ The web application encompasses:
 ## 2. Overall Description
 
 ### 2.1 Product Perspective
-NourishLink operates as a responsive Single Page Application (SPA) communicating over HTTPS with a centralized RESTful API gateway backed by a NoSQL MongoDB document database.
+MealMitra operates as a responsive Single Page Application (SPA) communicating over HTTPS with a centralized RESTful API gateway backed by a NoSQL MongoDB document database.
 
 ```text
 [ React SPA (Vite: Port 5173) ]

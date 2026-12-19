@@ -4,7 +4,6 @@ import { useAuth } from '../context/AuthContext';
 import { useNotifications } from '../context/NotificationContext';
 import NotificationDropdown from './NotificationDropdown';
 import {
-  HeartHandshake,
   Bell,
   User,
   LogOut,
@@ -84,25 +83,31 @@ const Navbar = () => {
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', textDecoration: 'none' }}>
           <div
             style={{
-              width: '40px',
-              height: '40px',
+              width: '44px',
+              height: '44px',
               borderRadius: '11px',
-              background: 'linear-gradient(135deg, #123524 0%, #1B4D3E 100%)',
+              background: '#FFFFFF',
+              border: '1px solid var(--border-color)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#FAF8F5',
-              boxShadow: '0 4px 12px rgba(18, 53, 36, 0.22)',
+              padding: '4px',
+              boxShadow: '0 4px 12px rgba(18, 53, 36, 0.12)',
+              flexShrink: 0,
             }}
           >
-            <HeartHandshake size={22} />
+            <img
+              src="/mealmitra-icon.png"
+              alt="MealMitra logo"
+              style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }}
+            />
           </div>
           <div>
-            <span style={{ fontSize: '1.22rem', fontWeight: 800, fontFamily: 'var(--font-heading)', color: 'var(--text-main)', letterSpacing: '-0.025em' }}>
-              Nourish<span style={{ color: 'var(--forest-700)' }}>Link</span>
+            <span style={{ fontSize: '1.24rem', fontWeight: 800, fontFamily: 'var(--font-heading)', color: 'var(--text-main)', letterSpacing: '-0.025em' }}>
+              Meal<span style={{ color: '#4E9F14' }}>Mitra</span>
             </span>
-            <div style={{ fontSize: '0.64rem', fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.09em', marginTop: '-3px' }}>
-              Smart Food Rescue
+            <div style={{ fontSize: '0.62rem', fontWeight: 700, color: 'var(--text-muted)', letterSpacing: '0.02em', marginTop: '-2px' }}>
+              Every Meal Deserves a Purpose.
             </div>
           </div>
         </Link>
@@ -437,7 +442,7 @@ const Navbar = () => {
             <Search size={16} style={{ color: 'var(--forest-700)' }} /> Explore Available Food
           </Link>
           <Link to="/about" style={{ fontWeight: 600, padding: '0.4rem 0', color: 'var(--text-muted)' }}>
-            About NourishLink
+            About MealMitra
           </Link>
           <Link to="/faq" style={{ fontWeight: 600, padding: '0.4rem 0', color: 'var(--text-muted)' }}>
             FAQ

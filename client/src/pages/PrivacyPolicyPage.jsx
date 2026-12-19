@@ -62,7 +62,7 @@ However, no method of electronic storage or transmission is 100% secure. We cann
 • **Restriction**: Request that we limit how we process your data.
 • **Data Portability**: Request your data in a machine-readable format.
 • **Withdraw Consent**: Opt out of non-essential communications at any time.
-To exercise these rights, contact us at support@nourishlink.org.`,
+To exercise these rights, contact us at support@mealmitra.org.`,
     },
     {
       title: '7. Data Retention',
@@ -87,7 +87,7 @@ Continued use of the platform after changes constitutes acceptance of the revise
     {
       title: '10. Contact Information',
       content: `For privacy-related inquiries or to exercise your data rights:
-• **Email**: support@nourishlink.org
+• **Email**: support@mealmitra.org
 • **Phone**: +91 98765 43210
 • **Address**: Green Park Avenue, New Delhi — 110016, India
 • **Response Time**: We aim to respond to all privacy requests within 7 business days.`,
@@ -123,7 +123,7 @@ Continued use of the platform after changes constitutes acceptance of the revise
 
           <div className="card" style={{ padding: '2.5rem' }}>
             <p style={{ fontSize: '0.95rem', color: 'var(--text-muted)', lineHeight: 1.7, marginBottom: '2rem' }}>
-              NourishLink ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, share, and safeguard your personal information when you use our Smart Food Donation Platform.
+              MealMitra ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, share, and safeguard your personal information when you use our Smart Food Donation Platform.
             </p>
 
             {sections.map((section, i) => (

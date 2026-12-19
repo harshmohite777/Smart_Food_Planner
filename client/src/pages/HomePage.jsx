@@ -39,7 +39,7 @@ const HomePage = () => {
 
   const faqs = [
     {
-      q: 'Who is eligible to donate surplus food on NourishLink?',
+      q: 'Who is eligible to donate surplus food on MealMitra?',
       a: 'Any individual, restaurant, caterer, banquet hall, grocery store, or corporate kitchen with surplus edible, hygienic food can register as a Donor and list items for donation.',
     },
     {
@@ -52,7 +52,7 @@ const HomePage = () => {
     },
     {
       q: 'Is there any fee to use the platform?',
-      a: 'No, NourishLink is a 100% free community platform dedicated to eradicating hunger and achieving zero food waste.',
+      a: 'No, MealMitra is a 100% free community platform dedicated to eradicating hunger and achieving zero food waste.',
     },
   ];
 
@@ -317,7 +317,7 @@ const HomePage = () => {
               Simple 4-Step Process
             </span>
             <h2 style={{ fontSize: 'clamp(1.8rem, 3.2vw, 2.3rem)', fontWeight: 800, marginTop: '0.45rem' }}>
-              How NourishLink Connects Surplus to Need
+              How MealMitra Connects Surplus to Need
             </h2>
             <p style={{ color: 'var(--text-muted)', marginTop: '0.75rem', fontSize: '1rem' }}>
               Our transparent, real-time platform simplifies food redistribution from kitchen to community plate.

@@ -64,7 +64,7 @@ export const AuthProvider = ({ children }) => {
         localStorage.setItem('sfd_token', res.token);
         setToken(res.token);
         setUser(res.data);
-        showToast('success', `Account created successfully! Welcome to NourishLink.`);
+        showToast('success', `Account created successfully! Welcome to MealMitra.`);
         return { success: true, user: res.data };
       }
       return { success: false, message: res.message || 'Registration failed' };

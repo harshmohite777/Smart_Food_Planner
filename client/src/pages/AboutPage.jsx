@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { HeartHandshake, Users, Target, Shield, Globe, TrendingUp, Truck, Utensils } from 'lucide-react';
+import { Users, Target, Shield, Globe, TrendingUp, Truck, Utensils } from 'lucide-react';
 
 const AboutPage = () => {
   const stats = [
@@ -35,18 +35,18 @@ const AboutPage = () => {
       }}>
         <div style={{ position: 'relative', zIndex: 1, maxWidth: '800px', margin: '0 auto' }}>
           <div style={{
-            width: '72px', height: '72px', borderRadius: '20px',
-            background: 'rgba(255,255,255,0.15)', backdropFilter: 'blur(10px)',
+            width: '76px', height: '76px', borderRadius: '20px',
+            background: '#ffffff', boxShadow: '0 10px 28px rgba(0,0,0,0.18)',
             display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-            marginBottom: '1.5rem',
+            padding: '8px', marginBottom: '1.5rem',
           }}>
-            <HeartHandshake size={36} />
+            <img src="/mealmitra-icon.png" alt="MealMitra logo" style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }} />
           </div>
           <h1 style={{ fontSize: '2.75rem', fontWeight: 800, lineHeight: 1.15, marginBottom: '1rem' }}>
             Transforming Surplus Meals<br />Into Sustenance for All
           </h1>
           <p style={{ fontSize: '1.15rem', opacity: 0.9, lineHeight: 1.7, maxWidth: '600px', margin: '0 auto 2rem' }}>
-            NourishLink is a smart food donation platform that connects donors, NGOs, and volunteers
+            MealMitra is a smart food donation platform that connects donors, NGOs, and volunteers
             to reduce food waste and fight hunger through technology-driven logistics.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>

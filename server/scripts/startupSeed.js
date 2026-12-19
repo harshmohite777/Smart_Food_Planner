@@ -10,7 +10,7 @@ const DEMO_USERS = [
     password: 'Admin@123',
     phone: '9000000001',
     role: 'admin',
-    organizationName: 'NourishLink Platform HQ',
+    organizationName: 'MealMitra Platform HQ',
     address: 'Platform HQ, Connaught Place',
     city: 'Mumbai',
     state: 'Maharashtra',

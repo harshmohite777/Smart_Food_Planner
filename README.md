@@ -1,11 +1,11 @@
-# 🍱 NourishLink — Smart Food Donation Platform (MERN Stack)
+# 🍱 MealMitra — Smart Food Donation Platform (MERN Stack)
 
 > A modern, full-stack web ecosystem built on the **MERN (MongoDB, Express.js, React.js, Node.js)** stack to eliminate surplus food waste and connect food donors (restaurants, caterers, banquets, individuals) directly with verified receiving NGOs, community shelters, and distribution networks.
 
 ---
 ## 🌟 Executive Summary
 
-* **Project Title:** Smart Food Donation Platform (NourishLink)
+* **Project Title:** Smart Food Donation Platform (MealMitra)
 * **Problem Addressed:** Over 40% of prepared food in urban hospitality and catering goes to waste daily while millions suffer from acute food insecurity. Lack of transparent, real-time logistics prevents surplus edible food from reaching community beneficiaries before expiration.
 * **Core Solution:** A responsive, real-time web application that allows verified Donors to list surplus edible meals with expiration countdowns and pickup slots, enables certified NGOs to discover and claim food near them, facilitates secure OTP-verified handovers with step-by-step pickup tracking, and gives Administrators comprehensive oversight, audit trails, and impact analytics.
 
@@ -236,7 +236,7 @@ For instant evaluation, the Login page (`/login`) includes **1-Click Quick Fill*
 | 🍱 **Food Donor 2** | `donor@freshbakes.com` | `donor123` | Fresh Bakes & Confectionery |
 | 🤝 **NGO / Receiver** | `receiver@feedingindia.org` | `ngo123` | Feeding India Foundation |
 | 🤝 **NGO / Receiver 2**| `receiver@hopefoundation.org`| `ngo123` | Hope Children Shelter Home |
-| 🚚 **Volunteer / Partner**| `volunteer@nourishlink.org`| `volunteer123` | Green Courier Volunteers |
+| 🚚 **Volunteer / Partner**| `volunteer@foodcare.org`   | `volunteer123` | Green Courier Volunteers |
 
 ---
 
