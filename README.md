@@ -216,6 +216,8 @@ When using the startup seeder (`startupSeed.js`) or full seeder (`npm run seed`)
 
 ### Short Demonstration
 
+[![Watch MealMitra Short Demonstration Video](./assets/demo-thumbnail.png)](./demo-video.mp4)
+
 > [▶️ Watch Short Demonstration Video (`demo-video.mp4`)](./demo-video.mp4)
 
 ---
