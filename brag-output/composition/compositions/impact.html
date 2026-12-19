@@ -1,0 +1,249 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #101A17;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+      color: #FFFFFF;
+    }
+    .im-glow {
+      position: absolute;
+      width: 1320px;
+      height: 1320px;
+      left: 50%;
+      top: 50%;
+      margin-left: -660px;
+      margin-top: -660px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(8, 127, 91, 0.42) 0%, rgba(34, 197, 94, 0.14) 38%, transparent 72%);
+      pointer-events: none;
+    }
+    /* Part A: Impact Dashboard (0.00 - 3.55s) */
+    .im-dash {
+      position: absolute;
+      inset: 0;
+      padding: 64px 96px;
+      display: grid;
+      grid-template-columns: 1.48fr 0.52fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .im-browser {
+      background: rgba(20, 32, 28, 0.92);
+      border: 1.5px solid rgba(34, 197, 94, 0.34);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 36px 80px rgba(0, 0, 0, 0.56);
+      display: flex;
+      flex-direction: column;
+      height: 820px;
+    }
+    .im-bar {
+      height: 44px;
+      background: #14221E;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+    .im-dots { display: flex; gap: 8px; }
+    .im-d { width: 12px; height: 12px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); }
+    .im-d.g { background: #22C55E; }
+    .im-url {
+      font-size: 16px;
+      color: #D5E3DD;
+      font-weight: 500;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+    .im-img-wrap {
+      position: relative;
+      flex: 1;
+      overflow: hidden;
+      background: #FAF8F5;
+    }
+    .im-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+    .im-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .im-eyebrow {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #B7F171;
+      margin-bottom: 2px;
+    }
+    .im-stat-card {
+      background: rgba(16, 26, 23, 0.78);
+      border: 1.5px solid rgba(183, 241, 113, 0.26);
+      border-radius: 20px;
+      padding: 26px 30px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
+    }
+    .im-val {
+      font-family: "Outfit", sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.04;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+    .im-val.lime { color: #B7F171; }
+    .im-val.green { color: #22C55E; }
+    .im-lbl {
+      font-size: 21px;
+      font-weight: 500;
+      color: #D5E3DD;
+    }
+
+    /* Part B: Closing Brand Frame (3.55 - 7.00s) */
+    .im-close {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 120px;
+      opacity: 0;
+    }
+    .im-logo-glass {
+      width: 152px;
+      height: 152px;
+      border-radius: 36px;
+      background: #FFFFFF;
+      border: 2px solid rgba(183, 241, 113, 0.55);
+      box-shadow: 0 24px 64px rgba(8, 127, 91, 0.45), 0 0 0 12px rgba(34, 197, 94, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      margin-bottom: 36px;
+    }
+    .im-logo-glass img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .im-wordmark {
+      font-family: "Outfit", sans-serif;
+      font-size: 112px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.02;
+      color: #FFFFFF;
+      margin-bottom: 22px;
+    }
+    .im-wordmark span {
+      color: #B7F171;
+    }
+    .im-final-tag {
+      font-family: "Outfit", sans-serif;
+      font-size: 42px;
+      font-weight: 600;
+      color: #D5E3DD;
+      margin-bottom: 42px;
+    }
+    .im-stack-pill {
+      padding: 14px 30px;
+      border-radius: 999px;
+      background: rgba(8, 127, 91, 0.30);
+      border: 1.5px solid rgba(183, 241, 113, 0.34);
+      color: #B7F171;
+      font-size: 22px;
+      font-weight: 600;
+    }
+  </style>
+  <div id="root" data-composition-id="impact" data-width="1920" data-height="1080">
+    <div id="im-glow" class="im-glow" data-layout-ignore></div>
+
+    <!-- Part A: Real Impact Dashboard + Platform KPIs -->
+    <div class="im-dash" id="im-dash">
+      <div class="im-browser" id="im-browser">
+        <div class="im-bar" data-layout-ignore>
+          <div class="im-dots"><span class="im-d"></span><span class="im-d"></span><span class="im-d g"></span></div>
+          <div class="im-url">localhost:5173/admin/reports — Food Rescue Impact</div>
+        </div>
+        <div class="im-img-wrap">
+          <img id="im-shot" src="assets/captures/admin-reports.png" alt="MealMitra Food Rescue Impact Reports" />
+        </div>
+      </div>
+
+      <div class="im-stats">
+        <div class="im-eyebrow">Community Impact</div>
+        <div class="im-stat-card" id="im-s1">
+          <div class="im-val lime">50,000+</div>
+          <div class="im-lbl">Meals Rescued</div>
+        </div>
+        <div class="im-stat-card" id="im-s2">
+          <div class="im-val">450+</div>
+          <div class="im-lbl">Active Food Donors</div>
+        </div>
+        <div class="im-stat-card" id="im-s3">
+          <div class="im-val green">120+</div>
+          <div class="im-lbl">Verified NGO Partners</div>
+        </div>
+        <div class="im-stat-card" id="im-s4">
+          <div class="im-val lime">18 Tons</div>
+          <div class="im-lbl">CO₂ Emissions Saved</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Part B: Final Brand Frame -->
+    <div class="im-close" id="im-close" data-hold>
+      <div class="im-logo-glass" id="im-logo">
+        <img src="assets/mealmitra-icon.png" alt="MealMitra logo" />
+      </div>
+      <h1 class="im-wordmark" id="im-wordmark">Meal<span>Mitra</span></h1>
+      <p class="im-final-tag" id="im-final-tag">Save Food. Share Hope. Build a Better Tomorrow.</p>
+      <div class="im-stack-pill" id="im-stack">React • Vite • Node.js • Express.js • MongoDB Atlas</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Part A: Impact Dashboard (0.00 - 3.55s)
+    tl.fromTo("#im-browser", { opacity: 0, x: -34, scale: 0.96 }, { opacity: 1, x: 0, scale: 1, duration: 0.54, ease: "expo.out" }, 0.06);
+    tl.fromTo("#im-shot", { scale: 1.0, transformOrigin: "50% 50%" }, { scale: 1.025, transformOrigin: "50% 50%", duration: 3.2, ease: "power1.inOut" }, 0.12);
+
+    // Beat-locked KPI lock at global 19.66s → local 1.66s
+    tl.fromTo("#im-s1", { opacity: 0, x: 26 }, { opacity: 1, x: 0, duration: 0.36, ease: "expo.out" }, 0.30);
+    tl.fromTo("#im-s2", { opacity: 0, x: 26 }, { opacity: 1, x: 0, duration: 0.36, ease: "expo.out" }, 0.54);
+    tl.fromTo("#im-s3", { opacity: 0, x: 26 }, { opacity: 1, x: 0, duration: 0.36, ease: "expo.out" }, 0.78);
+    tl.fromTo("#im-s4", { opacity: 0, x: 26 }, { opacity: 1, x: 0, duration: 0.36, ease: "expo.out" }, 1.02);
+
+    // Smooth exit Part A → Part B (global 21.50s → local 3.50s)
+    tl.to("#im-dash", { opacity: 0, scale: 0.96, filter: "blur(8px)", duration: 0.34, ease: "power3.in" }, 3.45);
+
+    // Part B: Closing Brand Reveal (global 21.84s → local 3.84s)
+    tl.to("#im-close", { opacity: 1, duration: 0.20, ease: "power2.out" }, 3.82);
+    tl.fromTo("#im-logo", { scale: 0.84, y: 20 }, { scale: 1, y: 0, duration: 0.54, ease: "expo.out" }, 3.84);
+    tl.fromTo("#im-wordmark", { opacity: 0, y: 18, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.46, ease: "power4.out" }, 3.96);
+    tl.fromTo("#im-final-tag", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.42, ease: "power4.out" }, 4.14);
+    tl.fromTo("#im-stack", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.38, ease: "power3.out" }, 4.30);
+
+    // Gentle closing ambient glow settle synced with audio fade-out
+    tl.fromTo("#im-glow", { opacity: 0.78, scale: 0.98 }, { opacity: 1.0, scale: 1.06, duration: 0.4, ease: "power2.out" }, 3.84);
+    tl.to("#im-glow", { opacity: 0.58, scale: 0.94, duration: 2.5, ease: "power1.inOut" }, 4.26);
+
+    window.__timelines["impact"] = tl;
+  </script>
+</template>

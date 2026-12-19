@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "historyId": "3b0cde54-c73b-4638-9766-df0bbaef1c9a",
+  "currentRevision": "61803f18-0d37-4194-bda4-5de9e0612e94",
+  "pendingChanges": false,
+  "files": {
+    "assets/biryani-hero.jpg": {
+      "hash": "8ff281234d06243c194abc01dd03de1b1853960fdfa67b6a11c2c1aa386eec45",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\8f\\8ff281234d06243c194abc01dd03de1b1853960fdfa67b6a11c2c1aa386eec45"
+    },
+    "assets/lib/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/mealmitra-icon.png": {
+      "hash": "42417068a4b95db3e024509c8542ff0084530721cb331824ab31328bf0a06440",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\42\\42417068a4b95db3e024509c8542ff0084530721cb331824ab31328bf0a06440"
+    },
+    "assets/sfx/impact/footstep_wood_002.ogg": {
+      "hash": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\9f\\9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd"
+    },
+    "assets/sfx/impact/impactBell_heavy_000.ogg": {
+      "hash": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\94\\94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+    },
+    "assets/sfx/impact/impactBell_heavy_003.ogg": {
+      "hash": "5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\55\\5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514"
+    },
+    "assets/sfx/impact/impactSoft_medium_001.ogg": {
+      "hash": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\76\\7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf"
+    },
+    "assets/sfx/impact/impactSoft_medium_002.ogg": {
+      "hash": "5069e3571a77d7f7aae9ef71d0364aa245fb7d64a7c8cc9956f221d03088c089",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\50\\5069e3571a77d7f7aae9ef71d0364aa245fb7d64a7c8cc9956f221d03088c089"
+    },
+    "assets/sfx/interface/click_003.ogg": {
+      "hash": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\2f\\2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+    },
+    "assets/sfx/interface/switch_007.ogg": {
+      "hash": "eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\ee\\eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967"
+    },
+    "compositions/impact.html": {
+      "hash": "4231c6a20245c1f75cc5a04b597efedb6491f560a803258e003bfc580cf4a834",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\42\\4231c6a20245c1f75cc5a04b597efedb6491f560a803258e003bfc580cf4a834"
+    },
+    "index.html": {
+      "hash": "7db392e8a29877bd99037f9a05c3bd83d14b91b5771e747f4658bce4c6bb3ea3",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\7d\\7db392e8a29877bd99037f9a05c3bd83d14b91b5771e747f4658bce4c6bb3ea3"
+    },
+    "assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3": {
+      "hash": "5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\58\\5888d4bd2ba0119b87a94e502ae2cc401c08192945cc5e5c2f8e8a33aa47a0a1"
+    },
+    "assets/captures/admin-dashboard.png": {
+      "hash": "dc90f0e6590c836b5781ad16c6106cce1b1511c0cb91ac07fa6114cfb589a36e",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\dc\\dc90f0e6590c836b5781ad16c6106cce1b1511c0cb91ac07fa6114cfb589a36e"
+    },
+    "assets/captures/admin-orders.png": {
+      "hash": "913e648595feecba5f23f88be36f6e49041677a3eeef2f13c5d082f43d1b1512",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\91\\913e648595feecba5f23f88be36f6e49041677a3eeef2f13c5d082f43d1b1512"
+    },
+    "assets/captures/admin-reports.png": {
+      "hash": "4ae966bbd24890871d23affb59690a0cdc48b87713d6aa6cb7935ca338ea6b16",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\4a\\4ae966bbd24890871d23affb59690a0cdc48b87713d6aa6cb7935ca338ea6b16"
+    },
+    "assets/captures/admin-requests.png": {
+      "hash": "ed373d994a683667884d5be805ad5dc2a32c7ba53c38dd25b4fb00662f2275ba",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\ed\\ed373d994a683667884d5be805ad5dc2a32c7ba53c38dd25b4fb00662f2275ba"
+    },
+    "assets/captures/create-donation-details.png": {
+      "hash": "12661af35aee44a727c82e8637ca8a3d6f965cfaa6c8a62adf89bae5855c9f2f",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\12\\12661af35aee44a727c82e8637ca8a3d6f965cfaa6c8a62adf89bae5855c9f2f"
+    },
+    "assets/captures/create-donation-filled.png": {
+      "hash": "8c635963705552898444000f57cc4c36045c190649a65b7eeff3d56b01c3b052",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\8c\\8c635963705552898444000f57cc4c36045c190649a65b7eeff3d56b01c3b052"
+    },
+    "assets/captures/create-donation.png": {
+      "hash": "af0b223f367054e66646329fbe5a1805d16a41e6305b1e8b68dbe75b749e3517",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\af\\af0b223f367054e66646329fbe5a1805d16a41e6305b1e8b68dbe75b749e3517"
+    },
+    "assets/captures/donations-catalog.png": {
+      "hash": "dd234fe13f5052078c1afc325763f9c7609010b97ed1925d1ea21b3740e29ea6",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\dd\\dd234fe13f5052078c1afc325763f9c7609010b97ed1925d1ea21b3740e29ea6"
+    },
+    "assets/captures/donor-dashboard.png": {
+      "hash": "c94feed2e744c2555c26878ba6b56b2afe4900a45cfbdd9071bde8b891b2dd23",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\c9\\c94feed2e744c2555c26878ba6b56b2afe4900a45cfbdd9071bde8b891b2dd23"
+    },
+    "assets/captures/home-featured.png": {
+      "hash": "7b5709a37b25ad1d619286289a8475fab2a40ecb14229b60efe0996343e18a75",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\7b\\7b5709a37b25ad1d619286289a8475fab2a40ecb14229b60efe0996343e18a75"
+    },
+    "assets/captures/home-hero-dark.png": {
+      "hash": "86314d31fb32ca67fb4584174c9091e2a5cab03a750fbc098d72c1591bff2ce3",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\86\\86314d31fb32ca67fb4584174c9091e2a5cab03a750fbc098d72c1591bff2ce3"
+    },
+    "assets/captures/home-hero.png": {
+      "hash": "36b6ebc7acb2dce6bc855ac43b32fc41f8517a41e0db874db8ae24cc29e43971",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\36\\36b6ebc7acb2dce6bc855ac43b32fc41f8517a41e0db874db8ae24cc29e43971"
+    },
+    "assets/captures/home-steps.png": {
+      "hash": "cd456e8c574de0cdb1ec3c2fd2ba01b5ffe672c47ac5cde15e4fa01bb4c4bcd1",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\cd\\cd456e8c574de0cdb1ec3c2fd2ba01b5ffe672c47ac5cde15e4fa01bb4c4bcd1"
+    },
+    "assets/captures/ngo-requests.png": {
+      "hash": "760da253446dc725b223260924b6253ca5646e9400efb37f8c62264e13301b5f",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\76\\760da253446dc725b223260924b6253ca5646e9400efb37f8c62264e13301b5f"
+    },
+    "assets/captures/pickup-tracking-live.png": {
+      "hash": "89b70c73af4c33f90c8e40296109284a51befdcbd27b85b192e02f043ec878f5",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\89\\89b70c73af4c33f90c8e40296109284a51befdcbd27b85b192e02f043ec878f5"
+    },
+    "assets/captures/receiver-dashboard.png": {
+      "hash": "70780574e8128973f827e6818c6c8e9654878c86c7839656bc12ee00f20402e0",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\70\\70780574e8128973f827e6818c6c8e9654878c86c7839656bc12ee00f20402e0"
+    },
+    "compositions/brand.html": {
+      "hash": "97eca7a6d115ed5034044cb18120430057e18543b0dd42b93024d5150a4f3e04",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\97\\97eca7a6d115ed5034044cb18120430057e18543b0dd42b93024d5150a4f3e04"
+    },
+    "compositions/donation.html": {
+      "hash": "5cf86471bf86e53c7860d50ad4a4e9039210d3cfbd5b107681cfc00d8b67e22d",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\5c\\5cf86471bf86e53c7860d50ad4a4e9039210d3cfbd5b107681cfc00d8b67e22d"
+    },
+    "compositions/problem.html": {
+      "hash": "149ba7b800ef991d4f8b4a64eae8304fb7d86b450ab87ca274c21dd7d6cd214d",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\14\\149ba7b800ef991d4f8b4a64eae8304fb7d86b450ab87ca274c21dd7d6cd214d"
+    },
+    "compositions/redistribution.html": {
+      "hash": "5cc2bccacb57ef6db5e750f0c42aa32825f1da26e220c50b278a19f922b414b7",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\5c\\5cc2bccacb57ef6db5e750f0c42aa32825f1da26e220c50b278a19f922b414b7"
+    },
+    "compositions/showcase.html": {
+      "hash": "e7442608f4ba351b9da09d6b5d7b9e7003a88f63fedac8534d9cabae414dd432",
+      "content": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\e7\\e7442608f4ba351b9da09d6b5d7b9e7003a88f63fedac8534d9cabae414dd432"
+    }
+  },
+  "revisions": {
+    "bf8a9388-8738-40d2-944a-544b5c24a88d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797718770143,
+      "endedAt": 1797718770166,
+      "files": {
+        "compositions/flow.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\d6\\d66eac4634532d6dcba22d01ca95c58629b06a1bb581120ad3d905d1c263ca6c",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\c1\\c1e06336b14dce873e4cb5e315f24c581fcc81478327614feb233f6b69166f49"
+        },
+        "compositions/reveal.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\37\\37ae528fb82d3a741fa301d913f2aeb8efd5b797679dd4d7dce9712e7f046b0d",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\e0\\e0a698bd7196ade833bfc9720146d9a1139fe66ad66d939a53b006af89638e9c"
+        },
+        "compositions/tracking.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\f3\\f3c3b22283850ca255b9e020657b2b2cbd66b48b37e23852ee909f665dd6140b",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\a9\\a9467f9e717ae1b341184d8b9c9d2dec6f2d7682333ae4d4b62cc127e487442d"
+        }
+      }
+    },
+    "1a7192ac-00b4-443c-a620-a35204ee4f25": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797719251934,
+      "endedAt": 1797719253532,
+      "files": {
+        "assets/captures/admin-dashboard.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\dc\\dc90f0e6590c836b5781ad16c6106cce1b1511c0cb91ac07fa6114cfb589a36e"
+        },
+        "assets/captures/admin-orders.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\91\\913e648595feecba5f23f88be36f6e49041677a3eeef2f13c5d082f43d1b1512"
+        },
+        "assets/captures/admin-reports.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\4a\\4ae966bbd24890871d23affb59690a0cdc48b87713d6aa6cb7935ca338ea6b16"
+        },
+        "assets/captures/admin-requests.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\ed\\ed373d994a683667884d5be805ad5dc2a32c7ba53c38dd25b4fb00662f2275ba"
+        },
+        "assets/captures/create-donation-details.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\12\\12661af35aee44a727c82e8637ca8a3d6f965cfaa6c8a62adf89bae5855c9f2f"
+        },
+        "assets/captures/create-donation-filled.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\8c\\8c635963705552898444000f57cc4c36045c190649a65b7eeff3d56b01c3b052"
+        },
+        "assets/captures/create-donation.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\af\\af0b223f367054e66646329fbe5a1805d16a41e6305b1e8b68dbe75b749e3517"
+        },
+        "assets/captures/donations-catalog.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\dd\\dd234fe13f5052078c1afc325763f9c7609010b97ed1925d1ea21b3740e29ea6"
+        },
+        "assets/captures/donor-dashboard.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\c9\\c94feed2e744c2555c26878ba6b56b2afe4900a45cfbdd9071bde8b891b2dd23"
+        },
+        "assets/captures/home-featured.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\7b\\7b5709a37b25ad1d619286289a8475fab2a40ecb14229b60efe0996343e18a75"
+        },
+        "assets/captures/home-hero-dark.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\86\\86314d31fb32ca67fb4584174c9091e2a5cab03a750fbc098d72c1591bff2ce3"
+        },
+        "assets/captures/home-hero.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\36\\36b6ebc7acb2dce6bc855ac43b32fc41f8517a41e0db874db8ae24cc29e43971"
+        },
+        "assets/captures/home-steps.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\cd\\cd456e8c574de0cdb1ec3c2fd2ba01b5ffe672c47ac5cde15e4fa01bb4c4bcd1"
+        },
+        "assets/captures/ngo-requests.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\76\\760da253446dc725b223260924b6253ca5646e9400efb37f8c62264e13301b5f"
+        },
+        "assets/captures/pickup-tracking-live.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\89\\89b70c73af4c33f90c8e40296109284a51befdcbd27b85b192e02f043ec878f5"
+        },
+        "assets/captures/receiver-dashboard.png": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\70\\70780574e8128973f827e6818c6c8e9654878c86c7839656bc12ee00f20402e0"
+        },
+        "compositions/brand.html": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\97\\97eca7a6d115ed5034044cb18120430057e18543b0dd42b93024d5150a4f3e04"
+        },
+        "compositions/donation.html": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\3f\\3fd214dbde9147b144855ac0c16958ffe1d4a7a88b2dd6873a4178f868868c19"
+        },
+        "compositions/flow.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\c1\\c1e06336b14dce873e4cb5e315f24c581fcc81478327614feb233f6b69166f49",
+          "after": null
+        },
+        "compositions/hook.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\96\\96a54f0ea0952a54ed4da4ca975aff307e22367641bfb5ef9a75b7c09bb15271",
+          "after": null
+        },
+        "compositions/impact.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\7e\\7e3ef03d2c4f63417844a430ce93212338acb876180acb00b91afefb077ecf8b",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\79\\79cade7ac9d4524b8a9cc40a6244654fb26b84648c6d34cb7c8abab6ce4a4cb2"
+        },
+        "compositions/outro.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\3d\\3dbbe14af1b8d376141012f79a19a3dda4c1a4d1200245df9412c723157c1c71",
+          "after": null
+        },
+        "compositions/problem.html": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\14\\149ba7b800ef991d4f8b4a64eae8304fb7d86b450ab87ca274c21dd7d6cd214d"
+        },
+        "compositions/redistribution.html": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\f0\\f084e937220eaa337d531a6bf05a35f3f785515f03f0e51a3f135ecde43cb2f0"
+        },
+        "compositions/reveal.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\e0\\e0a698bd7196ade833bfc9720146d9a1139fe66ad66d939a53b006af89638e9c",
+          "after": null
+        },
+        "compositions/showcase.html": {
+          "before": null,
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\07\\077541a7ae3a836ce9fbbd504338bb921eaaf9d1ac896eb0b4ed5371dd191061"
+        },
+        "compositions/tracking.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\a9\\a9467f9e717ae1b341184d8b9c9d2dec6f2d7682333ae4d4b62cc127e487442d",
+          "after": null
+        },
+        "index.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\21\\21d9a07e987e28a754900be68411b290e7ab2ee37cd0d61ba954e7e9d67a33be",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\7d\\7db392e8a29877bd99037f9a05c3bd83d14b91b5771e747f4658bce4c6bb3ea3"
+        }
+      }
+    },
+    "61803f18-0d37-4194-bda4-5de9e0612e94": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797719446610,
+      "endedAt": 1797719448371,
+      "files": {
+        "compositions/donation.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\3f\\3fd214dbde9147b144855ac0c16958ffe1d4a7a88b2dd6873a4178f868868c19",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\5c\\5cf86471bf86e53c7860d50ad4a4e9039210d3cfbd5b107681cfc00d8b67e22d"
+        },
+        "compositions/impact.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\79\\79cade7ac9d4524b8a9cc40a6244654fb26b84648c6d34cb7c8abab6ce4a4cb2",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\42\\4231c6a20245c1f75cc5a04b597efedb6491f560a803258e003bfc580cf4a834"
+        },
+        "compositions/redistribution.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\f0\\f084e937220eaa337d531a6bf05a35f3f785515f03f0e51a3f135ecde43cb2f0",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\5c\\5cc2bccacb57ef6db5e750f0c42aa32825f1da26e220c50b278a19f922b414b7"
+        },
+        "compositions/showcase.html": {
+          "before": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\07\\077541a7ae3a836ce9fbbd504338bb921eaaf9d1ac896eb0b4ed5371dd191061",
+          "after": "C:\\Users\\Harsh Mohite\\.cache\\hyperframes\\history\\3b0cde54-c73b-4638-9766-df0bbaef1c9a\\blobs\\e7\\e7442608f4ba351b9da09d6b5d7b9e7003a88f63fedac8534d9cabae414dd432"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "61803f18-0d37-4194-bda4-5de9e0612e94",
+      "id": "119ffd14-723c-4d3c-a797-e6a417926c03"
+    },
+    "revisions": {
+      "bf8a9388-8738-40d2-944a-544b5c24a88d": [
+        {
+          "id": "56360811-f3bf-42e6-abb8-8913fd082c66",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797718782381,
+          "contentHash": "42a0182f4b8fe04f6540b90074e49214519a06e9f50cd60b8825ce9172af72e1",
+          "revision": "bf8a9388-8738-40d2-944a-544b5c24a88d",
+          "inputFingerprint": "ddaa5dcb81f54780c0c9e1c328449ba84cc7879ce3c29f792b112ef7f533a205",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        }
+      ],
+      "1a7192ac-00b4-443c-a620-a35204ee4f25": [
+        {
+          "id": "2fdb3b4e-e28d-43df-9f4a-97787267d599",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797719273740,
+          "contentHash": "95507b6542e0057f23e0c9f7d5d835c17d5f69293b569778749b03a8a82c1dfb",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        }
+      ],
+      "61803f18-0d37-4194-bda4-5de9e0612e94": [
+        {
+          "id": "119ffd14-723c-4d3c-a797-e6a417926c03",
+          "scope": "project",
+          "report": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\checks\\119ffd14-723c-4d3c-a797-e6a417926c03.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797719464293,
+          "contentHash": "a93ae65f8ecfaa46b6394d8882d4962f811d7d96cf8f413aa6a6560f6665cd8a",
+          "revision": "61803f18-0d37-4194-bda4-5de9e0612e94",
+          "inputFingerprint": "f11b9532663ea161bfaa126bf35d0cd2600da5abdae4168c0c0afbce60810005",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+        "scope": "project",
+        "report": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\checks\\4eb4e1c4-c141-422d-85a6-f2d87fa6a515.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": true,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "db71e8ec822356d978896570303ea507e3ede52253091bad802f27861e70cb5a",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-crop-0"
+    },
+    "revisions": {
+      "1a7192ac-00b4-443c-a620-a35204ee4f25": [
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-0",
+          "time": 1.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320654,
+          "contentHash": "c959f20a4c513c4b73ecf4099aeb903b4702873a79f3e67e4f20196365bd1d69",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-1",
+          "time": 4.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320656,
+          "contentHash": "7d45f482ce4a4c989c4ce3d073e30b303eee0f62a9654a56302b45c647b26bd7",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-2",
+          "time": 8.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320657,
+          "contentHash": "86c2faf7d9e444c9bce6cac2a55530af64db3d12cbf9d05ceb7dd0f8b368abf0",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-3",
+          "time": 11.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320658,
+          "contentHash": "f138254ce9ba3631395d0b744190e06a48f494f902cd6a371fab3f44f369fb1d",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-4",
+          "time": 13.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320659,
+          "contentHash": "0cc1ba0430e4f21a9946866c62ac12ece2138a94224d65b1db14df02df16571f",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-5",
+          "time": 17.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320660,
+          "contentHash": "a4a3c427c43deb57596c82ea6a487e23c15308efce16f0cfa3e0726acb362107",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-6",
+          "time": 20.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320662,
+          "contentHash": "e1cbd73dea52e93c8e098801b9d98279ab0b9ed95b1e0be20276aa3c9040bdf6",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        },
+        {
+          "scope": "full",
+          "id": "c663ccf9-9451-4bcb-8e88-c3cd12a31cbe-7",
+          "time": 23.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797719320663,
+          "contentHash": "5e51757ba2ee332a2afbccb257ed5869257c3ba914c45e08d41a1d353de04e25",
+          "revision": "1a7192ac-00b4-443c-a620-a35204ee4f25",
+          "inputFingerprint": "906a813c44b523282abaf41e35766b025561891771e0a9eb52ad4283cd84881b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6657588d-9031-4278-8744-407322881702"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-0",
+        "scope": "full",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-00-at-1.3s.png",
+        "time": 1.278,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "width": 1920,
+          "height": 1080
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "c2a1298a2fa7fd5066d189dd042decd46885d20d817c1e2bac0a79bfe3bffab2",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-1",
+        "scope": "full",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-01-at-6.4s.png",
+        "time": 6.389,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "width": 1920,
+          "height": 1080
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "68d73a94f8b96617ea98dd15f5bdda198c4c8f3620343976fc575725430c02ee",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-2",
+        "scope": "full",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-02-at-11.5s.png",
+        "time": 11.5,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "width": 1920,
+          "height": 1080
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "cb5a114e29ccdf20fbec4bcbbcd6161dde8e1d6e07a3e83f6115c868c2fe19e1",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-3",
+        "scope": "full",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-03-at-16.6s.png",
+        "time": 16.611,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "width": 1920,
+          "height": 1080
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "19975243c3fe0547d68866ca09cde2177f2d55d7a07c7d4956c5128de3d8f61c",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-4",
+        "scope": "full",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-04-at-21.7s.png",
+        "time": 21.722,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "width": 1920,
+          "height": 1080
+        },
+        "createdAt": 1797718666697,
+        "contentHash": "b1a079da45ad658ddc00acba08e6a5eb488620e2e98c98c49b3148c446c5734b",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515-crop-0",
+        "scope": "finding",
+        "image": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\finding-00-content_overlap.png",
+        "time": 8.944,
+        "metadata": {
+          "checkId": "4eb4e1c4-c141-422d-85a6-f2d87fa6a515",
+          "finding": {
+            "filename": "finding-00-content_overlap.png",
+            "time": 8.944,
+            "bbox": {
+              "x": 407.31,
+              "y": 740.95,
+              "width": 294.21,
+              "height": 33.04
+            }
+          },
+          "width": 1029,
+          "height": 243
+        },
+        "createdAt": 1797718666698,
+        "contentHash": "1f6ac3d56bb194a244c79dabb0cb52b85569b198bd77cdb41494c61b19333691",
+        "revision": null,
+        "inputFingerprint": "b02af81af454c602b6c6654a5799181f3b3c08bd994b683001a519827985a414",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "6657588d-9031-4278-8744-407322881702",
+      "completedAt": 1797719592137,
+      "output": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\brag.mp4",
+      "status": "completed",
+      "revision": "61803f18-0d37-4194-bda4-5de9e0612e94"
+    },
+    "retainedRevisions": [
+      "61803f18-0d37-4194-bda4-5de9e0612e94"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

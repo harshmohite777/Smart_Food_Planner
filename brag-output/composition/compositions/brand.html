@@ -1,0 +1,170 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #101A17;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+      color: #FFFFFF;
+    }
+    .br-glow-main {
+      position: absolute;
+      width: 1240px;
+      height: 1240px;
+      left: 50%;
+      top: 50%;
+      margin-left: -620px;
+      margin-top: -620px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(8, 127, 91, 0.44) 0%, rgba(34, 197, 94, 0.14) 36%, transparent 70%);
+      pointer-events: none;
+    }
+    .br-glow-lime {
+      position: absolute;
+      width: 720px;
+      height: 720px;
+      left: 50%;
+      top: 44%;
+      margin-left: -360px;
+      margin-top: -360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(183, 241, 113, 0.16) 0%, transparent 64%);
+      pointer-events: none;
+    }
+    .br-ring {
+      position: absolute;
+      width: 820px;
+      height: 820px;
+      left: 50%;
+      top: 50%;
+      margin-left: -410px;
+      margin-top: -410px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(183, 241, 113, 0.14);
+      pointer-events: none;
+    }
+    .br-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 120px;
+    }
+    .br-logo-glass {
+      width: 156px;
+      height: 156px;
+      border-radius: 36px;
+      background: #FFFFFF;
+      border: 2px solid rgba(183, 241, 113, 0.55);
+      box-shadow: 0 24px 60px rgba(8, 127, 91, 0.42), 0 0 0 10px rgba(34, 197, 94, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      margin-bottom: 38px;
+    }
+    .br-logo-glass img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .br-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 24px;
+      border-radius: 999px;
+      background: rgba(8, 127, 91, 0.30);
+      border: 1px solid rgba(183, 241, 113, 0.36);
+      color: #B7F171;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .br-wordmark {
+      font-family: "Outfit", sans-serif;
+      font-size: 118px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.02;
+      color: #FFFFFF;
+      margin-bottom: 20px;
+    }
+    .br-wordmark span {
+      color: #B7F171;
+    }
+    .br-tagline {
+      font-family: "Outfit", sans-serif;
+      font-size: 46px;
+      font-weight: 600;
+      color: #D5E3DD;
+      letter-spacing: -0.015em;
+    }
+    .br-accent-line {
+      width: 96px;
+      height: 4px;
+      border-radius: 999px;
+      background: #22C55E;
+      margin-top: 32px;
+    }
+  </style>
+  <div id="root" data-composition-id="brand" data-width="1920" data-height="1080">
+    <div id="br-glow-main" class="br-glow-main" data-layout-ignore></div>
+    <div id="br-glow-lime" class="br-glow-lime" data-layout-ignore></div>
+    <div id="br-ring" class="br-ring" data-layout-ignore></div>
+    <div class="br-stage" id="br-stage">
+      <div class="br-logo-glass" id="br-logo">
+        <img src="assets/mealmitra-icon.png" alt="MealMitra logo" />
+      </div>
+      <div class="br-kicker" id="br-kicker">Smart Food Rescue Platform</div>
+      <h1 class="br-wordmark" id="br-wordmark">Meal<span>Mitra</span></h1>
+      <p class="br-tagline" id="br-tagline">Save Food. Share Hope.</p>
+      <div class="br-accent-line" id="br-line" data-layout-ignore></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Frame 0 already shows logo & wordmark cleanly for instant presence
+    tl.fromTo("#br-logo", { scale: 0.90, y: 12 }, { scale: 1, y: 0, duration: 0.52, ease: "expo.out" }, 0);
+    tl.fromTo("#br-kicker", { opacity: 0.65, y: 8 }, { opacity: 1, y: 0, duration: 0.42, ease: "power4.out" }, 0.08);
+    tl.fromTo("#br-wordmark", { opacity: 1, y: 10 }, { opacity: 1, y: 0, duration: 0.46, ease: "power4.out" }, 0);
+    tl.fromTo("#br-tagline", { opacity: 0, y: 14, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.44, ease: "power4.out" }, 0.34);
+    tl.fromTo("#br-line", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.48, ease: "power3.out" }, 0.58);
+
+    // Subtle audio-reactive glow breathing (vol-12 beats 0..2.73s)
+    const brBeats = [
+      { t: 0.56, rms: 0.48 },
+      { t: 1.09, rms: 0.21 },
+      { t: 1.64, rms: 0.46 },
+      { t: 2.19, rms: 0.40 },
+    ];
+    brBeats.forEach((b) => {
+      tl.to("#br-glow-main", {
+        opacity: 0.72 + b.rms * 0.55,
+        scale: 0.96 + b.rms * 0.09,
+        duration: 0.24,
+        ease: "power2.out",
+      }, b.t);
+      tl.to("#br-glow-main", {
+        opacity: 0.75,
+        scale: 1,
+        duration: 0.26,
+        ease: "power1.inOut",
+      }, b.t + 0.24);
+    });
+    tl.fromTo("#br-ring", { scale: 0.92, opacity: 0.35 }, { scale: 1.08, opacity: 0.8, duration: 2.6, ease: "power1.out" }, 0);
+
+    // Clean exit
+    tl.to("#br-stage", { opacity: 0, scale: 0.96, filter: "blur(8px)", duration: 0.26, ease: "power3.in" }, 2.72);
+
+    window.__timelines["brand"] = tl;
+  </script>
+</template>

@@ -1,0 +1,199 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #101A17;
+      overflow: hidden;
+      font-family: "Inter", sans-serif;
+      color: #FFFFFF;
+    }
+    .dn-glow {
+      position: absolute;
+      width: 1120px;
+      height: 1120px;
+      right: -120px;
+      top: -120px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(8, 127, 91, 0.34) 0%, transparent 68%);
+      pointer-events: none;
+    }
+    .dn-wrap {
+      position: absolute;
+      inset: 0;
+      padding: 64px 96px;
+      display: grid;
+      grid-template-columns: 0.42fr 1.58fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .dn-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .dn-eyebrow {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: #B7F171;
+      margin-bottom: 14px;
+    }
+    .dn-title {
+      font-family: "Outfit", sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+      margin-bottom: 34px;
+    }
+    .dn-feature {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      margin-bottom: 14px;
+      font-size: 22px;
+      font-weight: 600;
+      color: #E6F0EC;
+    }
+    .dn-feature.hi {
+      background: rgba(8, 127, 91, 0.34);
+      border-color: rgba(183, 241, 113, 0.42);
+      color: #FFFFFF;
+    }
+    .dn-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #22C55E;
+      flex-shrink: 0;
+    }
+    .dn-dot.lime {
+      background: #B7F171;
+    }
+    .dn-browser {
+      background: rgba(20, 32, 28, 0.92);
+      border: 1.5px solid rgba(34, 197, 94, 0.32);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 36px 80px rgba(0, 0, 0, 0.56);
+      display: flex;
+      flex-direction: column;
+      height: 820px;
+    }
+    .dn-bar {
+      height: 44px;
+      background: #14221E;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+    .dn-dots { display: flex; gap: 8px; }
+    .dn-d { width: 12px; height: 12px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); }
+    .dn-d.g { background: #22C55E; }
+    .dn-url {
+      font-size: 16px;
+      color: #D5E3DD;
+      font-weight: 500;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+    .dn-stage {
+      position: relative;
+      flex: 1;
+      overflow: hidden;
+      background: #FAF8F5;
+    }
+    .dn-shot {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+    #dn-shot-1 { opacity: 1; }
+    #dn-shot-2 { opacity: 0; }
+    #dn-shot-3 { opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="donation" data-width="1920" data-height="1080">
+    <div id="dn-glow" class="dn-glow" data-layout-ignore></div>
+    <div class="dn-wrap" id="dn-wrap">
+      <div class="dn-left">
+        <div class="dn-eyebrow" id="dn-eyebrow">Donor Portal</div>
+        <h2 class="dn-title" id="dn-title">Post Surplus Food in Steps.</h2>
+
+        <div class="dn-feature hi" id="dn-f1">
+          <span class="dn-dot lime"></span>
+          <span>Food Details &amp; Category</span>
+        </div>
+        <div class="dn-feature" id="dn-f2">
+          <span class="dn-dot"></span>
+          <span>Quantity (45 kg / Servings)</span>
+        </div>
+        <div class="dn-feature" id="dn-f3">
+          <span class="dn-dot"></span>
+          <span>Location &amp; Pickup Window</span>
+        </div>
+        <div class="dn-feature" id="dn-f4">
+          <span class="dn-dot lime"></span>
+          <span>Expiry &amp; Safety Info</span>
+        </div>
+      </div>
+
+      <div class="dn-browser" id="dn-browser">
+        <div class="dn-bar" data-layout-ignore>
+          <div class="dn-dots">
+            <span class="dn-d"></span><span class="dn-d"></span><span class="dn-d g"></span>
+          </div>
+          <div class="dn-url" id="dn-url">localhost:5173 — Donor Portal</div>
+        </div>
+        <div class="dn-stage">
+          <img id="dn-shot-1" class="dn-shot" src="assets/captures/donor-dashboard.png" alt="Donor dashboard" />
+          <img id="dn-shot-2" class="dn-shot" src="assets/captures/create-donation-filled.png" alt="Create food donation step 1" />
+          <img id="dn-shot-3" class="dn-shot" src="assets/captures/create-donation-details.png" alt="Create food donation step 2 safety and expiry" />
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#dn-eyebrow", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.34, ease: "power4.out" }, 0.04);
+    tl.fromTo("#dn-title", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.44, ease: "power4.out" }, 0.08);
+    tl.fromTo("#dn-browser", { opacity: 0, x: 42, scale: 0.96 }, { opacity: 1, x: 0, scale: 1, duration: 0.54, ease: "expo.out" }, 0.06);
+
+    tl.fromTo("#dn-f1", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.34, ease: "power3.out" }, 0.24);
+    tl.fromTo("#dn-f2", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.34, ease: "power3.out" }, 0.54);
+    tl.fromTo("#dn-f3", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.34, ease: "power3.out" }, 0.84);
+    tl.fromTo("#dn-f4", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.34, ease: "power3.out" }, 1.14);
+
+    // Smoothly transition Donor Dashboard → Step 1 Create Donation (1.35s) → Step 2 Safety & Expiry (3.11s, beat-locked global 13.11s!)
+    tl.to("#dn-shot-1", { opacity: 0, duration: 0.32, ease: "power2.inOut" }, 1.32);
+    tl.to("#dn-shot-2", { opacity: 1, duration: 0.34, ease: "power2.inOut" }, 1.35);
+
+    // Gentle zoom highlight onto filled food item & 45 kg fields
+    tl.fromTo("#dn-shot-2", { scale: 1.0 }, { scale: 1.04, duration: 1.4, ease: "power1.inOut" }, 1.45);
+
+    // beat-locked: 13.11s global → 3.11s local (strong cue 0.98)
+    tl.to("#dn-shot-2", { opacity: 0, duration: 0.28, ease: "power2.inOut" }, 2.75);
+    tl.to("#dn-shot-3", { opacity: 1, duration: 0.34, ease: "power2.out" }, 2.78);
+    tl.fromTo("#dn-shot-3", { scale: 1.0 }, { scale: 1.03, duration: 1.0, ease: "power1.out" }, 2.82);
+
+    // Clean exit
+    tl.to("#dn-wrap", { opacity: 0, x: -34, duration: 0.26, ease: "power3.in" }, 3.72);
+
+    window.__timelines["donation"] = tl;
+  </script>
+</template>

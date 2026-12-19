@@ -1,0 +1,1367 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_fullscreen_overlay_starts_visible",
+        "severity": "error",
+        "message": "Full-frame overlay \"#badge-avail\" starts visible before its first GSAP opacity tween at 0.00s. It will cover earlier render frames, often as a blank/white video.",
+        "selector": "#badge-avail",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\compositions\\flow.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `opacity: 0` to \"#badge-avail\" in CSS/inline styles, or add an immediate `gsap.set(\"#badge-avail\", { opacity: 0 })` (outside the timeline) before the reveal tween."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#cf-\" for y, opacity between 3.78s and 3.79s.",
+        "selector": "#cf-",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\compositions\\tracking.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "gsap_fullscreen_overlay_starts_visible",
+        "severity": "error",
+        "message": "Full-frame overlay \"#pill-pending\" starts visible before its first GSAP opacity tween at 0.00s. It will cover earlier render frames, often as a blank/white video.",
+        "selector": "#pill-pending",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\compositions\\tracking.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `opacity: 0` to \"#pill-pending\" in CSS/inline styles, or add an immediate `gsap.set(\"#pill-pending\", { opacity: 0 })` (outside the timeline) before the reveal tween."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-hook\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-reveal\" is 0.14s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.14s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-post-click\" is 0.01s but its slot (data-duration) is 0.25s — the slot is shortened to the media length when rendered. Set data-duration to ~0.01s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-step-accepted\" is 0.25s but its slot (data-duration) is 0.35s — the slot is shortened to the media length when rendered. Set data-duration to ~0.25s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-step-picked\" is 0.25s but its slot (data-duration) is 0.35s — the slot is shortened to the media length when rendered. Set data-duration to ~0.25s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-impact\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-outro\" is 0.66s but its slot (data-duration) is 2.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.66s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "23",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 2,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 8.944,
+        "selector": "#flow-post-btn > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 407.31,
+          "top": 740.95,
+          "right": 701.52,
+          "bottom": 773.99,
+          "width": 294.21,
+          "height": 33.04
+        },
+        "containerSelector": "#flow-post-btn-done",
+        "text": "Post New Food Donation",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/flow.html",
+        "bbox": {
+          "x": 407.31,
+          "y": 740.95,
+          "width": 294.21,
+          "height": 33.04
+        },
+        "firstSeen": 8.866,
+        "lastSeen": 11.307,
+        "occurrences": 21,
+        "heldMs": 2441.000000000001,
+        "times": [
+          8.866,
+          8.944,
+          8.994,
+          9.123,
+          9.251,
+          9.38,
+          9.508,
+          9.637,
+          9.765,
+          9.894,
+          10.022,
+          10.151,
+          10.279,
+          10.408,
+          10.536,
+          10.665,
+          10.793,
+          10.922,
+          11.05,
+          11.179,
+          11.307
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 3.833,
+        "selector": "#rev-hero-img",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1074.28,
+          "top": 235.44,
+          "right": 1791.7,
+          "bottom": 657.61,
+          "width": 717.42,
+          "height": 422.17
+        },
+        "containerSelector": "div.rev-photo-frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 1084.73,
+          "top": 241.59,
+          "right": 1781.25,
+          "bottom": 651.47,
+          "width": 696.53,
+          "height": 409.88
+        },
+        "overflow": {
+          "left": 10.45,
+          "right": 10.45,
+          "top": 6.15,
+          "bottom": 6.14
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "rev-hero-img",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/reveal.html",
+        "bbox": {
+          "x": 1074.28,
+          "y": 235.44,
+          "width": 717.42,
+          "height": 422.17
+        },
+        "firstSeen": 3.833,
+        "lastSeen": 3.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.833
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 8.944,
+        "selector": "#flow-post-btn > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 407.31,
+          "top": 740.95,
+          "right": 701.52,
+          "bottom": 773.99,
+          "width": 294.21,
+          "height": 33.04
+        },
+        "containerSelector": "#flow-post-btn-done",
+        "text": "Post New Food Donation",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/flow.html",
+        "bbox": {
+          "x": 407.31,
+          "y": 740.95,
+          "width": 294.21,
+          "height": 33.04
+        },
+        "firstSeen": 8.944,
+        "lastSeen": 8.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.944
+        ]
+      }
+    ],
+    "duration": 23,
+    "samples": [
+      1.278,
+      3.833,
+      6.389,
+      8.944,
+      11.5,
+      14.056,
+      16.611,
+      19.167,
+      21.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.278,
+      6.389,
+      11.5,
+      16.611,
+      21.722
+    ],
+    "checked": 31,
+    "passed": 31
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Zero Food Waste Movement\" renders at 24 px for 3.25 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Zero Food Waste Movement",
+        "selector": "#hook-pill > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 769.94,
+          "y": 338.27,
+          "width": 402.12,
+          "height": 29
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 3.25,
+        "elements": [
+          {
+            "selector": "#hook-pill > span:nth-of-type(2)",
+            "text": "Zero Food Waste Movement",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 3.25
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Connect restaurants, caterers, and food businesses direct...\" (15 words) is on screen 3.37 s (±0.01 s), under its 3.75 s floor: hold it about 0.5 s + 0.3 s a word (5.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Connect restaurants, caterers, and food businesses directly with verified NGOs and shelters in real time.",
+        "selector": "#rev-copy",
+        "dataAttributes": {},
+        "sourceFile": "compositions/reveal.html",
+        "bbox": {
+          "x": 112,
+          "y": 576.02,
+          "width": 686.61,
+          "height": 75.44000000000005
+        },
+        "time": 3.672,
+        "words": 15,
+        "seconds": 3.367,
+        "floorSeconds": 3.75,
+        "measured": [
+          {
+            "time": 3.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.75,
+            "opacity": 0.82,
+            "heightPx": 75
+          },
+          {
+            "time": 3.875,
+            "opacity": 0.99,
+            "heightPx": 75
+          },
+          {
+            "time": 4,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 4.125,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.625,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.75,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.875,
+            "opacity": 0.99,
+            "heightPx": 75
+          },
+          {
+            "time": 7,
+            "opacity": 0.68,
+            "heightPx": 75
+          },
+          {
+            "time": 7.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.375,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 11 text elements stay under it for 0.5 s or more, the smallest \"Avg. 45 min response\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Avg. 45 min response",
+        "selector": "div.rev-float-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/reveal.html",
+        "bbox": {
+          "x": 1121.84,
+          "y": 856.76,
+          "width": 202.32,
+          "height": 23.45
+        },
+        "time": 4.125,
+        "times": [
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.5,
+          3.875,
+          3.875,
+          4,
+          4,
+          4.125,
+          4.125
+        ],
+        "fontPx": 19.54,
+        "floorPx": 28,
+        "seconds": 3,
+        "elements": [
+          {
+            "selector": "div.rev-float-sub",
+            "text": "Avg. 45 min response",
+            "fontPx": 19.54,
+            "time": 4.125,
+            "seconds": 3
+          },
+          {
+            "selector": "div.rev-live-pill > span:nth-of-type(2)",
+            "text": "100+ Meals Available Now",
+            "fontPx": 19.7,
+            "time": 3.5,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.rev-veg-badge",
+            "text": "Veg",
+            "fontPx": 19.7,
+            "time": 3.5,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#rev-trust > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "100% Free Service",
+            "fontPx": 21,
+            "time": 4,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#rev-trust > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Verified NGO Network",
+            "fontPx": 21,
+            "time": 4,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.rev-card-donor",
+            "text": "Donated by Taj Imperial Kitchen",
+            "fontPx": 21.67,
+            "time": 3.5,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.rev-meta-time",
+            "text": "Expires in 4 hours",
+            "fontPx": 21.67,
+            "time": 3.5,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.rev-float-title",
+            "text": "Fast Pickup",
+            "fontPx": 23.45,
+            "time": 4.125,
+            "seconds": 3
+          },
+          {
+            "selector": "div.rev-btn-primary",
+            "text": "Donate Food Now",
+            "fontPx": 24,
+            "time": 3.875,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.rev-btn-secondary",
+            "text": "Browse Food →",
+            "fontPx": 24,
+            "time": 3.875,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.rev-meta-qty",
+            "text": "45 Servings",
+            "fontPx": 25.62,
+            "time": 3.5,
+            "seconds": 3.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 27 text elements stay under it for 0.5 s or more, the smallest \"Cooked Food\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Cooked Food",
+        "selector": "span.flow-cat-lbl",
+        "dataAttributes": {},
+        "sourceFile": "compositions/flow.html",
+        "bbox": {
+          "x": 1084.35,
+          "y": 645.26,
+          "width": 144.34,
+          "height": 20.85
+        },
+        "time": 8.875,
+        "times": [
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          7.375,
+          8.875,
+          8.875,
+          8.875,
+          8.875,
+          8.875,
+          8.875,
+          8.875,
+          10.125,
+          10.125,
+          10.125,
+          10.125
+        ],
+        "fontPx": 17.87,
+        "floorPx": 28,
+        "seconds": 2.625,
+        "elements": [
+          {
+            "selector": "span.flow-cat-lbl",
+            "text": "Cooked Food",
+            "fontPx": 17.87,
+            "time": 8.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "span.flow-exp-lbl",
+            "text": "Expires in 4 hours",
+            "fontPx": 17.87,
+            "time": 8.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "div.flow-toast-sub",
+            "text": "Pickup request accepted by donor",
+            "fontPx": 18,
+            "time": 10.125,
+            "seconds": 1.375
+          },
+          {
+            "selector": "div.flow-toast-pill",
+            "text": "Accepted",
+            "fontPx": 18,
+            "time": 10.125,
+            "seconds": 1.375
+          },
+          {
+            "selector": "div.badge-veg",
+            "text": "Veg",
+            "fontPx": 18.86,
+            "time": 8.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#badge-avail",
+            "text": "Available",
+            "fontPx": 18.86,
+            "time": 8.875,
+            "seconds": 1.25
+          },
+          {
+            "selector": "div.flow-steps-bar > div:nth-of-type(1)",
+            "text": "Food Items",
+            "fontPx": 19,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-steps-bar > div:nth-of-type(2)",
+            "text": "Details",
+            "fontPx": 19,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-steps-bar > div:nth-of-type(3)",
+            "text": "Method",
+            "fontPx": 19,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-steps-bar > div:nth-of-type(4)",
+            "text": "Pickup",
+            "fontPx": 19,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-step-chip.active",
+            "text": "Review",
+            "fontPx": 19,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-panel-kicker",
+            "text": "Donor Listing Wizard • Review",
+            "fontPx": 19,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#flow-panel > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Food Item",
+            "fontPx": 19,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "div.flow-row-2 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Quantity",
+            "fontPx": 19,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "div.flow-row-2 > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Food Type",
+            "fontPx": 19,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#flow-panel > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "Handover Method",
+            "fontPx": 19,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#badge-acc",
+            "text": "Accepted",
+            "fontPx": 19,
+            "time": 10.125,
+            "seconds": 1.375
+          },
+          {
+            "selector": "div.flow-card-sub",
+            "text": "Donated by Taj Imperial Kitchen",
+            "fontPx": 19.86,
+            "time": 8.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "div.flow-qty-pill",
+            "text": "45 Servings",
+            "fontPx": 20.85,
+            "time": 8.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "div.flow-eyebrow",
+            "text": "Live Donor → NGO Flow",
+            "fontPx": 21,
+            "time": 7.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.flow-toast-title",
+            "text": "Community Food Shelter",
+            "fontPx": 22,
+            "time": 10.125,
+            "seconds": 1.375
+          },
+          {
+            "selector": "#flow-panel > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Fresh Biryani & Curry Servings",
+            "fontPx": 24,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "div.flow-row-2 > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "45 Servings",
+            "fontPx": 24,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "div.flow-row-2 > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Veg",
+            "fontPx": 24,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#flow-panel > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "NGO / Volunteer Pickup",
+            "fontPx": 24,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#flow-post-btn > span:nth-of-type(1)",
+            "text": "Post New Food Donation",
+            "fontPx": 25.88,
+            "time": 7.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#flow-post-btn-done",
+            "text": "✓ Posted to Live Catalog",
+            "fontPx": 26,
+            "time": 8.875,
+            "seconds": 2.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 19 text elements stay under it for 0.5 s or more, the smallest \"Donor\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Donor",
+        "selector": "#trk-info-row > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tracking.html",
+        "bbox": {
+          "x": 139,
+          "y": 773.26,
+          "width": 71.69,
+          "height": 21
+        },
+        "time": 11.875,
+        "times": [
+          11.625,
+          11.625,
+          11.625,
+          11.75,
+          11.75,
+          11.75,
+          11.75,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          12.75,
+          13.75,
+          14.875
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 4.5,
+        "elements": [
+          {
+            "selector": "#trk-info-row > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Donor",
+            "fontPx": 18,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Receiver NGO",
+            "fontPx": 18,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Volunteer Partner",
+            "fontPx": 18,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Prepared & packed hygienically",
+            "fontPx": 19,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "45 meals scheduled for distribution",
+            "fontPx": 19,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "Vehicle MH-12-AB-1234 • Verified",
+            "fontPx": 19,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.trk-rail-wrap > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "NGO requested pickup",
+            "fontPx": 19.97,
+            "time": 11.75,
+            "seconds": 4.625
+          },
+          {
+            "selector": "div.trk-rail-wrap > div:nth-of-type(4) > div:nth-of-type(3)",
+            "text": "Donor accepted the request",
+            "fontPx": 19.97,
+            "time": 11.75,
+            "seconds": 4.625
+          },
+          {
+            "selector": "div.trk-rail-wrap > div:nth-of-type(5) > div:nth-of-type(3)",
+            "text": "Food collected from donor",
+            "fontPx": 19.97,
+            "time": 11.75,
+            "seconds": 4.625
+          },
+          {
+            "selector": "div.trk-rail-wrap > div:nth-of-type(6) > div:nth-of-type(3)",
+            "text": "Food delivered to those in need",
+            "fontPx": 19.97,
+            "time": 11.75,
+            "seconds": 4.625
+          },
+          {
+            "selector": "div.trk-eyebrow",
+            "text": "Real-Time Handover Timeline",
+            "fontPx": 21,
+            "time": 11.625,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#pill-pending",
+            "text": "Status: Pending",
+            "fontPx": 23,
+            "time": 11.625,
+            "seconds": 1
+          },
+          {
+            "selector": "#pill-accepted",
+            "text": "Status: Accepted",
+            "fontPx": 23,
+            "time": 12.75,
+            "seconds": 1
+          },
+          {
+            "selector": "#pill-picked",
+            "text": "Status: Picked Up",
+            "fontPx": 23,
+            "time": 13.75,
+            "seconds": 1.125
+          },
+          {
+            "selector": "#pill-delivered",
+            "text": "✓ Delivered",
+            "fontPx": 23,
+            "time": 14.875,
+            "seconds": 1.5
+          },
+          {
+            "selector": "div.trk-subtitle",
+            "text": "Fresh Biryani & Curry Servings • 45 Servings • Veg",
+            "fontPx": 24,
+            "time": 11.625,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Taj Imperial Kitchen",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Community Food Shelter",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#trk-info-row > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "Aarav S.",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Community Impact\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Community Impact",
+        "selector": "#imp-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/impact.html",
+        "bbox": {
+          "x": 815.08,
+          "y": 322.84,
+          "width": 289.84,
+          "height": 28
+        },
+        "time": 16.5,
+        "times": [
+          16.5,
+          16.75,
+          16.875,
+          17,
+          18.375
+        ],
+        "fontPx": 22.97,
+        "floorPx": 28,
+        "seconds": 1.75,
+        "elements": [
+          {
+            "selector": "#imp-eyebrow",
+            "text": "Community Impact",
+            "fontPx": 22.97,
+            "time": 16.5,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#imp-c4 > div:nth-of-type(2)",
+            "text": "CO₂ Emissions Saved",
+            "fontPx": 24.34,
+            "time": 18.375,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#imp-c3 > div:nth-of-type(2)",
+            "text": "Verified NGO Partners",
+            "fontPx": 24.71,
+            "time": 17,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#imp-c2 > div:nth-of-type(2)",
+            "text": "Active Food Donors",
+            "fontPx": 24.74,
+            "time": 16.875,
+            "seconds": 1.375
+          },
+          {
+            "selector": "#imp-c1 > div:nth-of-type(2)",
+            "text": "Meals Rescued",
+            "fontPx": 24.77,
+            "time": 16.75,
+            "seconds": 1.5
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"MealMitra\" (1 word) is on screen 1.87 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "MealMitra",
+        "selector": "#out-wordmark",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 713.72,
+          "y": 477.92,
+          "width": 492.55999999999995,
+          "height": 136.00000000000006
+        },
+        "time": 21.133,
+        "words": 1,
+        "seconds": 1.871,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 20.875,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.25,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21.375,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21.5,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21.625,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 22.5,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 22.625,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 22.75,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 136
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Every Meal Deserves a Purpose.\" (5 words) is on screen 1.87 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Every Meal Deserves a Purpose.",
+        "selector": "#out-tagline",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 681.86,
+          "y": 623.08,
+          "width": 556.2700000000001,
+          "height": 50
+        },
+        "time": 21.133,
+        "words": 5,
+        "seconds": 1.871,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 20.875,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 21,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 21.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.25,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 21.375,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 21.5,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 21.625,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 22.5,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 22.625,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 22.75,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 22.875,
+            "opacity": 1,
+            "heightPx": 50
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"100% Free Service\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "100% Free Service",
+        "selector": "div.out-pill.primary",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 537.78,
+          "y": 735.5,
+          "width": 199.11,
+          "height": 26
+        },
+        "time": 21.25,
+        "times": [
+          21.25,
+          21.25,
+          21.25
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 1.75,
+        "elements": [
+          {
+            "selector": "div.out-pill.primary",
+            "text": "100% Free Service",
+            "fontPx": 22,
+            "time": 21.25,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#out-pills > div:nth-of-type(2)",
+            "text": "Verified NGO Network",
+            "fontPx": 22,
+            "time": 21.25,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#out-pills > div:nth-of-type(3)",
+            "text": "Tracked Pickup Delivery",
+            "fontPx": 22,
+            "time": 21.25,
+            "seconds": 1.75
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 184
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": true,
+    "files": [
+      ".hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-00-at-1.3s.png",
+      ".hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-01-at-6.4s.png",
+      ".hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-02-at-11.5s.png",
+      ".hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-03-at-16.6s.png",
+      ".hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\frame-04-at-21.7s.png"
+    ],
+    "times": [
+      1.278,
+      6.389,
+      11.5,
+      16.611,
+      21.722
+    ],
+    "findingFiles": [
+      "C:\\Users\\Harsh Mohite\\OneDrive\\Desktop\\Projects\\Smart Food Planner\\smart-food-donation-platform\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\9bfb1019-d0d0-4782-9778-054779538828\\finding-00-content_overlap.png"
+    ]
+  }
+}

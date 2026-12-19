@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"color-bg","type":"color","label":"Background Charcoal","default":"#101A17"},
+    {"id":"color-primary","type":"color","label":"Deep Emerald","default":"#087F5B"},
+    {"id":"color-secondary","type":"color","label":"Fresh Green","default":"#22C55E"},
+    {"id":"color-accent","type":"color","label":"Soft Lime","default":"#B7F171"},
+    {"id":"color-text","type":"color","label":"White Text","default":"#FFFFFF"},
+    {"id":"brand-name","type":"string","label":"Brand Name","default":"MealMitra"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>MealMitra — Smart Food Rescue Platform</title>
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html, body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #101A17;
+        font-family: "Inter", sans-serif;
+        color: #FFFFFF;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #101A17;
+      }
+    </style>
+    <script src="assets/lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="25"
+      data-width="1920"
+      data-height="1080"
+      data-fps="30"
+    >
+      <!-- Scene 1: Brand Reveal (0.00 - 3.00s) -->
+      <div
+        id="brand"
+        class="clip"
+        data-composition-id="brand"
+        data-composition-src="compositions/brand.html"
+        data-start="0"
+        data-duration="3.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 1;"
+      ></div>
+
+      <!-- Scene 2: The Problem (3.00 - 6.00s) -->
+      <div
+        id="problem"
+        class="clip"
+        data-composition-id="problem"
+        data-composition-src="compositions/problem.html"
+        data-start="3.00"
+        data-duration="3.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 2;"
+      ></div>
+
+      <!-- Scene 3: Platform Showcase (6.00 - 10.00s) -->
+      <div
+        id="showcase"
+        class="clip"
+        data-composition-id="showcase"
+        data-composition-src="compositions/showcase.html"
+        data-start="6.00"
+        data-duration="4.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 3;"
+      ></div>
+
+      <!-- Scene 4: Food Donation (10.00 - 14.00s) -->
+      <div
+        id="donation"
+        class="clip"
+        data-composition-id="donation"
+        data-composition-src="compositions/donation.html"
+        data-start="10.00"
+        data-duration="4.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 4;"
+      ></div>
+
+      <!-- Scene 5: Food Redistribution (14.00 - 18.00s) -->
+      <div
+        id="redistribution"
+        class="clip"
+        data-composition-id="redistribution"
+        data-composition-src="compositions/redistribution.html"
+        data-start="14.00"
+        data-duration="4.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 5;"
+      ></div>
+
+      <!-- Scene 6: Impact & Closing (18.00 - 25.00s) -->
+      <div
+        id="impact"
+        class="clip"
+        data-composition-id="impact"
+        data-composition-src="compositions/impact.html"
+        data-start="18.00"
+        data-duration="7.00"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+        style="z-index: 6;"
+      ></div>
+
+      <!-- Background Music Bed (track 10) -->
+      <audio
+        id="bg-music"
+        class="clip"
+        data-start="0"
+        data-duration="25"
+        data-track-index="10"
+        data-volume="0.30"
+        data-fade-in="0.5"
+        data-fade-out="2.4"
+        src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"
+      ></audio>
+
+      <!-- Subtle Cinematic SFX (track 11, non-overlapping) -->
+      <audio
+        id="sfx-brand"
+        class="clip"
+        data-start="0.12"
+        data-duration="0.4"
+        data-track-index="11"
+        data-volume="0.46"
+        src="assets/sfx/impact/impactSoft_medium_001.ogg"
+      ></audio>
+      <audio
+        id="sfx-problem"
+        class="clip"
+        data-start="3.02"
+        data-duration="0.4"
+        data-track-index="11"
+        data-volume="0.48"
+        src="assets/sfx/impact/impactSoft_medium_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-showcase"
+        class="clip"
+        data-start="6.04"
+        data-duration="0.4"
+        data-track-index="11"
+        data-volume="0.45"
+        src="assets/sfx/impact/impactSoft_medium_001.ogg"
+      ></audio>
+      <!-- beat-locked: 8.74s strong cue (0.99, beat drop!) -->
+      <audio
+        id="sfx-drop"
+        class="clip"
+        data-start="8.74"
+        data-duration="0.35"
+        data-track-index="11"
+        data-volume="0.54"
+        src="assets/sfx/interface/switch_007.ogg"
+      ></audio>
+      <audio
+        id="sfx-donation"
+        class="clip"
+        data-start="11.35"
+        data-duration="0.25"
+        data-track-index="11"
+        data-volume="0.55"
+        src="assets/sfx/interface/click_003.ogg"
+      ></audio>
+      <!-- beat-locked: 13.11s strong cue (0.98) -->
+      <audio
+        id="sfx-details"
+        class="clip"
+        data-start="13.11"
+        data-duration="0.35"
+        data-track-index="11"
+        data-volume="0.44"
+        src="assets/sfx/impact/footstep_wood_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-redist"
+        class="clip"
+        data-start="15.80"
+        data-duration="0.35"
+        data-track-index="11"
+        data-volume="0.46"
+        src="assets/sfx/impact/footstep_wood_002.ogg"
+      ></audio>
+      <audio
+        id="sfx-delivered"
+        class="clip"
+        data-start="17.10"
+        data-duration="0.9"
+        data-track-index="11"
+        data-volume="0.50"
+        src="assets/sfx/impact/impactBell_heavy_000.ogg"
+      ></audio>
+      <!-- beat-locked: 19.66s strong cue (0.96) -->
+      <audio
+        id="sfx-impact-lock"
+        class="clip"
+        data-start="19.66"
+        data-duration="0.4"
+        data-track-index="11"
+        data-volume="0.45"
+        src="assets/sfx/impact/impactSoft_medium_001.ogg"
+      ></audio>
+      <!-- beat-locked: 21.84s closing logo reveal -->
+      <audio
+        id="sfx-outro-bell"
+        class="clip"
+        data-start="21.84"
+        data-duration="2.6"
+        data-track-index="11"
+        data-volume="0.52"
+        src="assets/sfx/impact/impactBell_heavy_003.ogg"
+      ></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

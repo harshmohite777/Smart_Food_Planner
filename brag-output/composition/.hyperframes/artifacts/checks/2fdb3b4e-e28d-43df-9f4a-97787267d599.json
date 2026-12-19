@@ -1,0 +1,969 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-brand\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-problem\" is 0.14s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.14s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-showcase\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-donation\" is 0.01s but its slot (data-duration) is 0.25s — the slot is shortened to the media length when rendered. Set data-duration to ~0.01s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-details\" is 0.25s but its slot (data-duration) is 0.35s — the slot is shortened to the media length when rendered. Set data-duration to ~0.25s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-redist\" is 0.25s but its slot (data-duration) is 0.35s — the slot is shortened to the media length when rendered. Set data-duration to ~0.25s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-impact-lock\" is 0.19s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.19s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-outro-bell\" is 0.66s but its slot (data-duration) is 2.60s — the slot is shortened to the media length when rendered. Set data-duration to ~0.66s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "25",
+          "data-width": "1920",
+          "data-height": "1080",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 5,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#sh-shot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 93.03,
+          "top": 216.12,
+          "right": 1826.97,
+          "bottom": 1015.55,
+          "width": 1733.94,
+          "height": 799.43
+        },
+        "containerSelector": "div.sh-viewport",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 97,
+          "top": 219.23,
+          "right": 1823,
+          "bottom": 1015,
+          "width": 1726,
+          "height": 795.77
+        },
+        "overflow": {
+          "left": 3.97,
+          "right": 3.97,
+          "top": 3.11
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "sh-shot",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/showcase.html",
+        "bbox": {
+          "x": 93.03,
+          "y": 216.12,
+          "width": 1733.94,
+          "height": 799.43
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 9.722,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          6.944,
+          9.722
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.5,
+        "selector": "#dn-shot-2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 474.61,
+          "top": 161.46,
+          "right": 1846.19,
+          "bottom": 962.54,
+          "width": 1371.59,
+          "height": 801.09
+        },
+        "containerSelector": "div.dn-stage",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 497.8,
+          "top": 175,
+          "right": 1823,
+          "bottom": 949,
+          "width": 1325.2,
+          "height": 774
+        },
+        "overflow": {
+          "left": 23.19,
+          "right": 23.19,
+          "top": 13.54,
+          "bottom": 13.54
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "dn-shot-2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/donation.html",
+        "bbox": {
+          "x": 474.61,
+          "y": 161.46,
+          "width": 1371.59,
+          "height": 801.09
+        },
+        "firstSeen": 12.5,
+        "lastSeen": 12.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 15.278,
+        "selector": "#rd-img-left",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 85.63,
+          "top": 283.93,
+          "right": 944.37,
+          "bottom": 856.42,
+          "width": 858.73,
+          "height": 572.49
+        },
+        "containerSelector": "#rd-f-left > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 89,
+          "top": 286.17,
+          "right": 941,
+          "bottom": 854.17,
+          "width": 852,
+          "height": 568
+        },
+        "overflow": {
+          "left": 3.37,
+          "right": 3.37,
+          "top": 2.24,
+          "bottom": 2.25
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "rd-img-left",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/redistribution.html",
+        "bbox": {
+          "x": 85.63,
+          "y": 283.93,
+          "width": 858.73,
+          "height": 572.49
+        },
+        "firstSeen": 15.278,
+        "lastSeen": 15.278,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.278
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 15.278,
+        "selector": "#rd-img-right",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 976.57,
+          "top": 284.55,
+          "right": 1833.43,
+          "bottom": 855.79,
+          "width": 856.86,
+          "height": 571.24
+        },
+        "containerSelector": "#rd-f-right > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 979,
+          "top": 286.17,
+          "right": 1831,
+          "bottom": 854.17,
+          "width": 852,
+          "height": 568
+        },
+        "overflow": {
+          "left": 2.43,
+          "right": 2.43
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "rd-img-right",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/redistribution.html",
+        "bbox": {
+          "x": 976.57,
+          "y": 284.55,
+          "width": 856.86,
+          "height": 571.24
+        },
+        "firstSeen": 15.278,
+        "lastSeen": 15.278,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.278
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 20.833,
+        "selector": "#im-shot",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 73.42,
+          "top": 160.33,
+          "right": 1364.73,
+          "bottom": 963.67,
+          "width": 1291.31,
+          "height": 803.33
+        },
+        "containerSelector": "div.im-img-wrap",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 97,
+          "top": 175,
+          "right": 1341.16,
+          "bottom": 949,
+          "width": 1244.16,
+          "height": 774
+        },
+        "overflow": {
+          "left": 23.58,
+          "right": 23.57,
+          "top": 14.67,
+          "bottom": 14.67
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "im-shot",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/impact.html",
+        "bbox": {
+          "x": 73.42,
+          "y": 160.33,
+          "width": 1291.31,
+          "height": 803.33
+        },
+        "firstSeen": 20.833,
+        "lastSeen": 20.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.833
+        ]
+      }
+    ],
+    "duration": 25,
+    "samples": [
+      1.389,
+      4.167,
+      6.944,
+      9.722,
+      12.5,
+      15.278,
+      18.056,
+      20.833,
+      23.611
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.389,
+      6.944,
+      12.5,
+      18.056,
+      23.611
+    ],
+    "checked": 18,
+    "passed": 18
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Smart Food Rescue Platform\" renders at 20 px for 3.00 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Smart Food Rescue Platform",
+        "selector": "#br-kicker",
+        "dataAttributes": {},
+        "sourceFile": "compositions/brand.html",
+        "bbox": {
+          "x": 766.98,
+          "y": 503.81,
+          "width": 386.02,
+          "height": 24
+        },
+        "time": 0,
+        "times": [
+          0
+        ],
+        "fontPx": 19.92,
+        "floorPx": 28,
+        "seconds": 3,
+        "elements": [
+          {
+            "selector": "#br-kicker",
+            "text": "Smart Food Rescue Platform",
+            "fontPx": 19.92,
+            "time": 0,
+            "seconds": 3
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"The Food Waste Reality\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "The Food Waste Reality",
+        "selector": "#pr-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 139,
+          "y": 368.72,
+          "width": 308.94,
+          "height": 24
+        },
+        "time": 3.125,
+        "times": [
+          3.125,
+          3.375,
+          3.375,
+          3.375,
+          4
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 2.875,
+        "elements": [
+          {
+            "selector": "#pr-eyebrow",
+            "text": "The Food Waste Reality",
+            "fontPx": 20,
+            "time": 3.125,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#pr-glass > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Urban Hospitality Surplus",
+            "fontPx": 21.85,
+            "time": 3.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#pr-glass > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Handover Window",
+            "fontPx": 21.85,
+            "time": 3.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#pr-glass > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Needed Connection",
+            "fontPx": 21.85,
+            "time": 3.375,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#pr-bridge",
+            "text": "MealMitra Bridges Surplus to Need →",
+            "fontPx": 25,
+            "time": 4,
+            "seconds": 2
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Daily surplus sits unused in kitchens while verified shel...\" (11 words) is on screen 2.56 s (±0.01 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Daily surplus sits unused in kitchens while verified shelters wait nearby.",
+        "selector": "#pr-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 116,
+          "y": 637.69,
+          "width": 759.81,
+          "height": 85.38999999999999
+        },
+        "time": 3.406,
+        "words": 11,
+        "seconds": 2.563,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 3.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.375,
+            "opacity": 0.48,
+            "heightPx": 85
+          },
+          {
+            "time": 3.5,
+            "opacity": 0.96,
+            "heightPx": 85
+          },
+          {
+            "time": 3.625,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 3.75,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 3.875,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 5.5,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 5.625,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 5.75,
+            "opacity": 1,
+            "heightPx": 85
+          },
+          {
+            "time": 5.875,
+            "opacity": 0.9,
+            "heightPx": 85
+          },
+          {
+            "time": 6,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"Platform Showcase • Live App\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Platform Showcase • Live App",
+        "selector": "#sh-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/showcase.html",
+        "bbox": {
+          "x": 96,
+          "y": 61.79,
+          "width": 376.5,
+          "height": 23
+        },
+        "time": 6.125,
+        "times": [
+          6.125,
+          6.75,
+          7.25,
+          8.875
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 3.875,
+        "elements": [
+          {
+            "selector": "#sh-eyebrow",
+            "text": "Platform Showcase • Live App",
+            "fontPx": 19,
+            "time": 6.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#sh-c3",
+            "text": "50,000+ Meals",
+            "fontPx": 19.84,
+            "time": 8.875,
+            "seconds": 1.125
+          },
+          {
+            "selector": "#sh-c1",
+            "text": "Real-Time Matching",
+            "fontPx": 20,
+            "time": 6.75,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#sh-c2",
+            "text": "Verified NGOs",
+            "fontPx": 20,
+            "time": 7.25,
+            "seconds": 2.75
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Donor Portal\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Donor Portal",
+        "selector": "#dn-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/donation.html",
+        "bbox": {
+          "x": 96,
+          "y": 266.93,
+          "width": 172.63,
+          "height": 23
+        },
+        "time": 10.125,
+        "times": [
+          10.125,
+          10.375,
+          10.625,
+          11,
+          11.25
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 3.75,
+        "elements": [
+          {
+            "selector": "#dn-eyebrow",
+            "text": "Donor Portal",
+            "fontPx": 19,
+            "time": 10.125,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#dn-f1 > span:nth-of-type(2)",
+            "text": "Food Details & Category",
+            "fontPx": 22,
+            "time": 10.375,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#dn-f2 > span:nth-of-type(2)",
+            "text": "Quantity (45 kg / Servings)",
+            "fontPx": 22,
+            "time": 10.625,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#dn-f3 > span:nth-of-type(2)",
+            "text": "Location & Pickup Window",
+            "fontPx": 22,
+            "time": 11,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#dn-f4 > span:nth-of-type(2)",
+            "text": "Expiry & Safety Info",
+            "fontPx": 22,
+            "time": 11.25,
+            "seconds": 2.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"NGO Hub & Live Tracking\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "NGO Hub & Live Tracking",
+        "selector": "#rd-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/redistribution.html",
+        "bbox": {
+          "x": 88,
+          "y": 63.79,
+          "width": 300.67,
+          "height": 23
+        },
+        "time": 14.125,
+        "times": [
+          14,
+          14,
+          14,
+          14,
+          14.125,
+          17.25
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 2.125,
+        "elements": [
+          {
+            "selector": "#rd-eyebrow",
+            "text": "NGO Hub & Live Tracking",
+            "fontPx": 19,
+            "time": 14.125,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#rd-badge-del",
+            "text": "✓ Handover Verified",
+            "fontPx": 22,
+            "time": 17.25,
+            "seconds": 0.75
+          },
+          {
+            "selector": "div.rd-stepper > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "1. Pending",
+            "fontPx": 24,
+            "time": 14,
+            "seconds": 4
+          },
+          {
+            "selector": "div.rd-stepper > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "2. Accepted",
+            "fontPx": 24,
+            "time": 14,
+            "seconds": 4
+          },
+          {
+            "selector": "div.rd-stepper > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "3. Picked Up",
+            "fontPx": 24,
+            "time": 14,
+            "seconds": 4
+          },
+          {
+            "selector": "div.rd-stepper > div:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "4. Delivered",
+            "fontPx": 24,
+            "time": 14,
+            "seconds": 4
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 6 text elements stay under it for 0.5 s or more, the smallest \"Community Impact\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Community Impact",
+        "selector": "div.im-eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "compositions/impact.html",
+        "bbox": {
+          "x": 1386.16,
+          "y": 205.03,
+          "width": 233.36,
+          "height": 23
+        },
+        "time": 18,
+        "times": [
+          18,
+          18.375,
+          18.625,
+          18.875,
+          19.125,
+          22.375
+        ],
+        "fontPx": 18.63,
+        "floorPx": 28,
+        "seconds": 3.875,
+        "elements": [
+          {
+            "selector": "div.im-eyebrow",
+            "text": "Community Impact",
+            "fontPx": 18.63,
+            "time": 18,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#im-s1 > div:nth-of-type(2)",
+            "text": "Meals Rescued",
+            "fontPx": 20.59,
+            "time": 18.375,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#im-s2 > div:nth-of-type(2)",
+            "text": "Active Food Donors",
+            "fontPx": 20.59,
+            "time": 18.625,
+            "seconds": 2
+          },
+          {
+            "selector": "#im-s3 > div:nth-of-type(2)",
+            "text": "Verified NGO Partners",
+            "fontPx": 20.59,
+            "time": 18.875,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#im-s4 > div:nth-of-type(2)",
+            "text": "CO₂ Emissions Saved",
+            "fontPx": 20.59,
+            "time": 19.125,
+            "seconds": 1.5
+          },
+          {
+            "selector": "#im-stack",
+            "text": "React • Vite • Node.js • Express.js • MongoDB Atlas",
+            "fontPx": 22,
+            "time": 22.375,
+            "seconds": 2.625
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 200
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
