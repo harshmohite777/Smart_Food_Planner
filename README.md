@@ -1,293 +1,270 @@
-# 🍱 MealMitra — Smart Food Donation Platform (MERN Stack)
+<p align="center">
+  <img src="./client/public/mealmitra-logo.png" alt="MealMitra — Every Meal Deserves a Purpose." width="340" />
+</p>
 
-> A modern, full-stack web ecosystem built on the **MERN (MongoDB, Express.js, React.js, Node.js)** stack to eliminate surplus food waste and connect food donors (restaurants, caterers, banquets, individuals) directly with verified receiving NGOs, community shelters, and distribution networks.
+<h1 align="center">MealMitra — Smart Food Planner &amp; Donation Platform</h1>
+
+<p align="center">
+  <em>"Every Meal Deserves a Purpose."</em><br />
+  A full-stack MERN platform bridging surplus food from restaurants, caterers, and households with verified NGOs, community shelters, and volunteer rescue networks in real time.
+</p>
 
 ---
-## 🌟 Executive Summary
 
-* **Project Title:** Smart Food Donation Platform (MealMitra)
-* **Problem Addressed:** Over 40% of prepared food in urban hospitality and catering goes to waste daily while millions suffer from acute food insecurity. Lack of transparent, real-time logistics prevents surplus edible food from reaching community beneficiaries before expiration.
-* **Core Solution:** A responsive, real-time web application that allows verified Donors to list surplus edible meals with expiration countdowns and pickup slots, enables certified NGOs to discover and claim food near them, facilitates secure OTP-verified handovers with step-by-step pickup tracking, and gives Administrators comprehensive oversight, audit trails, and impact analytics.
+## Project Name and Description
+
+**MealMitra (Smart Food Planner)** is a full-stack web application built with the **MERN stack (MongoDB, Express.js, React.js, Node.js)** to reduce edible food waste and combat community hunger.
+
+Restaurants, banquet halls, caterers, and individual donors can list surplus meals with quantity, dietary tags, food safety details, and expiry windows. Verified NGOs and charitable shelters can discover nearby donations, submit food requests, and coordinate pickup and delivery alongside volunteer couriers—while platform administrators oversee users, categories, audit logs, and impact analytics.
+
+### 🎬 Product Overview Video
+
+<video src="./brag-output/brag.mp4" controls width="100%"></video>
+
+[![Watch MealMitra Product Overview Video](./brag-output/thumbnail.png)](./brag-output/brag.mp4)
+
+> [Watch Product Overview Video (`brag-output/brag.mp4`)](./brag-output/brag.mp4)
 
 ---
 
-## 🛠️ Technology Stack
+## Features and Functionality
 
-| Layer | Technologies Used |
+### Role-Based Experience
+
+* **🍱 Food Donor (`donor`)**
+  * Multi-step donation creation wizard supporting single or **multi-item listings** (e.g., rice + grains + cooked meals) across flexible units (`kg`, `grams`, `litres`, `packets`, `bags`, `pieces`, `meals`, `boxes`, `servings`).
+  * Food safety metadata capture (`storageType`, `temperatureMaintained`, `allergens`, `safetyCertifications`), image upload, recurring schedules (`daily`, `weekly`, `biweekly`, `monthly`), and **anonymous donation** mode.
+  * Choice of handover method (`ngo_pickup`, `self_delivery`, `arrange_pickup`, `choose_ngo`, `need_help`).
+  * Incoming NGO request review (approve or decline with reason), printable **Donation Certificates** on delivery, and personal impact metrics (units delivered, estimated meals served, estimated CO₂ saved).
+
+* **🤝 NGO / Receiver (`receiver`)**
+  * Search and multi-filter food catalog by keyword, category, dietary type (`Veg`, `Non-Veg`, `Vegan`, etc.), donation method, and city/location.
+  * Highlighting of urgent, expiring-soon food listings on the NGO dashboard.
+  * Request submission with requested quantity and distribution plan, plus end-to-end pickup status tracking.
+
+* **🚚 Volunteer / Pickup Partner (`volunteer`)**
+  * Browse unassigned accepted pickups ready for collection and claim delivery tasks.
+  * Update pickup partner details (driver name, phone, vehicle number, notes) and advance delivery status (`Accepted` ➔ `Picked Up` ➔ `Delivered`).
+
+* **👑 Administrator (`admin`)**
+  * User directory with search, role filtering, account status control (`active` / `blocked`), and deletion safeguards.
+  * Donation listing moderation and full food category management (create, edit, delete with active-listing checks).
+  * Visual **Analytics & Impact Reports** (`BarChart` & `DonutChart`) covering category volume, city distribution, dietary breakdown, monthly counts, and Top Donors Leaderboard.
+  * System-wide **Activity Audit Logs** and configurable platform settings.
+
+### Core Platform Capabilities
+
+* **Smart NGO Matching (`GET /api/donations/:id/match`)**: Scores active NGOs using city/state proximity, accepted food types, organization profile, and pincode matching.
+* **Live Pickup Lifecycle**: Step-by-step status timeline tracking across `Pending` ➔ `Accepted` ➔ `Picked Up` ➔ `Delivered`.
+* **Notification Center**: Unread count badge, dropdown popover, mark-as-read/delete controls, and background polling.
+* **Theme & Accessibility System**: Switch seamlessly between **Light**, **Dark**, and **High Contrast** modes directly from the navigation bar.
+
+---
+
+## Technologies Used
+
+| Layer | Technologies & Libraries |
 |---|---|
-| **Frontend SPA** | React.js (v18), React Router DOM (v6), Pure CSS3 Design System, Lucide React, Axios, Canvas Confetti |
-| **Backend REST API** | Node.js, Express.js (v4), Multer (Image uploads), Express-Validator, Morgan |
-| **Database & ODM** | MongoDB, Mongoose ODM (8 Models: Users, Roles, FoodDonations, Categories, FoodRequests, ActivityLogs, Notifications, Settings) |
-| **Authentication & Security** | JSON Web Tokens (JWT), BCrypt Password Hashing, Role-Based Access Control (RBAC) Middleware |
-| **Tooling & Build** | Vite (Client Bundler), Nodemon (Dev Server) |
+| **Frontend** | React 18 (`react`, `react-dom`), React Router DOM v6, Vite 5, Axios, Lucide React, Canvas Confetti, Custom CSS3 Design System |
+| **Backend** | Node.js (`>= 18`), Express.js v4, JSON Web Tokens (`jsonwebtoken`), `bcryptjs`, Multer, `express-validator`, Morgan, `dotenv` |
+| **Database** | MongoDB / MongoDB Atlas, Mongoose ODM v8 (8 schemas), `mongodb-memory-server` automatic local fallback |
+| **Dev & Tooling** | `concurrently`, Nodemon, Vite proxy for `/api` and `/uploads` |
 
 ---
 
-## 👥 User Roles & Capabilities
+## Application Architecture
 
-### 1. 🍱 Food Donor (Restaurants, Caterers, Banquets, Individuals)
-* **Authentication & Profile:** Register, login, manage contact & address info, change password.
-* **Flexible Donation Management (CRUD):** List surplus food with real-time preview card, category, quantity, dietary specs, preparation date, expiration, pickup time slot, and photos. **Supports multi-item listing** (e.g. wheat + rice + grains in one go) and expanded units (kg, grams, litres, packets, bags, pieces, meals).
-* **Donation Options:** Opt for **Anonymous Donation** to protect privacy, or **Recurring Donation** (daily, weekly, bi-weekly, monthly) for regular leftovers.
-* **Donation Method Selector:** Specify preferred handover: NGO/volunteer pickup, self-delivery, arrange pickup, choose nearby NGO, or let the platform assist.
-* **Incoming Request Coordination:** Accept or decline NGO food requests with customizable notes.
-* **Pickup Oversight:** Monitor volunteer assignment, verify pickup OTP codes, and confirm handover completion.
-* **Download Certificates:** Instantly download official platform donation certificates/receipts once a rescue is marked as delivered.
-* **Donor Dashboard:** Key metrics, impact estimates (total kg delivered, estimated meals served, estimated CO₂ saved), recent listings, and live activity stream.
+<p align="center">
+  <img src="./assets/architecture-diagram.jpg" alt="MealMitra Application Architecture Diagram" width="100%" />
+</p>
 
-### 2. 🤝 Food Receiver / NGO (Shelters, Charities, Food Banks)
-* **Catalog Discovery:** Search and multi-filter surplus food by keyword, category, city, dietary type, and expiration urgency.
-* **Food Request Workflow:** Submit requests for available quantities with distribution plan notes.
-* **Interactive Pickup Tracking:** Real-time multi-stage stepper (`Requested` ➔ `Approved` ➔ `Pickup Scheduled` ➔ `Picked Up` ➔ `Completed`), 4-digit handover OTP, driver & vehicle info updates.
-* **Receiver Dashboard:** Nearby food inventory, active request monitor, approved pickup cards, and delivery records.
-
-### 3. 🚚 Volunteer / Pickup Partner (Independent Delivery Networks)
-* **Local Pickup Discovery:** Browse available food listings ready for pickup in the volunteer's registered city.
-* **Active Tasks Tracking:** View and monitor assigned pickups, update delivery status (`In Transit` ➔ `Delivered`), and log handovers.
-* **Volunteer Dashboard:** Dynamic statistics for assigned pickups, completed deliveries, and available nearby pickup listings.
-
-### 4. 👑 Administrator (System Chief / Platform Manager)
-* **User Directory:** Full search, role filtering, account status toggles (`Active` / `Suspended / Blocked`), and user deletion.
-* **Donation Moderation:** Oversight over all food listings across all statuses with one-click status transitions and removal of invalid listings.
-* **Food Category Manager:** Add, edit, and delete food categories with custom emoji icons.
-* **Analytics & Reports:** Visual SVG bar charts and donut breakdown by category, city, dietary type, and monthly donation volumes, plus Top Donors Leaderboard.
-* **Activity Audit Logs:** Immutable security audit stream capturing logins, registrations, listing creation/edits, approvals, and handovers with IP records.
+1. **Web Application (`client/src/`)**:
+   * [`App.jsx`](client/src/App.jsx) coordinates routing across public pages, role-protected dashboards, and shared layouts (`Navbar.jsx`, `DashboardLayout.jsx`, `Sidebar.jsx`).
+   * [`AuthContext.jsx`](client/src/context/AuthContext.jsx), [`NotificationContext.jsx`](client/src/context/NotificationContext.jsx), and [`ToastContext.jsx`](client/src/context/ToastContext.jsx) manage session state, periodic notification updates, and UI feedback.
+   * Service modules (`authService.js`, `donationService.js`, `requestService.js`, `adminService.js`, etc.) communicate through the shared Axios client in [`api.js`](client/src/services/api.js).
+2. **REST API Gateway (`server/app.js` & `server/routes/`)**:
+   * Express mounts modular route handlers under `/api/auth`, `/api/users`, `/api/donations`, `/api/requests`, `/api/categories`, `/api/notifications`, and `/api/admin`, guarded by JWT (`auth.js`), RBAC (`role.js`), validation (`validator.js`), and upload (`upload.js`) middleware.
+3. **Domain Controllers & Mongoose Models (`server/controllers/` & `server/models/`)**:
+   * Controllers implement business logic, smart matching, status transitions, and reporting aggregations across `User`, `Role`, `FoodDonation`, `FoodRequest`, `Category`, `Notification`, `ActivityLog`, and `Setting` models.
+4. **Platform Services & Persistence (`server/config/` & `server/services/`)**:
+   * [`db.js`](server/config/db.js) connects to MongoDB (or automatically starts an in-memory MongoDB instance when no external DB is reachable), while `logService.js` and `notificationService.js` persist audit logs and user alerts.
 
 ---
 
-## 🎨 Theme & Accessibility System
+## Setup and Installation Instructions
 
-The platform features a native theme switcher directly in the top navigation bar, enabling users to choose between:
-* **☀️ Light Mode (Default):** A clean, professional, high-vibrancy green palette tailored for daytime use.
-* **🌙 Dark Mode:** An elegant dark blue/slate colorway that minimizes eye strain in low-light environments.
-* **👁️ High Contrast Mode:** A maximum-visibility accessibility layout featuring a solid black background, bright yellow key elements, and clear white borders for users with visual impairments.
+### Prerequisites
 
----
+* **Node.js** `v18.0.0` or higher
+* **npm** `v9.0.0` or higher
+* **MongoDB** (Local MongoDB or MongoDB Atlas URI — optional for local evaluation, as `server/config/db.js` automatically falls back to `mongodb-memory-server` if the configured `MONGO_URI` cannot be reached)
 
-## 📁 Repository Structure
+### 1. Clone the Repository
 
-```text
-smart-food-donation-platform/
-│
-├── client/                               # Frontend React Application (Vite)
-│   ├── src/
-│   │   ├── components/                   # Reusable UI Components
-│   │   │   ├── Navbar.jsx                # Responsive Top Navigation & Mobile Menu
-│   │   │   ├── Sidebar.jsx               # Role-Adaptive Dashboard Navigation
-│   │   │   ├── Footer.jsx                # Mission, Links & Contact Footer
-│   │   │   ├── DashboardLayout.jsx       # Layout Wrapper with Persistent Sidebar
-│   │   │   ├── ProtectedRoute.jsx        # JWT Authentication Guard
-│   │   │   ├── RoleProtectedRoute.jsx    # Role-Based Authorization Guard
-│   │   │   ├── FoodCard.jsx              # Food Listing Card with Countdown & Badges
-│   │   │   ├── SearchBar.jsx             # Live Search Input
-│   │   │   ├── FilterPanel.jsx           # Multi-Criteria Filter Dropdowns
-│   │   │   ├── StatisticsCard.jsx        # KPI Card with Trend & Variant Colors
-│   │   │   ├── Timeline.jsx              # Multi-Stage Interactive Stepper
-│   │   │   ├── Modal.jsx                 # Accessible Modal Dialog
-│   │   │   ├── ConfirmationModal.jsx     # Action Confirmation Prompt
-│   │   │   ├── NotificationDropdown.jsx  # Unread Popover Notifications
-│   │   │   ├── Pagination.jsx            # Responsive Page Navigation
-│   │   │   ├── Charts.jsx                # SVG Bar & Donut Visualization Charts
-│   │   │   ├── LoadingSpinner.jsx        # Animated Loading Indicator
-│   │   │   └── EmptyState.jsx            # Zero-State Fallback Display
-│   │   ├── pages/                        # Application Route Views
-│   │   │   ├── HomePage.jsx              # Landing Page with Live Stats & FAQs
-│   │   │   ├── LoginPage.jsx             # Login with 1-Click Demo Selectors
-│   │   │   ├── RegisterPage.jsx          # Role Registration (Donor vs NGO)
-│   │   │   ├── DonorDashboard.jsx        # Donor KPI & Request Management
-│   │   │   ├── ReceiverDashboard.jsx     # NGO Catalog & Request Hub
-│   │   │   ├── AdminDashboard.jsx        # Platform KPIs & Overview
-│   │   │   ├── DonationsPage.jsx         # Searchable & Filterable Catalog
-│   │   │   ├── DonationDetailsPage.jsx   # Rich Food Info & Request Modal
-│   │   │   ├── CreateDonationPage.jsx    # Food Listing Form with Real-Time Preview
-│   │   │   ├── EditDonationPage.jsx      # Edit Existing Donation Details
-│   │   │   ├── RequestsPage.jsx          # Role-Unified Request & Action Hub
-│   │   │   ├── PickupTrackingPage.jsx    # Live Handover Stepper & OTP PIN Box
-│   │   │   ├── ProfilePage.jsx           # User Profile & Password Security
-│   │   │   ├── NotificationsPage.jsx     # Full Notification Center
-│   │   │   ├── AdminUsersPage.jsx        # User Moderation & Status Toggles
-│   │   │   ├── AdminDonationsPage.jsx    # Platform Listing Moderation
-│   │   │   ├── AdminCategoriesPage.jsx   # Food Category Management
-│   │   │   ├── AdminReportsPage.jsx      # Impact Analytics & Top Donors
-│   │   │   ├── AdminActivityLogsPage.jsx # Immutable Audit Trail Logs
-│   │   │   └── NotFoundPage.jsx          # Custom 404 Route
-│   │   ├── context/                      # State Management Providers
-│   │   │   ├── AuthContext.jsx           # JWT Session & Role State
-│   │   │   ├── NotificationContext.jsx   # Real-Time Notifications & Unread Count
-│   │   │   └── ToastContext.jsx          # Animated Toast Notifications System
-│   │   ├── services/                     # Axios API Service Modules
-│   │   │   ├── api.js                    # Base Axios Instance & Interceptors
-│   │   │   ├── authService.js            # Authentication Endpoints
-│   │   │   ├── donationService.js        # Food Donation CRUD & Filters
-│   │   │   ├── requestService.js         # Request Creation & Status Changes
-│   │   │   ├── userService.js            # Profiles & Dashboard Statistics
-│   │   │   ├── adminService.js           # Users, Moderation, Reports & Categories
-│   │   │   └── notificationService.js    # Notification Reads & Deletions
-│   │   ├── index.css                     # Master CSS Design System
-│   │   ├── App.jsx                       # Master Routing Tree
-│   │   └── main.jsx                      # Client Entry Point
-│   ├── index.html
-│   ├── vite.config.js
-│   └── package.json
-│
-├── server/                               # Backend Node.js & Express REST API
-│   ├── config/
-│   │   └── db.js                         # MongoDB & Memory Server Connection
-│   ├── controllers/
-│   │   ├── authController.js             # Register, Login, Me, Logout
-│   │   ├── donationController.js         # Donation CRUD, Filters, Search
-│   │   ├── requestController.js          # Request Workflow & Pickup Updates
-│   │   ├── userController.js             # Profile & Role-Specific Stats
-│   │   ├── adminController.js            # Users Moderation, Reports, Logs
-│   │   ├── categoryController.js         # Category CRUD
-│   │   └── notificationController.js     # Notification Queries & Status
-│   ├── middleware/
-│   │   ├── auth.js                       # JWT Verification Guard
-│   │   ├── role.js                       # Role-Based Access Control Guard
-│   │   ├── validator.js                  # Express-Validator Schema Rules
-│   │   ├── upload.js                     # Multer Image Upload Config
-│   │   └── errorHandler.js               # Centralized HTTP Error Middleware
-│   ├── models/                           # Mongoose Schemas (8 Collections)
-│   │   ├── User.js                       # User Accounts & Credentials
-│   │   ├── Role.js                       # System Roles & Permissions
-│   │   ├── FoodDonation.js               # Surplus Food Listing Schema
-│   │   ├── FoodRequest.js                # Claim Requests & Stepper Timeline
-│   │   ├── Category.js                   # Meal Classification Categories
-│   │   ├── Notification.js               # In-App User Notifications
-│   │   ├── ActivityLog.js                # Security & Event Audit Logs
-│   │   └── Setting.js                    # Dynamic System Configuration
-│   ├── routes/                           # Express REST Endpoints
-│   │   ├── authRoutes.js
-│   │   ├── userRoutes.js
-│   │   ├── donationRoutes.js
-│   │   ├── requestRoutes.js
-│   │   ├── adminRoutes.js
-│   │   ├── categoryRoutes.js
-│   │   └── notificationRoutes.js
-│   ├── services/
-│   │   ├── logService.js                 # Audit Log Helper
-│   │   └── notificationService.js        # User Notification Dispatcher
-│   ├── scripts/
-│   │   └── seed.js                       # Comprehensive Demo Database Seeder
-│   ├── app.js                            # Express App & Route Setup
-│   ├── server.js                         # Server Bootstrap
-│   ├── .env                              # Environment Variables
-│   ├── .env.example
-│   └── package.json
-│
-├── README.md                             # Main Project Documentation
-├── SRS.md                                # Software Requirements Specification
-├── API_DOCUMENTATION.md                  # Comprehensive REST API Reference
-├── DATABASE_DESIGN.md                    # Database Schema & ER Documentation
-└── .env.example                          # Root Environment Template
+```bash
+git clone https://github.com/harshmohite777/Smart_Food_Planner.git
+cd Smart_Food_Planner
 ```
 
----
+### 2. Install Dependencies
 
-## ⚡ Quick Start & Installation
+Install root, server, and client dependencies with a single command:
 
-### 1. Prerequisites
-* **Node.js** (v18 or higher recommended)
-* **npm** (v9 or higher)
-* **MongoDB** (Local instance or MongoDB Atlas URI, or built-in auto-fallback)
-
-### 2. Backend Setup
 ```bash
-# Navigate to server directory
-cd smart-food-donation-platform/server
-
-# Install dependencies
 npm install
+npm run install:all
+```
 
-# Create environment configuration
-cp .env.example .env
+### 3. Configure Environment Variables
 
-# Seed sample data (Admin, Donors, NGOs, Listings, Requests)
+Copy the server environment template and fill in your values:
+
+```bash
+# Windows PowerShell
+Copy-Item server/.env.example server/.env
+
+# macOS / Linux
+cp server/.env.example server/.env
+```
+
+Edit `server/.env`:
+
+```env
+MONGO_URI=mongodb://127.0.0.1:27017/smart-food-donation
+JWT_SECRET=replace_with_a_long_random_secret
+JWT_EXPIRE=7d
+PORT=5000
+NODE_ENV=development
+CLIENT_URL=http://localhost:5173
+```
+
+*(Optional)* For separate frontend/backend deployments, copy `client/.env.example` to `client/.env` and set `VITE_API_BASE_URL`. In local development, Vite automatically proxies `/api` and `/uploads` requests to `http://localhost:5000`.
+
+### 4. Seed Sample Data (Optional)
+
+You can manually populate comprehensive sample data into your configured MongoDB database:
+
+```bash
 npm run seed
-
-# Start development backend (Runs on http://localhost:5001)
-npm run dev
 ```
 
-### 3. Frontend Setup
+> Note: On server startup, [`startupSeed.js`](server/scripts/startupSeed.js) also automatically seeds demo accounts, food categories, sample donations, and sample requests if the database has no existing data.
+
+---
+
+## Instructions to Run the Application
+
+### Development Mode (Frontend + Backend Concurrently)
+
+From the repository root:
+
 ```bash
-# Navigate to client directory in a new terminal
-cd smart-food-donation-platform/client
-
-# Install dependencies
-npm install
-
-# Start Vite React development server (Runs on http://localhost:5173)
 npm run dev
 ```
 
----
+* **Frontend App (Vite):** `http://localhost:5173`
+* **Backend API (Express):** `http://localhost:5000`
+* **API Health Check:** `http://localhost:5000/api/health`
 
----
+Or run each service in its own terminal:
 
-## 🔑 Default Evaluation Demo Credentials
+```bash
+# Terminal 1 — Backend
+npm run server
 
-For instant evaluation, the Login page (`/login`) includes **1-Click Quick Fill** buttons for all 4 roles:
+# Terminal 2 — Frontend
+npm run client
+```
 
-| Role | Email Address | Password | Organization / Entity |
+### Production Build & Start
+
+```bash
+npm run build
+npm start
+```
+
+### Demo Accounts
+
+When using the startup seeder (`startupSeed.js`) or full seeder (`npm run seed`), you can sign in with:
+
+| Role | Email | Password | Seeder |
 |---|---|---|---|
-| 👑 **Administrator** | `admin@fooddonation.org` | `admin123` | FoodCare Central Command |
-| 🍱 **Food Donor** | `donor@tajkitchen.com` | `donor123` | Taj Imperial Kitchen & Banquets |
-| 🍱 **Food Donor 2** | `donor@freshbakes.com` | `donor123` | Fresh Bakes & Confectionery |
-| 🤝 **NGO / Receiver** | `receiver@feedingindia.org` | `ngo123` | Feeding India Foundation |
-| 🤝 **NGO / Receiver 2**| `receiver@hopefoundation.org`| `ngo123` | Hope Children Shelter Home |
-| 🚚 **Volunteer / Partner**| `volunteer@foodcare.org`   | `volunteer123` | Green Courier Volunteers |
+| **Admin** | `admin@nourish.demo` | `Admin@123` | Startup seeder |
+| **Donor** | `donor@nourish.demo` | `Donor@123` | Startup seeder |
+| **NGO / Receiver** | `ngo@nourish.demo` | `Ngo@1234` | Startup seeder |
+| **Volunteer** | `volunteer@nourish.demo` | `Volunteer@123` | Startup seeder |
+| **Admin (Full Seed)** | `admin@fooddonation.org` | `admin123` | `npm run seed` |
+| **Donor (Full Seed)** | `donor@tajkitchen.com` | `donor123` | `npm run seed` |
+| **NGO (Full Seed)** | `hope.foundation@ngo.org` | `receiver123` | `npm run seed` |
+| **Volunteer (Full Seed)** | `volunteer@foodcare.org` | `volunteer123` | `npm run seed` |
 
 ---
 
-## 📡 REST API Summary (23+ Endpoints)
+## Screenshots and a Short Demonstration
 
-| Method | Endpoint | Access | Description |
-|---|---|---|---|
-| `POST` | `/api/auth/register` | Public | Register new Donor, NGO, or Volunteer account |
-| `POST` | `/api/auth/login` | Public | Login with email/password & receive JWT |
-| `POST` | `/api/auth/logout` | Private | Clear active authentication session |
-| `GET` | `/api/auth/me` | Private | Retrieve authenticated user profile |
-| `GET` | `/api/users/profile` | Private | Fetch user account information |
-| `PUT` | `/api/users/profile` | Private | Update contact details & address |
-| `PUT` | `/api/users/change-password`| Private | Change password with verification |
-| `GET` | `/api/users/dashboard-stats`| Private | Role-specific KPI metrics and recent actions |
-| `GET` | `/api/donations` | Public | List food donations with filters & search |
-| `POST` | `/api/donations` | Donor | Create food donation listing |
-| `GET` | `/api/donations/my` | Donor | Fetch user's own listed food items |
-| `GET` | `/api/donations/nearby-ngos`| Private | Search nearby NGOs by city/pincode |
-| `GET` | `/api/donations/:id` | Public | Fetch detailed donation specs |
-| `GET` | `/api/donations/:id/match`| Private | Get smart-scored NGO matching options |
-| `GET` | `/api/donations/:id/certificate`| Private | Retrieve donation certificate/receipt metadata |
-| `PUT` | `/api/donations/:id` | Donor/Admin | Update food donation details |
-| `DELETE`| `/api/donations/:id` | Donor/Admin | Delete food donation listing |
-| `PUT` | `/api/donations/:id/status` | Donor/Admin | Transition donation status |
-| `POST` | `/api/requests` | Receiver | Place a food claim request |
-| `GET` | `/api/requests` | Private | Fetch requests (filtered by user role) |
-| `GET` | `/api/requests/:id` | Private | Fetch single request & pickup timeline |
-| `PUT` | `/api/requests/:id/status` | Private | Update request status / confirm pickup |
-| `GET` | `/api/categories` | Public | List all active food categories |
-| `POST` | `/api/categories` | Admin | Create new meal category |
-| `PUT` | `/api/categories/:id` | Admin | Update category details |
-| `DELETE`| `/api/categories/:id` | Admin | Remove food category |
-| `GET` | `/api/admin/users` | Admin | User directory search & filter |
-| `PUT` | `/api/admin/users/:id/status`| Admin | Block or unblock user account |
-| `DELETE`| `/api/admin/users/:id` | Admin | Remove user account |
-| `GET` | `/api/admin/reports` | Admin | Multi-metric system analytics |
-| `GET` | `/api/admin/activity-logs` | Admin | Immutable event audit trail |
-| `GET` | `/api/notifications` | Private | User alerts & unread counter |
-| `PUT` | `/api/notifications/read-all`| Private | Mark all user alerts as read |
-| `DELETE`| `/api/notifications/:id` | Private | Delete individual notification |
+### Application Screenshots (PNG)
+
+#### 1. Landing & Home Page
+![MealMitra Home Page](./screenshots/homepage.png)
+
+#### 2. Donor Control Center Dashboard
+![MealMitra Donor Dashboard](./screenshots/donor-dashboard.png)
+
+#### 3. NGO / Receiver Distribution Hub
+![MealMitra NGO Receiver Dashboard](./screenshots/ngo-dashboard.png)
+
+#### 4. Admin Analytics & Impact Reports
+![MealMitra Admin Analytics & Impact Reports](./screenshots/impact-dashboard.png)
+
+### Short Demonstration
+
+<video src="./demo-video.mp4" controls width="100%"></video>
+
+[![Watch MealMitra Short Demonstration Video](./brag-output/brag.jpg)](./demo-video.mp4)
+
+* **▶️ Short Demonstration Video:** [Watch Short Demonstration (`demo-video.mp4`)](./demo-video.mp4)
+* **🎬 Product Overview Video:** [Watch Product Overview (`brag-output/brag.mp4`)](./brag-output/brag.mp4)
 
 ---
 
-## 🔮 Future Enhancements & Scalability
+## AI Development Experience – Code0
 
-1. **AI Demand Prediction & Route Optimization:** Predictive modeling using historical donation patterns to alert recipient shelters ahead of peak banquet and event timings.
-2. **Interactive Map-Based Discovery:** Visual map integration with radius filtering (e.g. within 5 km, 10 km) to find nearest food donations and optimize transit times.
-3. **SMS & WhatsApp Webhook Alerts:** Instant automated notifications to nearby NGO volunteers when perishable cooked food is posted.
-4. **Barcode & QR Code Handover:** Instant mobile camera scanning of QR codes during physical pickup to replace manual OTP entry.
+We leveraged Code0 as an AI-powered development assistant during the development of our Smart Food Planner – MealMitra platform. It helped accelerate the development process by assisting with UI generation, component development, code structuring, and frontend implementation.
+Code0 was used to improve development efficiency, reduce repetitive coding tasks, and support the implementation of responsive and user-friendly interfaces.
+
+### Specific Tasks Performed Using Code0
+
+1. **UI/UX Design and Component Generation**
+   - Generated and refined modern UI components for the MealMitra platform.
+   - Improved dashboard layouts, navigation bars, forms, and reusable components.
+   - Focused on creating a clean and responsive user interface.
+
+2. **Frontend Development**
+   - Assisted in developing React components.
+   - Generated reusable JSX structures for different application modules.
+   - Improved component organization and frontend code readability.
+
+3. **Dashboard Development**
+   - Assisted in designing food donation and food request dashboards.
+   - Structured information cards, status indicators, and data presentation components.
+   - Improved the overall dashboard experience for users.
+
+4. **Responsive Design and Styling**
+   - Assisted with CSS and Tailwind CSS styling.
+   - Improved layouts for desktop, tablet, and mobile screens.
+   - Refined spacing, typography, colors, and component alignment.
+
+5. **Code Refinement and Debugging**
+   - Used AI assistance to identify potential frontend implementation issues.
+   - Refined existing React components and styling.
+   - Improved code readability, consistency, and maintainability.
 
 ---
 
+## Future Improvements
 
+1. **Geolocation & Interactive Map Discovery:** Integrate live map pins and radius-based filtering (e.g., 5 km / 10 km) so NGOs and volunteers can view nearby surplus food and optimize pickup routes.
+2. **Real-Time Alerts (WebSockets, SMS & WhatsApp):** Push instant notifications via Socket.IO, SMS, or WhatsApp webhooks when perishable meals are posted nearby.
+3. **QR Code & OTP Handover Verification:** Support mobile QR scanning and live OTP verification during physical pickup and delivery confirmation.
+4. **AI Surplus & Demand Forecasting:** Predict peak surplus food availability from recurring donors and forecast shelter demand patterns across neighborhoods.
+5. **Cloud Media Storage & Horizontal Scaling:** Offload uploaded food images from local disk (`server/uploads`) to object storage (e.g., S3/Cloudinary) with Redis caching and containerized deployment for multi-city scale.
