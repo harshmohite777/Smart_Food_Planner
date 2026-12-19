@@ -19,8 +19,6 @@ Restaurants, banquet halls, caterers, and individual donors can list surplus mea
 
 ### 🎬 Product Overview Video
 
-<video src="./brag-output/brag.mp4" controls width="100%"></video>
-
 [![Watch MealMitra Product Overview Video](./brag-output/thumbnail.png)](./brag-output/brag.mp4)
 
 > [Watch Product Overview Video (`brag-output/brag.mp4`)](./brag-output/brag.mp4)
@@ -218,12 +216,7 @@ When using the startup seeder (`startupSeed.js`) or full seeder (`npm run seed`)
 
 ### Short Demonstration
 
-<video src="./demo-video.mp4" controls width="100%"></video>
-
-[![Watch MealMitra Short Demonstration Video](./brag-output/brag.jpg)](./demo-video.mp4)
-
-* **▶️ Short Demonstration Video:** [Watch Short Demonstration (`demo-video.mp4`)](./demo-video.mp4)
-* **🎬 Product Overview Video:** [Watch Product Overview (`brag-output/brag.mp4`)](./brag-output/brag.mp4)
+> [▶️ Watch Short Demonstration Video (`demo-video.mp4`)](./demo-video.mp4)
 
 ---
 
