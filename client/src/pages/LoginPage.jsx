@@ -73,7 +73,6 @@ const LoginPage = () => {
           overflow: 'hidden',
         }}
       >
-        {/* Left Forest Brand Panel */}
         <div
           style={{
             background: 'linear-gradient(160deg, var(--forest-950) 0%, var(--forest-700) 100%)',
@@ -127,7 +126,6 @@ const LoginPage = () => {
           </div>
         </div>
 
-        {/* Right Form Panel */}
         <div style={{ padding: '2.75rem 2.25rem' }}>
           <div style={{ marginBottom: '1.75rem' }}>
             <h2 style={{ fontSize: '1.65rem', fontWeight: 800, color: 'var(--text-main)' }}>Welcome Back</h2>

@@ -1,17 +1,3 @@
-/**
- * Startup Seed — Seeds essential demo data automatically when server starts
- * with an in-memory MongoDB (no local MongoDB installed).
- *
- * Seeds:
- *  - Admin account      (admin@nourish.demo      / Admin@123 & admin@fooddonation.org / admin123)
- *  - Donor account      (donor@nourish.demo      / Donor@123 & donor@tajkitchen.com   / donor123)
- *  - Receiver NGO       (ngo@nourish.demo        / Ngo@1234  & receiver@feedingindia.org / ngo123)
- *  - Volunteer account  (volunteer@nourish.demo  / Volunteer@123)
- *  - 6 Food Categories
- *  - Sample Food Donations with statuses: Available, Pending, Accepted, Picked Up, Delivered
- *  - Sample Food Requests with statuses: Pending, Accepted, Picked Up, Delivered
- */
-
 const User = require('../models/User');
 const Category = require('../models/Category');
 const FoodDonation = require('../models/FoodDonation');
@@ -70,7 +56,6 @@ const DEMO_USERS = [
     pincode: '400050',
     status: 'active',
   },
-  // Secondary demo aliases
   {
     name: 'Admin Chief',
     email: 'admin@fooddonation.org',
@@ -123,14 +108,12 @@ const DEMO_CATEGORIES = [
 
 const runStartupSeed = async () => {
   try {
-    // 1. Seed categories
     const catCount = await Category.countDocuments();
     if (catCount === 0) {
       await Category.insertMany(DEMO_CATEGORIES);
       console.log(`✅ Seeded ${DEMO_CATEGORIES.length} food categories.`);
     }
 
-    // 2. Seed users
     for (const userData of DEMO_USERS) {
       const exists = await User.findOne({ email: userData.email });
       if (!exists) {
@@ -139,7 +122,6 @@ const runStartupSeed = async () => {
       }
     }
 
-    // Fetch primary users for donations and requests
     const donor = await User.findOne({ email: 'donor@nourish.demo' });
     const ngo = await User.findOne({ email: 'ngo@nourish.demo' });
     const volunteer = await User.findOne({ email: 'volunteer@nourish.demo' });
@@ -148,7 +130,6 @@ const runStartupSeed = async () => {
       return;
     }
 
-    // 3. Seed Food Donations & Requests if none exist
     const donationCount = await FoodDonation.countDocuments();
     if (donationCount === 0) {
       console.log('🌱 Seeding demo Food Donations with full lifecycle statuses...');
@@ -157,7 +138,6 @@ const runStartupSeed = async () => {
       const expiry2 = new Date(today.getTime() + 48 * 60 * 60 * 1000);
       const expiry3 = new Date(today.getTime() + 72 * 60 * 60 * 1000);
 
-      // Donation 1: Available
       const donAvailable = await FoodDonation.create({
         donor: donor._id,
         foodName: 'Fresh Veg Biryani & Paneer Gravy',
@@ -181,7 +161,6 @@ const runStartupSeed = async () => {
         status: 'Available',
       });
 
-      // Donation 2: Pending (Requested by NGO, awaiting donor approval)
       const donPending = await FoodDonation.create({
         donor: donor._id,
         foodName: 'Assorted Bakery Breads, Buns & Croissants',
@@ -205,7 +184,6 @@ const runStartupSeed = async () => {
         status: 'Pending',
       });
 
-      // Donation 3: Accepted (Donor approved, ready for volunteer pickup)
       const donAccepted = await FoodDonation.create({
         donor: donor._id,
         foodName: 'Fresh Organic Apples & Bananas Crates',
@@ -228,7 +206,6 @@ const runStartupSeed = async () => {
         status: 'Accepted',
       });
 
-      // Donation 4: Picked Up (In Transit with Volunteer)
       const donPickedUp = await FoodDonation.create({
         donor: donor._id,
         foodName: 'Sealed Whole Wheat Atta & Rice Bags',
@@ -251,7 +228,6 @@ const runStartupSeed = async () => {
         status: 'Picked Up',
       });
 
-      // Donation 5: Delivered (Completed handover to beneficiaries)
       const donDelivered = await FoodDonation.create({
         donor: donor._id,
         foodName: 'Chana Masala & Jeera Rice Lunch Packs',
@@ -276,7 +252,6 @@ const runStartupSeed = async () => {
 
       console.log('🌱 Seeding demo Food Requests (Pending, Accepted, Picked Up, Delivered)...');
 
-      // Request 1: Pending Order
       await FoodRequest.create({
         donation: donPending._id,
         receiver: ngo._id,
@@ -301,7 +276,6 @@ const runStartupSeed = async () => {
         },
       });
 
-      // Request 2: Accepted Order (Ready for Volunteer Pickup)
       await FoodRequest.create({
         donation: donAccepted._id,
         receiver: ngo._id,
@@ -334,7 +308,6 @@ const runStartupSeed = async () => {
         },
       });
 
-      // Request 3: Picked Up Order (Assigned to Volunteer, In Transit)
       await FoodRequest.create({
         donation: donPickedUp._id,
         receiver: ngo._id,
@@ -377,7 +350,6 @@ const runStartupSeed = async () => {
         },
       });
 
-      // Request 4: Delivered Order (Completed Order assigned to volunteer)
       await FoodRequest.create({
         donation: donDelivered._id,
         receiver: ngo._id,

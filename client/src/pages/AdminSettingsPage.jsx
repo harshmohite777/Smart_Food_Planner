@@ -49,7 +49,6 @@ const AdminSettingsPage = () => {
     e.preventDefault();
     try {
       setSaving(true);
-      // Save all keys
       for (const [key, value] of Object.entries(settings)) {
         await adminService.updateSetting({
           key,
@@ -70,7 +69,6 @@ const AdminSettingsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -89,7 +87,6 @@ const AdminSettingsPage = () => {
           <LoadingSpinner text="Loading system configurations..." />
         ) : (
           <form onSubmit={handleSave}>
-            {/* General Settings */}
             <div className="card" style={{ padding: '2rem', marginBottom: '1.5rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem' }}>
                 <Globe size={20} style={{ color: 'var(--primary-600)' }} />
@@ -131,7 +128,6 @@ const AdminSettingsPage = () => {
               </div>
             </div>
 
-            {/* Food Safety & Pickup Rules */}
             <div className="card" style={{ padding: '2rem', marginBottom: '1.5rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem' }}>
                 <Shield size={20} style={{ color: 'var(--amber-600)' }} />
@@ -178,7 +174,6 @@ const AdminSettingsPage = () => {
               </div>
             </div>
 
-            {/* Notification Preferences */}
             <div className="card" style={{ padding: '2rem', marginBottom: '2rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem' }}>
                 <Bell size={20} style={{ color: 'var(--sky-600)' }} />
@@ -199,7 +194,6 @@ const AdminSettingsPage = () => {
               </div>
             </div>
 
-            {/* Submit Button */}
             <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
               <button
                 type="submit"

@@ -4,9 +4,6 @@ const FoodRequest = require('../models/FoodRequest');
 const ActivityLog = require('../models/ActivityLog');
 const { logActivity } = require('../services/logService');
 
-// @desc    Get user profile
-// @route   GET /api/users/profile
-// @access  Private
 const getProfile = async (req, res, next) => {
   try {
     const user = await User.findById(req.user._id);
@@ -19,9 +16,6 @@ const getProfile = async (req, res, next) => {
   }
 };
 
-// @desc    Update user profile
-// @route   PUT /api/users/profile
-// @access  Private
 const updateProfile = async (req, res, next) => {
   try {
     const {
@@ -52,11 +46,9 @@ const updateProfile = async (req, res, next) => {
     if (state !== undefined) user.state = state;
     if (pincode !== undefined) user.pincode = pincode;
     if (avatar !== undefined) user.avatar = avatar;
-    // Volunteer fields
     if (serviceAreas !== undefined) user.serviceAreas = serviceAreas;
     if (availability !== undefined) user.availability = availability;
     if (vehicleType !== undefined) user.vehicleType = vehicleType;
-    // NGO fields
     if (ngoDetails !== undefined) {
       user.ngoDetails = { ...user.ngoDetails, ...ngoDetails };
     }
@@ -81,9 +73,6 @@ const updateProfile = async (req, res, next) => {
   }
 };
 
-// @desc    Change password
-// @route   PUT /api/users/change-password
-// @access  Private
 const changePassword = async (req, res, next) => {
   try {
     const { currentPassword, newPassword, confirmPassword } = req.body;
@@ -138,9 +127,6 @@ const changePassword = async (req, res, next) => {
   }
 };
 
-// @desc    Get role-specific dashboard statistics
-// @route   GET /api/users/dashboard-stats
-// @access  Private
 const getDashboardStats = async (req, res, next) => {
   try {
     const role = req.user.role;
@@ -157,14 +143,12 @@ const getDashboardStats = async (req, res, next) => {
         status: 'Delivered',
       });
 
-      // Get user's donations IDs
       const userDonationIds = await FoodDonation.find({ donor: userId }).distinct('_id');
       const pendingRequests = await FoodRequest.countDocuments({
         donation: { $in: userDonationIds },
         status: 'Pending',
       });
 
-      // Impact metrics
       const impactAgg = await FoodDonation.aggregate([
         { $match: { donor: userId, status: 'Delivered' } },
         {
@@ -268,7 +252,6 @@ const getDashboardStats = async (req, res, next) => {
     }
 
     if (role === 'volunteer') {
-      // Volunteer can see pickups assigned/available in their city
       const assignedPickups = await FoodRequest.countDocuments({
         volunteer: userId,
         status: { $in: ['Accepted', 'Picked Up'] },
@@ -278,7 +261,6 @@ const getDashboardStats = async (req, res, next) => {
         status: 'Delivered',
       });
 
-      // Active deliveries assigned to this volunteer
       const myActiveDeliveries = await FoodRequest.find({
         volunteer: userId,
         status: { $in: ['Accepted', 'Picked Up'] },
@@ -290,7 +272,6 @@ const getDashboardStats = async (req, res, next) => {
         .populate('receiver', 'name organizationName phone email city address')
         .sort({ updatedAt: -1 });
 
-      // Completed / Delivered by this volunteer
       const myCompletedDeliveries = await FoodRequest.find({
         volunteer: userId,
         status: 'Delivered',
@@ -303,7 +284,6 @@ const getDashboardStats = async (req, res, next) => {
         .sort({ completedAt: -1 })
         .limit(10);
 
-      // Available requests ready for pickup & delivery
       let availablePickups = await FoodRequest.find({
         status: 'Accepted',
         volunteer: null,
@@ -316,7 +296,6 @@ const getDashboardStats = async (req, res, next) => {
         .sort({ createdAt: -1 })
         .limit(10);
 
-      // Fallback: Also check FoodDonation if no unassigned requests
       const availableDonations = await FoodDonation.find({
         status: 'Accepted',
       })

@@ -32,7 +32,6 @@ const DonorDashboard = () => {
   const [loading, setLoading] = useState(true);
   const [actionLoading, setActionLoading] = useState(false);
 
-  // Modals state
   const [selectedRequest, setSelectedRequest] = useState(null);
   const [showApproveModal, setShowApproveModal] = useState(false);
   const [showRejectModal, setShowRejectModal] = useState(false);
@@ -107,7 +106,6 @@ const DonorDashboard = () => {
 
   return (
     <DashboardLayout>
-      {/* Top Welcome Banner */}
       <div
         className="card"
         style={{
@@ -140,7 +138,6 @@ const DonorDashboard = () => {
         </Link>
       </div>
 
-      {/* KPI Cards Grid */}
       <div className="grid-4" style={{ marginBottom: '2rem' }}>
         <StatisticsCard
           title="Total Donations"
@@ -172,7 +169,6 @@ const DonorDashboard = () => {
         />
       </div>
 
-      {/* Impact Metrics Banner */}
       {stats?.impact && (
         <div
           className="card"
@@ -211,10 +207,8 @@ const DonorDashboard = () => {
         </div>
       )}
 
-      {/* 2-Column Section: Incoming Requests & Recent Listings */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(360px, 1fr))', gap: '1.75rem', marginBottom: '2rem' }}>
         
-        {/* Incoming Requests Table */}
         <div className="card">
           <div className="card-header">
             <div>
@@ -296,7 +290,6 @@ const DonorDashboard = () => {
           )}
         </div>
 
-        {/* Recent Food Listings */}
         <div className="card">
           <div className="card-header">
             <div>
@@ -357,7 +350,6 @@ const DonorDashboard = () => {
 
       </div>
 
-      {/* Activity Log Stream */}
       {stats?.recentActivities && stats.recentActivities.length > 0 && (
         <div className="card">
           <div className="card-header">
@@ -374,7 +366,6 @@ const DonorDashboard = () => {
         </div>
       )}
 
-      {/* Confirmation Modal for Approving Request */}
       <ConfirmationModal
         isOpen={showApproveModal}
         onClose={() => setShowApproveModal(false)}
@@ -385,7 +376,6 @@ const DonorDashboard = () => {
         loading={actionLoading}
       />
 
-      {/* Modal for Rejecting Request */}
       <Modal
         isOpen={showRejectModal}
         onClose={() => setShowRejectModal(false)}

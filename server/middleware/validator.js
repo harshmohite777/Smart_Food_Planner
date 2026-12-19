@@ -1,6 +1,5 @@
 const { body, validationResult } = require('express-validator');
 
-// Middleware to handle validation result
 const validate = (req, res, next) => {
   const errors = validationResult(req);
   if (!errors.isEmpty()) {
@@ -17,7 +16,6 @@ const validate = (req, res, next) => {
   next();
 };
 
-// Auth validation rules
 const registerRules = [
   body('name').trim().notEmpty().withMessage('Full Name is required').isLength({ min: 2 }).withMessage('Name must be at least 2 characters'),
   body('email').trim().isEmail().withMessage('Please provide a valid email address').toLowerCase(),
@@ -44,7 +42,6 @@ const loginRules = [
   validate,
 ];
 
-// Food donation validation rules
 const donationRules = [
   body('foodName').trim().notEmpty().withMessage('Food name is required'),
   body('description').trim().notEmpty().withMessage('Description is required'),
@@ -68,7 +65,6 @@ const donationRules = [
   validate,
 ];
 
-// Food request validation rules
 const requestRules = [
   body('donationId').notEmpty().withMessage('Donation ID is required').isMongoId().withMessage('Invalid donation ID'),
   body('requestedQuantity').isNumeric().withMessage('Requested quantity must be a number').custom((val) => val > 0).withMessage('Requested quantity must be greater than 0'),

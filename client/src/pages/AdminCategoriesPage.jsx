@@ -13,14 +13,12 @@ const AdminCategoriesPage = () => {
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Modal State
-  const [modalMode, setModalMode] = useState('create'); // 'create' or 'edit'
+  const [modalMode, setModalMode] = useState('create');
   const [showFormModal, setShowFormModal] = useState(false);
   const [editingCategory, setEditingCategory] = useState(null);
   const [formData, setFormData] = useState({ name: '', description: '', icon: '🍱', status: 'active' });
   const [submitting, setSubmitting] = useState(false);
 
-  // Delete State
   const [selectedDelete, setSelectedDelete] = useState(null);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [deleting, setDeleting] = useState(false);
@@ -112,7 +110,6 @@ const AdminCategoriesPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '900px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -131,7 +128,6 @@ const AdminCategoriesPage = () => {
           </button>
         </div>
 
-        {/* Categories Grid */}
         {loading ? (
           <LoadingSpinner text="Fetching categories..." />
         ) : (
@@ -177,7 +173,6 @@ const AdminCategoriesPage = () => {
 
       </div>
 
-      {/* Add / Edit Category Modal */}
       <Modal
         isOpen={showFormModal}
         onClose={() => setShowFormModal(false)}
@@ -244,7 +239,6 @@ const AdminCategoriesPage = () => {
         </form>
       </Modal>
 
-      {/* Delete Confirmation */}
       <ConfirmationModal
         isOpen={showDeleteModal}
         onClose={() => setShowDeleteModal(false)}

@@ -57,7 +57,6 @@ const ReceiverDashboard = () => {
 
   return (
     <DashboardLayout>
-      {/* Top Welcome Banner */}
       <div
         className="card"
         style={{
@@ -90,7 +89,6 @@ const ReceiverDashboard = () => {
         </Link>
       </div>
 
-      {/* KPI Cards */}
       <div className="grid-4" style={{ marginBottom: '2rem' }}>
         <StatisticsCard
           title="Available Food Listings"
@@ -122,7 +120,6 @@ const ReceiverDashboard = () => {
         />
       </div>
 
-      {/* Urgent Expiring Soon Section */}
       <div style={{ marginBottom: '2.5rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -149,7 +146,6 @@ const ReceiverDashboard = () => {
         )}
       </div>
 
-      {/* My Recent Requests Tracker */}
       <div className="card" style={{ marginBottom: '2rem' }}>
         <div className="card-header">
           <div>

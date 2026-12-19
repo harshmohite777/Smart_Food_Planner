@@ -3,9 +3,6 @@ const FoodDonation = require('../models/FoodDonation');
 const { logActivity } = require('../services/logService');
 const { sendNotification } = require('../services/notificationService');
 
-// @desc    Create a food request
-// @route   POST /api/requests
-// @access  Private (Receiver only)
 const createRequest = async (req, res, next) => {
   try {
     const {
@@ -44,7 +41,6 @@ const createRequest = async (req, res, next) => {
       });
     }
 
-    // Check if receiver already has a pending request for this donation
     const existingReq = await FoodRequest.findOne({
       donation: donationId,
       receiver: req.user._id,
@@ -88,7 +84,6 @@ const createRequest = async (req, res, next) => {
       await donation.save();
     }
 
-    // Log action
     await logActivity({
       userId: req.user._id,
       action: 'REQUEST_CREATED',
@@ -97,7 +92,6 @@ const createRequest = async (req, res, next) => {
       ipAddress: req.ip,
     });
 
-    // Notify Donor
     await sendNotification({
       userId: donation.donor._id,
       title: 'New Food Request Received',
@@ -116,9 +110,6 @@ const createRequest = async (req, res, next) => {
   }
 };
 
-// @desc    Get food requests (Role-filtered)
-// @route   GET /api/requests
-// @access  Private
 const getRequests = async (req, res, next) => {
   try {
     const { status, page = 1, limit = 10 } = req.query;
@@ -128,18 +119,12 @@ const getRequests = async (req, res, next) => {
       query.status = status;
     }
 
-    // Filter by role
     if (req.user.role === 'receiver') {
       query.receiver = req.user._id;
     } else if (req.user.role === 'donor') {
-      // Find all donations belonging to this donor
       const donorDonations = await FoodDonation.find({ donor: req.user._id }).distinct('_id');
       query.donation = { $in: donorDonations };
     } else if (req.user.role === 'volunteer') {
-      // Volunteer views:
-      // If filtering by Delivered or Picked Up: show tasks assigned to this volunteer
-      // If filtering by Accepted: show tasks assigned to this volunteer OR unassigned (available to claim)
-      // If 'all': show tasks assigned to this volunteer OR available unassigned accepted requests
       if (status === 'Delivered' || status === 'Picked Up') {
         query.volunteer = req.user._id;
       } else if (status === 'Accepted') {
@@ -155,7 +140,6 @@ const getRequests = async (req, res, next) => {
         ];
       }
     }
-    // Admin sees all
 
     const pageNum = parseInt(page, 10);
     const limitNum = parseInt(limit, 10);
@@ -188,9 +172,6 @@ const getRequests = async (req, res, next) => {
   }
 };
 
-// @desc    Get single food request
-// @route   GET /api/requests/:id
-// @access  Private
 const getRequestById = async (req, res, next) => {
   try {
     const request = await FoodRequest.findById(req.params.id)
@@ -205,7 +186,6 @@ const getRequestById = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Request not found' });
     }
 
-    // Security check: donor, receiver, volunteer, or admin can view
     const isDonor = request.donation?.donor?._id?.toString() === req.user._id.toString();
     const isReceiver = request.receiver?._id?.toString() === req.user._id.toString();
     const isVolunteer = req.user.role === 'volunteer';
@@ -227,9 +207,6 @@ const getRequestById = async (req, res, next) => {
   }
 };
 
-// @desc    Update request status / Pickup Tracking status
-// @route   PUT /api/requests/:id/status
-// @access  Private
 const updateRequestStatus = async (req, res, next) => {
   try {
     const {
@@ -262,7 +239,6 @@ const updateRequestStatus = async (req, res, next) => {
       });
     }
 
-    // Pickup lifecycle: Pending → Accepted → Picked Up → Delivered
     if (status === 'Accepted') {
       if (!isDonor && !isAdmin) {
         return res.status(403).json({ success: false, message: 'Only donors or admin can accept pickup requests.' });
@@ -298,7 +274,6 @@ const updateRequestStatus = async (req, res, next) => {
       request.rejectedAt = new Date();
       request.rejectionReason = rejectionReason || 'Not specified';
       
-      // Revert donation status to Available if no other active approvals
       donation.status = 'Available';
       await donation.save();
 
@@ -408,7 +383,6 @@ const updateRequestStatus = async (req, res, next) => {
       });
     }
 
-    // Update optional pickup details if provided
     if (pickupPersonName) request.pickupDetails.pickupPersonName = pickupPersonName;
     if (pickupPersonPhone) request.pickupDetails.pickupPersonPhone = pickupPersonPhone;
     if (vehicleNumber) request.pickupDetails.vehicleNumber = vehicleNumber;
@@ -436,9 +410,6 @@ const updateRequestStatus = async (req, res, next) => {
   }
 };
 
-// @desc    Assign volunteer to delivery / Claim pickup
-// @route   PUT /api/requests/:id/claim
-// @access  Private (Volunteer or Admin)
 const claimDelivery = async (req, res, next) => {
   try {
     const request = await FoodRequest.findById(req.params.id)

@@ -46,9 +46,6 @@ const protect = async (req, res, next) => {
   }
 };
 
-/**
- * Optional Protect: Attaches req.user if valid token provided, but doesn't block if anonymous
- */
 const optionalProtect = async (req, res, next) => {
   let token;
   if (
@@ -69,7 +66,6 @@ const optionalProtect = async (req, res, next) => {
       req.user = user;
     }
   } catch {
-    // Continue without req.user
   }
   next();
 };

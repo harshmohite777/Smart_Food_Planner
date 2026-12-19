@@ -29,7 +29,6 @@ const seedData = async () => {
 
     console.log('🧹 Existing data wiped.');
 
-    // 1. Create Roles
     console.log('📌 Seeding Roles...');
     const roles = await Role.insertMany([
       {
@@ -52,7 +51,6 @@ const seedData = async () => {
       },
     ]);
 
-    // 2. Create Categories
     console.log('📌 Seeding Categories...');
     const categories = await Category.insertMany([
       { name: 'Cooked Meals', description: 'Freshly prepared rice, curries, roti, biryani, pasta etc.', icon: '🍲', status: 'active' },
@@ -63,9 +61,7 @@ const seedData = async () => {
       { name: 'Grains & Pulses', description: 'Rice bags, wheat flour, lentils, chickpeas, dry rations', icon: '🌾', status: 'active' },
     ]);
 
-    // 3. Create Users
     console.log('📌 Seeding Users...');
-    // Note: Plain password is automatically hashed via userSchema.pre('save')
     const adminUser = new User({
       name: 'Priya Sharma (Admin)',
       email: 'admin@fooddonation.org',
@@ -156,11 +152,9 @@ const seedData = async () => {
     });
     await volunteerUser.save();
 
-    // 4. Create Food Donations
     console.log('📌 Seeding Food Donations...');
     const today = new Date();
     
-    // Future dates
     const expiry1 = new Date(today);
     expiry1.setHours(today.getHours() + 12);
 
@@ -286,7 +280,6 @@ const seedData = async () => {
       },
     ]);
 
-    // 5. Create Food Requests & Pickup Timelines
     console.log('📌 Seeding Food Requests & Pickup Tracking...');
     const req1 = await FoodRequest.create({
       donation: donations[1]._id,
@@ -398,7 +391,6 @@ const seedData = async () => {
       },
     });
 
-    // 6. Create Notifications
     console.log('📌 Seeding Notifications...');
     await Notification.insertMany([
       {
@@ -427,7 +419,6 @@ const seedData = async () => {
       },
     ]);
 
-    // 7. Create Activity Logs
     console.log('📌 Seeding Activity Logs...');
     await ActivityLog.insertMany([
       {
@@ -456,7 +447,6 @@ const seedData = async () => {
       },
     ]);
 
-    // 8. Create Platform Settings
     console.log('📌 Seeding Settings...');
     await Setting.insertMany([
       {

@@ -2,16 +2,12 @@ const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 const { logActivity } = require('../services/logService');
 
-// Helper to generate JWT
 const generateToken = (id) => {
   return jwt.sign({ id }, process.env.JWT_SECRET, {
     expiresIn: process.env.JWT_EXPIRE || '7d',
   });
 };
 
-// @desc    Register a new user
-// @route   POST /api/auth/register
-// @access  Public
 const register = async (req, res, next) => {
   try {
     const {
@@ -27,7 +23,6 @@ const register = async (req, res, next) => {
       pincode,
     } = req.body;
 
-    // Critical Security Check: Public registration MUST NOT allow admin accounts
     if (role === 'admin' || (role && !['donor', 'receiver', 'volunteer'].includes(role))) {
       return res.status(400).json({
         success: false,
@@ -37,7 +32,6 @@ const register = async (req, res, next) => {
 
     const assignedRole = ['receiver', 'volunteer'].includes(role) ? role : 'donor';
 
-    // Check if user already exists
     const existingUser = await User.findOne({ email: email.toLowerCase() });
     if (existingUser) {
       return res.status(400).json({
@@ -61,7 +55,6 @@ const register = async (req, res, next) => {
 
     const token = generateToken(user._id);
 
-    // Record activity log
     await logActivity({
       userId: user._id,
       action: 'USER_REGISTERED',
@@ -81,14 +74,10 @@ const register = async (req, res, next) => {
   }
 };
 
-// @desc    Authenticate user & get token
-// @route   POST /api/auth/login
-// @access  Public
 const login = async (req, res, next) => {
   try {
     const { email, password } = req.body;
 
-    // Check user existence with password field included
     const user = await User.findOne({ email: email.toLowerCase() }).select('+password');
     if (!user) {
       return res.status(401).json({
@@ -97,7 +86,6 @@ const login = async (req, res, next) => {
       });
     }
 
-    // Check password
     const isMatch = await user.matchPassword(password);
     if (!isMatch) {
       return res.status(401).json({
@@ -106,7 +94,6 @@ const login = async (req, res, next) => {
       });
     }
 
-    // Check if user account is blocked
     if (user.status === 'blocked') {
       return res.status(403).json({
         success: false,
@@ -116,7 +103,6 @@ const login = async (req, res, next) => {
 
     const token = generateToken(user._id);
 
-    // Record activity log
     await logActivity({
       userId: user._id,
       action: 'USER_LOGGED_IN',
@@ -136,9 +122,6 @@ const login = async (req, res, next) => {
   }
 };
 
-// @desc    Get currently logged-in user
-// @route   GET /api/auth/me
-// @access  Private
 const getMe = async (req, res, next) => {
   try {
     const user = await User.findById(req.user._id);
@@ -151,9 +134,6 @@ const getMe = async (req, res, next) => {
   }
 };
 
-// @desc    Logout user (client clears token)
-// @route   POST /api/auth/logout
-// @access  Private
 const logout = async (req, res, next) => {
   try {
     if (req.user) {

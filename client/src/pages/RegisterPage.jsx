@@ -95,7 +95,6 @@ const RegisterPage = () => {
           overflow: 'hidden',
         }}
       >
-        {/* Left Forest Brand Panel */}
         <div
           style={{
             background: 'linear-gradient(160deg, var(--forest-950) 0%, var(--forest-700) 100%)',
@@ -149,7 +148,6 @@ const RegisterPage = () => {
           </div>
         </div>
 
-        {/* Right Form Panel */}
         <div style={{ padding: '2.5rem 2.25rem' }}>
           <div style={{ marginBottom: '1.5rem' }}>
             <h2 style={{ fontSize: '1.65rem', fontWeight: 800, color: 'var(--text-main)' }}>Create Account</h2>
@@ -158,7 +156,6 @@ const RegisterPage = () => {
             </p>
           </div>
 
-          {/* Role Switcher */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.65rem', marginBottom: '1.5rem' }}>
             {roleOptions.map((opt) => {
               const RoleIcon = opt.icon;

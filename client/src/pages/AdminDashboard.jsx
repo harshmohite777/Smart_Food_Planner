@@ -56,7 +56,6 @@ const AdminDashboard = () => {
 
   return (
     <DashboardLayout>
-      {/* Top Welcome Banner */}
       <div
         className="card"
         style={{
@@ -99,7 +98,6 @@ const AdminDashboard = () => {
         </div>
       </div>
 
-      {/* KPI Cards Grid */}
       <div className="grid-3" style={{ marginBottom: '1.5rem' }}>
         <StatisticsCard
           title="Total Registered Users"
@@ -124,7 +122,6 @@ const AdminDashboard = () => {
         />
       </div>
 
-      {/* Quick Navigation Panel */}
       <div style={{ marginBottom: '2.5rem' }}>
         <h3 style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '1rem' }}>Administrative Modules</h3>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem' }}>
@@ -202,7 +199,6 @@ const AdminDashboard = () => {
         </div>
       </div>
 
-      {/* Orders & Deliveries Overview Table */}
       <div className="card" style={{ marginBottom: '2rem' }}>
         <div className="card-header">
           <div>
@@ -271,7 +267,6 @@ const AdminDashboard = () => {
         )}
       </div>
 
-      {/* System Activity Stream */}
       {stats?.recentActivities && (
         <div className="card">
           <div className="card-header">

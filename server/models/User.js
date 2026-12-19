@@ -69,7 +69,6 @@ const userSchema = new mongoose.Schema(
       type: String,
       default: '',
     },
-    // Volunteer-specific fields
     serviceAreas: {
       type: [String],
       default: [],
@@ -84,7 +83,6 @@ const userSchema = new mongoose.Schema(
       trim: true,
       default: '',
     },
-    // NGO/Receiver details for smart matching
     ngoDetails: {
       registrationNumber: {
         type: String,
@@ -104,7 +102,6 @@ const userSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-// Hash password before saving
 userSchema.pre('save', async function (next) {
   if (!this.isModified('password')) return next();
   const salt = await bcrypt.genSalt(10);
@@ -112,12 +109,10 @@ userSchema.pre('save', async function (next) {
   next();
 });
 
-// Compare password method
 userSchema.methods.matchPassword = async function (enteredPassword) {
   return await bcrypt.compare(enteredPassword, this.password);
 };
 
-// Remove password from JSON output
 userSchema.methods.toJSON = function () {
   const obj = this.toObject();
   delete obj.password;

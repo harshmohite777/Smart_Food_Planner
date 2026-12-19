@@ -4,13 +4,11 @@ import { AuthProvider } from './context/AuthContext';
 import { NotificationProvider } from './context/NotificationContext';
 import { ToastProvider } from './context/ToastContext';
 
-// Layout & Route Wrappers
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
 import RoleProtectedRoute from './components/RoleProtectedRoute';
 
-// Public Pages
 import HomePage from './pages/HomePage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
@@ -23,24 +21,19 @@ import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsPage from './pages/TermsPage';
 import FAQPage from './pages/FAQPage';
 
-// Authenticated Pages
 import ProfilePage from './pages/ProfilePage';
 import NotificationsPage from './pages/NotificationsPage';
 import PickupTrackingPage from './pages/PickupTrackingPage';
 import RequestsPage from './pages/RequestsPage';
 
-// Donor Pages
 import DonorDashboard from './pages/DonorDashboard';
 import CreateDonationPage from './pages/CreateDonationPage';
 import EditDonationPage from './pages/EditDonationPage';
 
-// Receiver Pages
 import ReceiverDashboard from './pages/ReceiverDashboard';
 
-// Volunteer Pages
 import VolunteerDashboard from './pages/VolunteerDashboard';
 
-// Admin Pages
 import AdminDashboard from './pages/AdminDashboard';
 import AdminUsersPage from './pages/AdminUsersPage';
 import AdminDonationsPage from './pages/AdminDonationsPage';
@@ -60,7 +53,6 @@ function App() {
 
               <div className="main-content">
                 <Routes>
-                  {/* Public Routes */}
                   <Route path="/" element={<HomePage />} />
                   <Route path="/login" element={<LoginPage />} />
                   <Route path="/register" element={<RegisterPage />} />
@@ -72,7 +64,6 @@ function App() {
                   <Route path="/terms" element={<TermsPage />} />
                   <Route path="/faq" element={<FAQPage />} />
 
-                  {/* General Authenticated Routes */}
                   <Route
                     path="/profile"
                     element={
@@ -106,7 +97,6 @@ function App() {
                     }
                   />
 
-                  {/* Donor Protected Routes */}
                   <Route
                     path="/donor-dashboard"
                     element={
@@ -140,7 +130,6 @@ function App() {
                     }
                   />
 
-                  {/* Receiver Protected Routes */}
                   <Route
                     path="/receiver-dashboard"
                     element={
@@ -150,7 +139,6 @@ function App() {
                     }
                   />
 
-                  {/* Volunteer Protected Routes */}
                   <Route
                     path="/volunteer-dashboard"
                     element={
@@ -160,7 +148,6 @@ function App() {
                     }
                   />
 
-                  {/* Admin Protected Routes */}
                   <Route
                     path="/admin"
                     element={
@@ -226,7 +213,6 @@ function App() {
                     }
                   />
 
-                  {/* 404 Fallback */}
                   <Route path="*" element={<NotFoundPage />} />
                 </Routes>
               </div>

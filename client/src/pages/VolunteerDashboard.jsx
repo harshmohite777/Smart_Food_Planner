@@ -25,7 +25,7 @@ const VolunteerDashboard = () => {
   const { showToast } = useToast();
   const [stats, setStats] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState('active'); // 'active' | 'available' | 'delivered'
+  const [activeTab, setActiveTab] = useState('active');
   const [claimingId, setClaimingId] = useState(null);
 
   const fetchData = useCallback(async () => {
@@ -76,7 +76,6 @@ const VolunteerDashboard = () => {
 
   return (
     <DashboardLayout>
-      {/* Welcome Banner */}
       <div
         className="card"
         style={{
@@ -108,7 +107,6 @@ const VolunteerDashboard = () => {
         </Link>
       </div>
 
-      {/* KPI Cards */}
       <div className="grid-3" style={{ marginBottom: '2rem' }}>
         <div style={{ cursor: 'pointer' }} onClick={() => setActiveTab('active')}>
           <StatisticsCard
@@ -139,7 +137,6 @@ const VolunteerDashboard = () => {
         </div>
       </div>
 
-      {/* Section Filter Tabs */}
       <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.75rem' }}>
         <button
           onClick={() => setActiveTab('active')}
@@ -164,7 +161,6 @@ const VolunteerDashboard = () => {
         </button>
       </div>
 
-      {/* TAB 1: ACTIVE DELIVERIES */}
       {activeTab === 'active' && (
         <div className="card" style={{ marginBottom: '2rem' }}>
           <div className="card-header">
@@ -229,7 +225,6 @@ const VolunteerDashboard = () => {
         </div>
       )}
 
-      {/* TAB 2: AVAILABLE PICKUPS */}
       {activeTab === 'available' && (
         <div className="card" style={{ marginBottom: '2rem' }}>
           <div className="card-header">
@@ -304,7 +299,6 @@ const VolunteerDashboard = () => {
         </div>
       )}
 
-      {/* TAB 3: DELIVERED ORDERS */}
       {activeTab === 'delivered' && (
         <div className="card" style={{ marginBottom: '2rem' }}>
           <div className="card-header">
@@ -363,7 +357,6 @@ const VolunteerDashboard = () => {
         </div>
       )}
 
-      {/* Activity Feed */}
       {stats?.recentActivities && stats.recentActivities.length > 0 && (
         <div className="card">
           <div className="card-header">

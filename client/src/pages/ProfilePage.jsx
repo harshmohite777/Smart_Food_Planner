@@ -9,7 +9,7 @@ const ProfilePage = () => {
   const { user, updateUserState, isDonor, isReceiver, isAdmin } = useAuth();
   const { showToast } = useToast();
 
-  const [activeTab, setActiveTab] = useState('profile'); // 'profile' or 'security'
+  const [activeTab, setActiveTab] = useState('profile');
 
   const [profileData, setProfileData] = useState({
     name: user?.name || '',
@@ -89,7 +89,6 @@ const ProfilePage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '840px', margin: '0 auto' }}>
         
-        {/* Header Banner */}
         <div style={{ marginBottom: '2rem' }}>
           <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             Account Management
@@ -102,7 +101,6 @@ const ProfilePage = () => {
           </p>
         </div>
 
-        {/* Tab Switcher */}
         <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '1.75rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '0.5rem' }}>
           <button
             type="button"
@@ -145,7 +143,6 @@ const ProfilePage = () => {
           </button>
         </div>
 
-        {/* TAB 1: Profile Information */}
         {activeTab === 'profile' && (
           <div className="card" style={{ padding: '2rem' }}>
             {profileError && (
@@ -264,7 +261,6 @@ const ProfilePage = () => {
           </div>
         )}
 
-        {/* TAB 2: Change Password */}
         {activeTab === 'security' && (
           <div className="card" style={{ padding: '2rem' }}>
             {passwordError && (

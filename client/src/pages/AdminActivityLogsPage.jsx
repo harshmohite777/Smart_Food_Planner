@@ -44,7 +44,6 @@ const AdminActivityLogsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -58,7 +57,6 @@ const AdminActivityLogsPage = () => {
             </p>
           </div>
 
-          {/* Module Filter Pills */}
           <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
             {modules.map((m) => (
               <button
@@ -73,7 +71,6 @@ const AdminActivityLogsPage = () => {
           </div>
         </div>
 
-        {/* Logs Table */}
         {loading ? (
           <LoadingSpinner text="Fetching audit trail..." />
         ) : logs.length === 0 ? (
@@ -135,7 +132,6 @@ const AdminActivityLogsPage = () => {
           </div>
         )}
 
-        {/* Pagination */}
         <Pagination
           currentPage={pagination.page}
           totalPages={pagination.totalPages}

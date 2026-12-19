@@ -1,6 +1,5 @@
 const mongoose = require('mongoose');
 
-// Helper to generate unique donation ID
 function generateDonationId() {
   const date = new Date();
   const dateStr = date.getFullYear().toString() +
@@ -78,7 +77,6 @@ const foodDonationSchema = new mongoose.Schema(
       enum: ['kg', 'grams', 'litres', 'packets', 'bags', 'pieces', 'meals', 'boxes', 'servings'],
       default: 'servings',
     },
-    // Multi-item donations
     items: {
       type: [donationItemSchema],
       default: [],
@@ -97,7 +95,6 @@ const foodDonationSchema = new mongoose.Schema(
       type: Date,
       required: [true, 'Expiry date is required'],
     },
-    // Donation Method
     donationMethod: {
       type: String,
       enum: ['ngo_pickup', 'self_delivery', 'arrange_pickup', 'choose_ngo', 'need_help'],
@@ -171,7 +168,6 @@ const foodDonationSchema = new mongoose.Schema(
       ],
       default: 'Available',
     },
-    // Recurring donations
     isRecurring: {
       type: Boolean,
       default: false,
@@ -181,12 +177,10 @@ const foodDonationSchema = new mongoose.Schema(
       enum: ['daily', 'weekly', 'biweekly', 'monthly', ''],
       default: '',
     },
-    // Anonymous donation
     isAnonymous: {
       type: Boolean,
       default: false,
     },
-    // Food safety details
     foodSafetyDetails: {
       storageType: {
         type: String,
@@ -208,7 +202,6 @@ const foodDonationSchema = new mongoose.Schema(
         default: '',
       },
     },
-    // Smart matching
     matchedNgo: {
       type: mongoose.Schema.Types.ObjectId,
       ref: 'User',
@@ -218,7 +211,6 @@ const foodDonationSchema = new mongoose.Schema(
   { timestamps: true, collection: 'foodlistings' }
 );
 
-// Indexing for rapid search & filtering
 foodDonationSchema.index({ foodName: 'text', description: 'text', city: 'text' });
 foodDonationSchema.index({ status: 1, expiryDate: 1, city: 1, category: 1 });
 

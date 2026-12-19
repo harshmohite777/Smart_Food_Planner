@@ -4,9 +4,6 @@ const User = require('../models/User');
 const { logActivity } = require('../services/logService');
 const { sendNotification } = require('../services/notificationService');
 
-// @desc    Create new food donation
-// @route   POST /api/donations
-// @access  Private (Donor only)
 const createDonation = async (req, res, next) => {
   try {
     const {
@@ -42,13 +39,11 @@ const createDonation = async (req, res, next) => {
       finalImage = `/uploads/${req.file.filename}`;
     }
 
-    // Parse items if sent as JSON string (multipart form)
     let parsedItems = [];
     if (items) {
       parsedItems = typeof items === 'string' ? JSON.parse(items) : items;
     }
 
-    // Parse foodSafetyDetails if sent as JSON string
     let parsedFoodSafety = {};
     if (foodSafetyDetails) {
       parsedFoodSafety = typeof foodSafetyDetails === 'string' ? JSON.parse(foodSafetyDetails) : foodSafetyDetails;
@@ -110,9 +105,6 @@ const createDonation = async (req, res, next) => {
   }
 };
 
-// @desc    Get all food donations with filtering & search
-// @route   GET /api/donations
-// @access  Public / Authenticated
 const getDonations = async (req, res, next) => {
   try {
     const {
@@ -132,34 +124,28 @@ const getDonations = async (req, res, next) => {
 
     const query = {};
 
-    // Filter by status (default to Available if not specified)
     if (status && status !== 'all') {
       query.status = status;
     } else if (!status) {
       query.status = 'Available';
     }
 
-    // Filter out expired items by default unless explicitly included
     if (includeExpired !== 'true' && query.status === 'Available') {
       query.expiryDate = { $gt: new Date() };
     }
 
-    // Category filter
     if (category && category !== 'all') {
       query.category = category;
     }
 
-    // Food type filter (Veg, Non-Veg, etc.)
     if (foodType && foodType !== 'all') {
       query.foodType = foodType;
     }
 
-    // Donation method filter
     if (donationMethod && donationMethod !== 'all') {
       query.donationMethod = donationMethod;
     }
 
-    // Location filter (city, state, or pickup address)
     const locationTerm = location || city;
     if (locationTerm && locationTerm !== 'all') {
       query.$or = [
@@ -217,9 +203,6 @@ const getDonations = async (req, res, next) => {
   }
 };
 
-// @desc    Get donor's own donations
-// @route   GET /api/donations/my
-// @access  Private (Donor)
 const getMyDonations = async (req, res, next) => {
   try {
     const { status, page = 1, limit = 10 } = req.query;
@@ -239,7 +222,6 @@ const getMyDonations = async (req, res, next) => {
       .skip(skip)
       .limit(limitNum);
 
-    // Attach count of received requests for each donation
     const donationIds = donations.map((d) => d._id);
     const requestCounts = await FoodRequest.aggregate([
       { $match: { donation: { $in: donationIds } } },
@@ -272,9 +254,6 @@ const getMyDonations = async (req, res, next) => {
   }
 };
 
-// @desc    Get single food donation by ID
-// @route   GET /api/donations/:id
-// @access  Public / Authenticated
 const getDonationById = async (req, res, next) => {
   try {
     const donation = await FoodDonation.findById(req.params.id).populate(
@@ -289,7 +268,6 @@ const getDonationById = async (req, res, next) => {
       });
     }
 
-    // If requester is donor or admin, include existing requests
     let requests = [];
     if (
       req.user &&
@@ -310,9 +288,6 @@ const getDonationById = async (req, res, next) => {
   }
 };
 
-// @desc    Update food donation
-// @route   PUT /api/donations/:id
-// @access  Private (Donor / Admin)
 const updateDonation = async (req, res, next) => {
   try {
     let donation = await FoodDonation.findById(req.params.id);
@@ -321,7 +296,6 @@ const updateDonation = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Donation not found' });
     }
 
-    // Verify ownership or admin
     if (donation.donor.toString() !== req.user._id.toString() && req.user.role !== 'admin') {
       return res.status(403).json({
         success: false,
@@ -329,7 +303,6 @@ const updateDonation = async (req, res, next) => {
       });
     }
 
-    // Prevent updates if already Picked Up / Completed
     if (['Picked Up', 'Delivered'].includes(donation.status) && req.user.role !== 'admin') {
       return res.status(400).json({
         success: false,
@@ -341,12 +314,10 @@ const updateDonation = async (req, res, next) => {
       req.body.image = `/uploads/${req.file.filename}`;
     }
 
-    // Parse items if sent as JSON string
     if (req.body.items && typeof req.body.items === 'string') {
       req.body.items = JSON.parse(req.body.items);
     }
 
-    // Parse foodSafetyDetails if sent as JSON string
     if (req.body.foodSafetyDetails && typeof req.body.foodSafetyDetails === 'string') {
       req.body.foodSafetyDetails = JSON.parse(req.body.foodSafetyDetails);
     }
@@ -374,9 +345,6 @@ const updateDonation = async (req, res, next) => {
   }
 };
 
-// @desc    Delete or Cancel food donation
-// @route   DELETE /api/donations/:id
-// @access  Private (Donor / Admin)
 const deleteDonation = async (req, res, next) => {
   try {
     const donation = await FoodDonation.findById(req.params.id);
@@ -393,7 +361,6 @@ const deleteDonation = async (req, res, next) => {
     }
 
     await FoodDonation.findByIdAndDelete(req.params.id);
-    // Also cancel pending requests
     await FoodRequest.updateMany(
       { donation: req.params.id, status: 'Pending' },
       { status: 'Cancelled' }
@@ -416,9 +383,6 @@ const deleteDonation = async (req, res, next) => {
   }
 };
 
-// @desc    Update donation status
-// @route   PUT /api/donations/:id/status
-// @access  Private
 const updateDonationStatus = async (req, res, next) => {
   try {
     const { status } = req.body;
@@ -464,9 +428,6 @@ const updateDonationStatus = async (req, res, next) => {
   }
 };
 
-// @desc    Search nearby NGOs / food banks
-// @route   GET /api/donations/nearby-ngos
-// @access  Private
 const getNearbyNgos = async (req, res, next) => {
   try {
     const { city, pincode, state } = req.query;
@@ -495,9 +456,6 @@ const getNearbyNgos = async (req, res, next) => {
   }
 };
 
-// @desc    Smart match donation to an NGO
-// @route   GET /api/donations/:id/match
-// @access  Private
 const matchDonorToNgo = async (req, res, next) => {
   try {
     const donation = await FoodDonation.findById(req.params.id);
@@ -505,13 +463,11 @@ const matchDonorToNgo = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Donation not found' });
     }
 
-    // Find NGOs in same city first, then same state
     const matchQuery = {
       role: 'receiver',
       status: 'active',
     };
 
-    // Priority 1: Same city
     const cityMatches = await User.find({
       ...matchQuery,
       city: { $regex: donation.city, $options: 'i' },
@@ -519,7 +475,6 @@ const matchDonorToNgo = async (req, res, next) => {
       .select('name organizationName email phone city state pincode ngoDetails')
       .limit(10);
 
-    // Priority 2: Same state (excluding already matched cities)
     const cityIds = cityMatches.map((n) => n._id);
     const stateMatches = await User.find({
       ...matchQuery,
@@ -529,14 +484,11 @@ const matchDonorToNgo = async (req, res, next) => {
       .select('name organizationName email phone city state pincode ngoDetails')
       .limit(5);
 
-    // Score each match
     const scoredMatches = [...cityMatches, ...stateMatches].map((ngo) => {
       let score = 0;
-      // City match = 40 points
       if (ngo.city && donation.city && ngo.city.toLowerCase() === donation.city.toLowerCase()) {
         score += 40;
       }
-      // Food type match = 30 points
       if (
         ngo.ngoDetails &&
         ngo.ngoDetails.foodTypesAccepted &&
@@ -547,17 +499,14 @@ const matchDonorToNgo = async (req, res, next) => {
           score += 30;
         }
       } else {
-        score += 15; // Default score if no preferences set
+        score += 15;
       }
-      // Organization name = 10 points
       if (ngo.organizationName) score += 10;
-      // Pincode match = 20 points
       if (ngo.pincode === donation.pincode) score += 20;
 
       return { ...ngo.toObject(), matchScore: score };
     });
 
-    // Sort by score descending
     scoredMatches.sort((a, b) => b.matchScore - a.matchScore);
 
     res.json({
@@ -570,9 +519,6 @@ const matchDonorToNgo = async (req, res, next) => {
   }
 };
 
-// @desc    Get donation certificate/receipt data
-// @route   GET /api/donations/:id/certificate
-// @access  Private
 const getDonationCertificate = async (req, res, next) => {
   try {
     const donation = await FoodDonation.findById(req.params.id).populate(
@@ -584,7 +530,6 @@ const getDonationCertificate = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'Donation not found' });
     }
 
-    // Only allow certificate for delivered/completed donations or for the donor
     if (
       donation.status !== 'Delivered' &&
       req.user.role !== 'admin' &&

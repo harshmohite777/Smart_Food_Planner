@@ -54,7 +54,6 @@ const AdminReportsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ marginBottom: '2rem' }}>
           <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             System Analytics & Reporting
@@ -67,7 +66,6 @@ const AdminReportsPage = () => {
           </p>
         </div>
 
-        {/* Summary Metric Cards */}
         <div className="grid-4" style={{ marginBottom: '2rem' }}>
           <StatisticsCard
             title="Total Registered Donors"
@@ -99,7 +97,6 @@ const AdminReportsPage = () => {
           />
         </div>
 
-        {/* 2-Column Visual Charts */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(360px, 1fr))', gap: '1.75rem', marginBottom: '2rem' }}>
           <BarChart
             title="Donations Volume by Category"
@@ -114,7 +111,6 @@ const AdminReportsPage = () => {
           />
         </div>
 
-        {/* Geographic Distribution & Top Donors Leaderboard */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(360px, 1fr))', gap: '1.75rem', marginBottom: '2rem' }}>
           
           <BarChart
@@ -124,7 +120,6 @@ const AdminReportsPage = () => {
             valueKey="count"
           />
 
-          {/* Top Donors Leaderboard */}
           <div className="card">
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem' }}>
               <Award size={20} style={{ color: 'var(--amber-600)' }} />

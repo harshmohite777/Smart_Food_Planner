@@ -58,7 +58,6 @@ const HomePage = () => {
 
   return (
     <div className="animate-fade-in">
-      {/* ── HERO SECTION ──────────────────────────────────────────────────────── */}
       <section
         style={{
           position: 'relative',
@@ -78,7 +77,6 @@ const HomePage = () => {
               alignItems: 'center',
             }}
           >
-            {/* Left Content */}
             <div>
               <div
                 style={{
@@ -138,7 +136,6 @@ const HomePage = () => {
                 </Link>
               </div>
 
-              {/* Verified Trust Badges */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', marginTop: '2.25rem', flexWrap: 'wrap' }}>
                 {[
                   '100% Free Service',
@@ -163,7 +160,6 @@ const HomePage = () => {
               </div>
             </div>
 
-            {/* Right Graphic / Live Preview Card */}
             <div style={{ position: 'relative' }}>
               <div
                 className="card"
@@ -242,7 +238,6 @@ const HomePage = () => {
                 </div>
               </div>
 
-              {/* Floating Mini Badge */}
               <div
                 style={{
                   position: 'absolute',
@@ -282,7 +277,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ── IMPACT STATS STRIP ────────────────────────────────────────────────── */}
       <section style={{ padding: '2.75rem 0', background: 'var(--forest-950)', color: '#FAF8F5' }}>
         <div className="container">
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '2rem', textAlign: 'center' }}>
@@ -308,7 +302,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ── HOW IT WORKS ─────────────────────────────────────────────────────── */}
       <section style={{ padding: '5rem 0', background: 'var(--surface-white)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 3.5rem auto' }}>
@@ -409,7 +402,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ── FEATURED RECENT DONATIONS SHOWCASE ────────────────────────────────── */}
       <section style={{ padding: '4.75rem 0', background: 'var(--cream-50)', borderTop: '1px solid var(--border-color)' }}>
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2.25rem', flexWrap: 'wrap', gap: '1rem' }}>
@@ -453,7 +445,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ── FAQ SECTION ──────────────────────────────────────────────────────── */}
       <section style={{ padding: '4.75rem 0', background: 'var(--surface-white)', borderTop: '1px solid var(--border-color)' }}>
         <div className="container" style={{ maxWidth: '800px' }}>
           <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
@@ -503,7 +494,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* ── CALL TO ACTION BANNER ────────────────────────────────────────────── */}
       <section
         style={{
           padding: '4.75rem 0',

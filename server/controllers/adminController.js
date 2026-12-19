@@ -5,9 +5,6 @@ const ActivityLog = require('../models/ActivityLog');
 const Setting = require('../models/Setting');
 const { logActivity } = require('../services/logService');
 
-// @desc    Get all users with search & filters
-// @route   GET /api/admin/users
-// @access  Private (Admin only)
 const getUsers = async (req, res, next) => {
   try {
     const { search, role, status, page = 1, limit = 15 } = req.query;
@@ -52,9 +49,6 @@ const getUsers = async (req, res, next) => {
   }
 };
 
-// @desc    Change user status (active/blocked)
-// @route   PUT /api/admin/users/:id/status
-// @access  Private (Admin only)
 const updateUserStatus = async (req, res, next) => {
   try {
     const { status } = req.body;
@@ -67,7 +61,6 @@ const updateUserStatus = async (req, res, next) => {
       return res.status(404).json({ success: false, message: 'User not found' });
     }
 
-    // Protect against self-blocking
     if (user._id.toString() === req.user._id.toString()) {
       return res.status(400).json({ success: false, message: 'You cannot block your own admin account.' });
     }
@@ -93,9 +86,6 @@ const updateUserStatus = async (req, res, next) => {
   }
 };
 
-// @desc    Delete user
-// @route   DELETE /api/admin/users/:id
-// @access  Private (Admin only)
 const deleteUser = async (req, res, next) => {
   try {
     const user = await User.findById(req.params.id);
@@ -126,12 +116,8 @@ const deleteUser = async (req, res, next) => {
   }
 };
 
-// @desc    Get comprehensive system analytics & reports
-// @route   GET /api/admin/reports
-// @access  Private (Admin only)
 const getReports = async (req, res, next) => {
   try {
-    // 1. Core Summary Numbers
     const totalUsers = await User.countDocuments();
     const totalDonors = await User.countDocuments({ role: 'donor' });
     const totalReceivers = await User.countDocuments({ role: 'receiver' });
@@ -145,25 +131,21 @@ const getReports = async (req, res, next) => {
     const totalRequests = await FoodRequest.countDocuments();
     const completedPickups = await FoodRequest.countDocuments({ status: 'Delivered' });
 
-    // 2. Donations by Category
     const donationsByCategory = await FoodDonation.aggregate([
       { $group: { _id: '$category', count: { $sum: 1 }, totalQuantity: { $sum: '$quantity' } } },
       { $sort: { count: -1 } },
     ]);
 
-    // 3. Donations by City
     const donationsByCity = await FoodDonation.aggregate([
       { $group: { _id: '$city', count: { $sum: 1 } } },
       { $sort: { count: -1 } },
       { $limit: 8 },
     ]);
 
-    // 4. Donations by Food Type
     const donationsByType = await FoodDonation.aggregate([
       { $group: { _id: '$foodType', count: { $sum: 1 } } },
     ]);
 
-    // 5. Monthly Donation Counts (last 6 months)
     const sixMonthsAgo = new Date();
     sixMonthsAgo.setMonth(sixMonthsAgo.getMonth() - 5);
     sixMonthsAgo.setDate(1);
@@ -183,7 +165,6 @@ const getReports = async (req, res, next) => {
       { $sort: { '_id.year': 1, '_id.month': 1 } },
     ]);
 
-    // 6. Top Donors
     const topDonors = await FoodDonation.aggregate([
       { $group: { _id: '$donor', totalDonations: { $sum: 1 } } },
       { $sort: { totalDonations: -1 } },
@@ -233,9 +214,6 @@ const getReports = async (req, res, next) => {
   }
 };
 
-// @desc    Get activity logs
-// @route   GET /api/admin/activity-logs
-// @access  Private (Admin only)
 const getActivityLogs = async (req, res, next) => {
   try {
     const { module: logModule, page = 1, limit = 20 } = req.query;
@@ -268,9 +246,6 @@ const getActivityLogs = async (req, res, next) => {
   }
 };
 
-// @desc    Get platform settings
-// @route   GET /api/admin/settings
-// @access  Private (Admin only)
 const getSettings = async (req, res, next) => {
   try {
     const settings = await Setting.find();
@@ -280,9 +255,6 @@ const getSettings = async (req, res, next) => {
   }
 };
 
-// @desc    Update/Create platform setting
-// @route   PUT /api/admin/settings
-// @access  Private (Admin only)
 const updateSetting = async (req, res, next) => {
   try {
     const { key, value, description } = req.body;

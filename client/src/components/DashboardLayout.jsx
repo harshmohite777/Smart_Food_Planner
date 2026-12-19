@@ -7,7 +7,6 @@ const DashboardLayout = ({ children }) => {
 
   return (
     <div className="dashboard-wrapper">
-      {/* Mobile Sidebar Bar */}
       <div className="sidebar-mobile-bar">
         <button
           type="button"
@@ -24,7 +23,6 @@ const DashboardLayout = ({ children }) => {
         </span>
       </div>
 
-      {/* Mobile Backdrop */}
       {sidebarOpen && (
         <div
           className="sidebar-backdrop"

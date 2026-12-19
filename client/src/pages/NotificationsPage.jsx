@@ -7,7 +7,7 @@ import { Bell, Check, Trash2, CheckCheck, ExternalLink } from 'lucide-react';
 
 const NotificationsPage = () => {
   const { notifications, unreadCount, markAsRead, markAllAsRead, deleteNotification } = useNotifications();
-  const [filter, setFilter] = useState('all'); // 'all', 'unread'
+  const [filter, setFilter] = useState('all');
 
   const filtered = notifications.filter((n) => (filter === 'unread' ? !n.isRead : true));
 
@@ -15,7 +15,6 @@ const NotificationsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '840px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -54,7 +53,6 @@ const NotificationsPage = () => {
           </div>
         </div>
 
-        {/* Notifications List */}
         {filtered.length === 0 ? (
           <EmptyState
             icon={Bell}

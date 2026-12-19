@@ -144,7 +144,6 @@ const FAQPage = () => {
     },
   ];
 
-  // Flatten for search
   const allFaqs = faqCategories.flatMap((cat) =>
     cat.items.map((item) => ({ ...item, category: cat.category, icon: cat.icon }))
   );
@@ -163,7 +162,6 @@ const FAQPage = () => {
 
   return (
     <div>
-      {/* Hero */}
       <section style={{
         background: 'linear-gradient(135deg, #0f172a, #1e293b)',
         color: '#ffffff', padding: '4rem 1.5rem', textAlign: 'center',
@@ -174,7 +172,6 @@ const FAQPage = () => {
           Find answers to common questions about using NourishLink
         </p>
 
-        {/* Search */}
         <div style={{ maxWidth: '500px', margin: '0 auto', position: 'relative' }}>
           <Search size={20} style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', color: '#94a3b8' }} />
           <input
@@ -195,7 +192,6 @@ const FAQPage = () => {
       <section style={{ padding: '3rem 1.5rem', background: 'var(--bg-main)' }}>
         <div className="container" style={{ maxWidth: '820px' }}>
           
-          {/* Search Results */}
           {filteredFaqs && (
             <div style={{ marginBottom: '2rem' }}>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '1.25rem' }}>
@@ -235,7 +231,6 @@ const FAQPage = () => {
             </div>
           )}
 
-          {/* Category Sections */}
           {!filteredFaqs && faqCategories.map((cat, ci) => (
             <div key={ci} style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -282,7 +277,6 @@ const FAQPage = () => {
             </div>
           ))}
 
-          {/* Help Contact */}
           <div className="card" style={{
             padding: '2rem', textAlign: 'center', marginTop: '2rem',
             background: 'linear-gradient(135deg, #ecfdf5, #ffffff)',

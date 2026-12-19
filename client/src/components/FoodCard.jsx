@@ -117,7 +117,6 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
         borderRadius: 'var(--radius-lg)',
       }}
     >
-      {/* Image Banner & Overlays */}
       <div style={{ position: 'relative', height: '190px', background: 'var(--cream-100)', overflow: 'hidden' }}>
         <img
           src={displayImage}
@@ -138,13 +137,11 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
           }}
         />
 
-        {/* Top Badges */}
         <div style={{ position: 'absolute', top: '12px', left: '12px', display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
           {getFoodTypeBadge(foodType)}
           {getStatusBadge(status)}
         </div>
 
-        {/* Quantity Pill */}
         <div
           className="tabular-nums"
           style={{
@@ -165,9 +162,7 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
         </div>
       </div>
 
-      {/* Content Body */}
       <div style={{ padding: '1.25rem', flex: 1, display: 'flex', flexDirection: 'column' }}>
-        {/* Category & Expiry row */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem', gap: '0.5rem' }}>
           <span
             style={{
@@ -195,7 +190,6 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
           </span>
         </div>
 
-        {/* Food Title */}
         <h3
           style={{
             fontSize: '1.12rem',
@@ -211,7 +205,6 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
           {foodName}
         </h3>
 
-        {/* Short Description */}
         <p
           style={{
             fontSize: '0.855rem',
@@ -228,7 +221,6 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
           {description}
         </p>
 
-        {/* Location and Donor info */}
         <div
           style={{
             borderTop: '1px solid var(--border-color)',
@@ -257,7 +249,6 @@ const FoodCard = ({ donation, onRequestClick, isDonorView = false }) => {
           )}
         </div>
 
-        {/* Action Buttons */}
         <div style={{ display: 'flex', gap: '0.55rem' }}>
           <Link
             to={`/donations/${_id}`}

@@ -24,7 +24,6 @@ const Footer = () => {
             marginBottom: '2.75rem',
           }}
         >
-          {/* Brand Col */}
           <div style={{ gridColumn: 'span 1', minWidth: '220px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem', marginBottom: '1rem' }}>
               <div
@@ -92,7 +91,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h4 style={{ color: '#FAF8F5', fontSize: '0.92rem', fontWeight: 700, marginBottom: '1rem' }}>
               Platform
@@ -118,7 +116,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Legal Links */}
           <div>
             <h4 style={{ color: '#FAF8F5', fontSize: '0.92rem', fontWeight: 700, marginBottom: '1rem' }}>
               Legal & Support
@@ -144,7 +141,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact Details */}
           <div>
             <h4 style={{ color: '#FAF8F5', fontSize: '0.92rem', fontWeight: 700, marginBottom: '1rem' }}>
               Get in Touch
@@ -166,7 +162,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div
           style={{
             borderTop: '1px solid rgba(255, 255, 255, 0.1)',

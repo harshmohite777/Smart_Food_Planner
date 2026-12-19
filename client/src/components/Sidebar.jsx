@@ -60,7 +60,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
 
   return (
     <aside className={`dashboard-sidebar ${isOpen ? 'open' : ''}`} aria-label="Dashboard Sidebar">
-      {/* Role Profile summary header */}
       <div
         style={{
           padding: '1.35rem 1.25rem',
@@ -116,9 +115,7 @@ const Sidebar = ({ isOpen = false, onClose }) => {
         </div>
       </div>
 
-      {/* Nav List */}
       <div style={{ padding: '1.15rem 0.75rem', flex: 1 }}>
-        {/* DONOR NAVIGATION */}
         {isDonor && (
           <>
             <div
@@ -151,7 +148,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
           </>
         )}
 
-        {/* RECEIVER / NGO NAVIGATION */}
         {isReceiver && (
           <>
             <div
@@ -178,7 +174,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
           </>
         )}
 
-        {/* VOLUNTEER NAVIGATION */}
         {isVolunteer && (
           <>
             <div
@@ -205,7 +200,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
           </>
         )}
 
-        {/* ADMIN NAVIGATION */}
         {isAdmin && (
           <>
             <div
@@ -247,7 +241,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
           </>
         )}
 
-        {/* GENERAL LINKS */}
         <div
           style={{
             fontSize: '0.68rem',
@@ -268,7 +261,6 @@ const Sidebar = ({ isOpen = false, onClose }) => {
         </NavLink>
       </div>
 
-      {/* Footer info pill in sidebar */}
       <div
         style={{
           padding: '0.9rem 1rem',

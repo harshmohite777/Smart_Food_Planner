@@ -40,7 +40,6 @@ const Navbar = () => {
     localStorage.setItem('theme', theme);
   }, [theme]);
 
-  // Close dropdowns on outside click
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (notifRef.current && !notifRef.current.contains(event.target)) {
@@ -57,7 +56,6 @@ const Navbar = () => {
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [theme]);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setMobileMenuOpen(false);
     setShowNotifications(false);
@@ -83,7 +81,6 @@ const Navbar = () => {
     <nav className="glass-nav" style={{ position: 'sticky', top: 0, zIndex: 100 }}>
       <div className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '72px' }}>
         
-        {/* Brand Logo */}
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', textDecoration: 'none' }}>
           <div
             style={{
@@ -110,7 +107,6 @@ const Navbar = () => {
           </div>
         </Link>
 
-        {/* Desktop Navigation Links */}
         <div style={{ display: 'none', alignItems: 'center', gap: '1.75rem' }} className="desktop-links">
           <Link
             to="/donations"
@@ -193,9 +189,7 @@ const Navbar = () => {
           )}
         </div>
 
-        {/* Right Section: Auth & Notifications */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          {/* Theme Toggle Switcher */}
           <div style={{ position: 'relative' }} ref={themeRef}>
             <button
               onClick={() => setShowThemeMenu(!showThemeMenu)}
@@ -264,7 +258,6 @@ const Navbar = () => {
 
           {isAuthenticated ? (
             <>
-              {/* Notifications Popover */}
               <div style={{ position: 'relative' }} ref={notifRef}>
                 <button
                   onClick={() => setShowNotifications(!showNotifications)}
@@ -302,7 +295,6 @@ const Navbar = () => {
                 )}
               </div>
 
-              {/* User Menu */}
               <div style={{ position: 'relative' }} ref={userMenuRef}>
                 <button
                   onClick={() => setShowUserMenu(!showUserMenu)}
@@ -417,7 +409,6 @@ const Navbar = () => {
             </div>
           )}
 
-          {/* Mobile Menu Toggle Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="btn btn-secondary btn-icon"
@@ -430,7 +421,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
         <div
           style={{
@@ -492,7 +482,6 @@ const Navbar = () => {
         </div>
       )}
 
-      {/* Responsive Inline CSS for toggles */}
       <style>{`
         @media (min-width: 860px) {
           .desktop-links { display: flex !important; }

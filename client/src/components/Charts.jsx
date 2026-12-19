@@ -1,6 +1,5 @@
 import React from 'react';
 
-// Responsive Bar Chart Component
 export const BarChart = ({ data = [], title = 'Donation Statistics', valueKey = 'count', labelKey = '_id' }) => {
   const maxValue = Math.max(...data.map((d) => d[valueKey] || 0), 1);
 
@@ -72,7 +71,6 @@ export const BarChart = ({ data = [], title = 'Donation Statistics', valueKey = 
   );
 };
 
-// SVG Donut Breakdown Component
 export const DonutChart = ({ data = [], title = 'Distribution by Type' }) => {
   const total = data.reduce((sum, item) => sum + (item.count || 0), 0);
   const safeTotal = total || 1;
@@ -103,7 +101,6 @@ export const DonutChart = ({ data = [], title = 'Distribution by Type' }) => {
         </div>
       ) : (
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1.75rem', flexWrap: 'wrap' }}>
-          {/* SVG Ring */}
           <div style={{ position: 'relative', width: `${size}px`, height: `${size}px`, flexShrink: 0, margin: '0 auto' }}>
             <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={{ transform: 'rotate(-90deg)' }}>
               <circle
@@ -158,7 +155,6 @@ export const DonutChart = ({ data = [], title = 'Distribution by Type' }) => {
             </div>
           </div>
 
-          {/* Legend */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', flex: 1, minWidth: '180px' }}>
             {data.map((item, idx) => {
               const percentage = Math.round(((item.count || 0) / safeTotal) * 100);

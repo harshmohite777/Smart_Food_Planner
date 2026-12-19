@@ -25,7 +25,6 @@ const AboutPage = () => {
 
   return (
     <div>
-      {/* Hero Section */}
       <section style={{
         background: 'linear-gradient(135deg, #064e3b 0%, #059669 50%, #10b981 100%)',
         color: '#ffffff',
@@ -61,7 +60,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* Impact Stats */}
       <section style={{ padding: '3rem 1.5rem', background: 'var(--bg-main)' }}>
         <div className="container">
           <div className="grid-4">
@@ -85,7 +83,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* How It Works */}
       <section style={{ padding: '4rem 1.5rem', background: '#ffffff' }}>
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
@@ -114,7 +111,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* Values */}
       <section style={{ padding: '4rem 1.5rem', background: 'var(--bg-main)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
@@ -142,7 +138,6 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* CTA */}
       <section style={{ padding: '4rem 1.5rem', textAlign: 'center', background: 'linear-gradient(135deg, #ecfdf5, #ffffff)' }}>
         <div className="container" style={{ maxWidth: '600px' }}>
           <h2 style={{ fontSize: '1.75rem', fontWeight: 800, marginBottom: '1rem' }}>Ready to Make a Difference?</h2>

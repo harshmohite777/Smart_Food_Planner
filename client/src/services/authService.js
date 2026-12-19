@@ -16,7 +16,6 @@ export const authService = {
       const res = await api.post('/auth/logout');
       return res.data;
     } catch {
-      // Ignore if failed on server, token cleared on client
       return { success: true };
     }
   },

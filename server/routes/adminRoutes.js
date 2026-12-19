@@ -12,7 +12,6 @@ const {
 const { protect } = require('../middleware/auth');
 const { authorize } = require('../middleware/role');
 
-// All admin routes require authentication & admin role
 router.use(protect);
 router.use(authorize('admin'));
 

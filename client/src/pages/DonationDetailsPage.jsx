@@ -41,13 +41,11 @@ const DonationDetailsPage = () => {
   const [requests, setRequests] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Request Modal State
   const [showRequestModal, setShowRequestModal] = useState(false);
   const [requestedQuantity, setRequestedQuantity] = useState(1);
   const [requestMessage, setRequestMessage] = useState('');
   const [submittingRequest, setSubmittingRequest] = useState(false);
 
-  // Delete Modal State
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [deleting, setDeleting] = useState(false);
 
@@ -150,7 +148,6 @@ const DonationDetailsPage = () => {
     <div style={{ padding: '3rem 0', background: 'var(--bg-main)', minHeight: 'calc(100vh - 72px)' }}>
       <div className="container" style={{ maxWidth: '1000px' }}>
         
-        {/* Back Link & Quick Actions */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
           <button
             onClick={() => navigate(-1)}
@@ -178,10 +175,8 @@ const DonationDetailsPage = () => {
           </div>
         </div>
 
-        {/* Main Details Card */}
         <div className="card" style={{ padding: 0, overflow: 'hidden', borderRadius: 'var(--radius-xl)', marginBottom: '2rem' }}>
           
-          {/* Hero Image Banner */}
           <div style={{ position: 'relative', height: '340px', background: '#0f172a' }}>
             <img
               src={displayImage}
@@ -196,7 +191,6 @@ const DonationDetailsPage = () => {
               }}
             />
 
-            {/* Badges on Banner */}
             <div style={{ position: 'absolute', top: '20px', left: '20px', display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
               {donation.donationId && (
                 <span className="badge" style={{ background: 'rgba(0,0,0,0.55)', color: '#fff', border: '1px solid rgba(255,255,255,0.3)', fontFamily: 'var(--font-heading)', letterSpacing: '0.04em' }}>
@@ -216,7 +210,6 @@ const DonationDetailsPage = () => {
               {donation.isRecurring && <span className="badge badge-scheduled">🔄 Recurring</span>}
             </div>
 
-            {/* Bottom Title on Banner */}
             <div style={{ position: 'absolute', bottom: '24px', left: '24px', right: '24px', color: '#ffffff' }}>
               <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 800, color: '#ffffff', lineHeight: 1.2 }}>
                 {donation.foodName}
@@ -233,10 +226,8 @@ const DonationDetailsPage = () => {
             </div>
           </div>
 
-          {/* Details Body */}
           <div style={{ padding: '2.5rem 2rem' }}>
             
-            {/* Description */}
             <div style={{ marginBottom: '2rem' }}>
               <h3 style={{ fontSize: '1.2rem', fontWeight: 700, marginBottom: '0.75rem' }}>About this Food Donation</h3>
               <p style={{ fontSize: '1rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
@@ -244,7 +235,6 @@ const DonationDetailsPage = () => {
               </p>
             </div>
 
-            {/* Multi-Item Breakdown */}
             {donation.items && donation.items.length > 0 && (
               <div style={{ marginBottom: '2rem' }}>
                 <h3 style={{ fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
@@ -264,7 +254,6 @@ const DonationDetailsPage = () => {
               </div>
             )}
 
-            {/* Donation Method */}
             {donation.donationMethod && (
               <div style={{ marginBottom: '2rem', padding: '1rem 1.25rem', background: 'var(--sky-50)', border: '1px solid var(--sky-200)', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.9rem', color: 'var(--sky-800)' }}>
@@ -276,7 +265,6 @@ const DonationDetailsPage = () => {
               </div>
             )}
 
-            {/* Specs Grid */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem', marginBottom: '2.5rem', background: 'var(--bg-main)', padding: '1.5rem', borderRadius: 'var(--radius-lg)', border: '1px solid var(--border-color)' }}>
               
               <div>
@@ -309,7 +297,6 @@ const DonationDetailsPage = () => {
 
             </div>
 
-            {/* Food Safety Details */}
             {donation.foodSafetyDetails && (donation.foodSafetyDetails.storageType || donation.foodSafetyDetails.allergens) && (
               <div style={{ marginBottom: '2.5rem', padding: '1.25rem 1.5rem', background: '#f0fdf4', border: '1px solid var(--primary-200)', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.95rem', color: 'var(--primary-800)', marginBottom: '0.75rem' }}>
@@ -332,7 +319,6 @@ const DonationDetailsPage = () => {
               </div>
             )}
 
-            {/* Special Instructions */}
             {donation.specialInstructions && (
               <div style={{ marginBottom: '2.5rem', padding: '1rem 1.25rem', background: 'var(--amber-50)', border: '1px solid var(--amber-200)', borderRadius: 'var(--radius-md)', color: 'var(--amber-800)' }}>
                 <div style={{ fontWeight: 700, display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.9rem' }}>
@@ -342,10 +328,8 @@ const DonationDetailsPage = () => {
               </div>
             )}
 
-            {/* Two Column: Pickup Address & Donor Details */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', marginBottom: '2.5rem' }}>
               
-              {/* Pickup Address Card */}
               <div style={{ padding: '1.5rem', background: '#ffffff', border: '1px solid var(--border-color)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 700, fontSize: '1rem', marginBottom: '0.75rem', color: 'var(--text-main)' }}>
                   <MapPin size={18} style={{ color: 'var(--primary-600)' }} /> Pickup Location
@@ -357,7 +341,6 @@ const DonationDetailsPage = () => {
                 </div>
               </div>
 
-              {/* Donor Contact Card */}
               <div style={{ padding: '1.5rem', background: '#ffffff', border: '1px solid var(--border-color)', borderRadius: 'var(--radius-lg)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 700, fontSize: '1rem', marginBottom: '0.75rem', color: 'var(--text-main)' }}>
                   <Building2 size={18} style={{ color: 'var(--sky-600)' }} /> {donation.isAnonymous ? 'Anonymous Donor' : 'Donor Organization'}
@@ -377,7 +360,6 @@ const DonationDetailsPage = () => {
 
             </div>
 
-            {/* Download Certificate for Completed Donations */}
             {donation.status === 'Delivered' && (isOwner || isAdmin) && (
               <div style={{ marginBottom: '2rem', padding: '1.25rem 1.5rem', background: 'linear-gradient(135deg, #eef2ff, #ffffff)', border: '1px solid var(--indigo-200)', borderRadius: 'var(--radius-md)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -409,7 +391,6 @@ const DonationDetailsPage = () => {
               </div>
             )}
 
-            {/* Request CTA for NGOs */}
             {donation.status === 'Available' && (
               <div style={{ textAlign: 'center', paddingTop: '1.5rem', borderTop: '1px solid var(--border-color)' }}>
                 <button
@@ -428,7 +409,6 @@ const DonationDetailsPage = () => {
           </div>
         </div>
 
-        {/* Existing Requests Section (Visible to Donor / Admin) */}
         {requests && requests.length > 0 && (
           <div className="card" style={{ marginBottom: '2rem' }}>
             <h3 style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '1rem' }}>
@@ -474,7 +454,6 @@ const DonationDetailsPage = () => {
 
       </div>
 
-      {/* Submit Request Modal */}
       <Modal
         isOpen={showRequestModal}
         onClose={() => setShowRequestModal(false)}
@@ -534,7 +513,6 @@ const DonationDetailsPage = () => {
         </form>
       </Modal>
 
-      {/* Delete Confirmation Modal */}
       <ConfirmationModal
         isOpen={showDeleteModal}
         onClose={() => setShowDeleteModal(false)}

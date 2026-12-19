@@ -4,7 +4,7 @@ const StatisticsCard = ({
   title,
   value,
   icon: Icon,
-  variant = 'primary', // 'primary', 'amber', 'indigo', 'sky', 'rose'
+  variant = 'primary',
   subtext,
   trend,
 }) => {

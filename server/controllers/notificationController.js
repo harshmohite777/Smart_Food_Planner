@@ -1,8 +1,5 @@
 const Notification = require('../models/Notification');
 
-// @desc    Get user notifications & unread count
-// @route   GET /api/notifications
-// @access  Private
 const getNotifications = async (req, res, next) => {
   try {
     const notifications = await Notification.find({ user: req.user._id })
@@ -24,9 +21,6 @@ const getNotifications = async (req, res, next) => {
   }
 };
 
-// @desc    Mark notification as read
-// @route   PUT /api/notifications/:id/read
-// @access  Private
 const markAsRead = async (req, res, next) => {
   try {
     const notification = await Notification.findOneAndUpdate(
@@ -48,9 +42,6 @@ const markAsRead = async (req, res, next) => {
   }
 };
 
-// @desc    Mark all notifications as read
-// @route   PUT /api/notifications/read-all
-// @access  Private
 const markAllAsRead = async (req, res, next) => {
   try {
     await Notification.updateMany({ user: req.user._id, isRead: false }, { isRead: true });
@@ -64,9 +55,6 @@ const markAllAsRead = async (req, res, next) => {
   }
 };
 
-// @desc    Delete a notification
-// @route   DELETE /api/notifications/:id
-// @access  Private
 const deleteNotification = async (req, res, next) => {
   try {
     await Notification.findOneAndDelete({ _id: req.params.id, user: req.user._id });

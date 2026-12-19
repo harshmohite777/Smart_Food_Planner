@@ -32,7 +32,7 @@ export const NotificationProvider = ({ children }) => {
     if (isAuthenticated) {
       const interval = setInterval(() => {
         fetchNotifications();
-      }, 30000); // 30s background check
+      }, 30000);
       return () => clearInterval(interval);
     }
   }, [fetchNotifications, isAuthenticated]);

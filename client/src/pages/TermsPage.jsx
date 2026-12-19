@@ -118,7 +118,6 @@ Violations may result in immediate account suspension or termination.`,
 
       <section style={{ padding: '3rem 1.5rem', background: 'var(--bg-main)' }}>
         <div className="container" style={{ maxWidth: '820px' }}>
-          {/* Legal Disclaimer */}
           <div style={{
             background: 'var(--amber-50)', border: '1px solid var(--amber-500)',
             borderRadius: 'var(--radius-md)', padding: '1.25rem 1.5rem',

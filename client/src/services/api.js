@@ -22,7 +22,6 @@ const api = axios.create({
   },
 });
 
-  // Request interceptor: Attach JWT token if available
   api.interceptors.request.use(
     (config) => {
       const token = localStorage.getItem('sfd_token');
@@ -34,12 +33,10 @@ const api = axios.create({
     (error) => Promise.reject(error)
   );
 
-  // Response interceptor: Global error handler
   api.interceptors.response.use(
     (response) => response,
     (error) => {
       if (error.response && error.response.status === 401) {
-        // If 401 and token exists, token expired
         if (localStorage.getItem('sfd_token')) {
           localStorage.removeItem('sfd_token');
           localStorage.removeItem('sfd_user');

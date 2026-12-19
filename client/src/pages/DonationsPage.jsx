@@ -32,7 +32,6 @@ const DonationsPage = () => {
     page: 1,
   });
 
-  // Request Modal State
   const [selectedDonation, setSelectedDonation] = useState(null);
   const [showRequestModal, setShowRequestModal] = useState(false);
   const [requestedQuantity, setRequestedQuantity] = useState(1);
@@ -140,7 +139,6 @@ const DonationsPage = () => {
     <div style={{ padding: '3rem 0', background: 'var(--bg-main)', minHeight: 'calc(100vh - 72px)' }}>
       <div className="container">
         
-        {/* Page Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
@@ -161,22 +159,18 @@ const DonationsPage = () => {
           )}
         </div>
 
-        {/* Search Bar */}
         <div style={{ marginBottom: '1.25rem' }}>
           <SearchBar onSearch={handleSearch} placeholder="Search by food name, category, or city..." defaultValue={filters.search} />
         </div>
 
-        {/* Filter Panel */}
         <FilterPanel filters={filters} onFilterChange={handleFilterChange} onReset={handleResetFilters} />
 
-        {/* Results Counter */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', fontSize: '0.875rem', color: 'var(--text-muted)' }}>
           <span>
             Showing <strong>{donations.length}</strong> of <strong>{pagination.totalItems}</strong> food listings
           </span>
         </div>
 
-        {/* Listings Grid */}
         {loading ? (
           <LoadingSpinner text="Fetching available food donations..." />
         ) : donations.length === 0 ? (
@@ -203,7 +197,6 @@ const DonationsPage = () => {
           </div>
         )}
 
-        {/* Pagination */}
         <Pagination
           currentPage={pagination.page}
           totalPages={pagination.totalPages}
@@ -212,7 +205,6 @@ const DonationsPage = () => {
 
       </div>
 
-      {/* Request Food Modal */}
       {selectedDonation && (
         <Modal
           isOpen={showRequestModal}

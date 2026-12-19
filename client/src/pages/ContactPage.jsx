@@ -29,7 +29,6 @@ const ContactPage = () => {
 
   return (
     <div>
-      {/* Hero */}
       <section style={{
         background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)',
         color: '#ffffff',
@@ -49,7 +48,6 @@ const ContactPage = () => {
         <div className="container" style={{ maxWidth: '1000px' }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2.5rem' }}>
             
-            {/* Contact Form */}
             <div className="card" style={{ padding: '2rem' }}>
               <h2 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '1.5rem' }}>Send a Message</h2>
 
@@ -88,7 +86,6 @@ const ContactPage = () => {
               </form>
             </div>
 
-            {/* Contact Info Cards */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
               {contactInfo.map((info, i) => (
                 <div key={i} className="card" style={{ padding: '1.5rem', display: 'flex', alignItems: 'center', gap: '1.25rem' }}>
@@ -107,7 +104,6 @@ const ContactPage = () => {
                 </div>
               ))}
 
-              {/* Map Placeholder */}
               <div className="card" style={{
                 padding: '0', overflow: 'hidden', flex: 1, minHeight: '200px',
                 background: 'linear-gradient(135deg, #f0fdf4, #e0f2fe)',

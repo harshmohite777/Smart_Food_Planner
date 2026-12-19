@@ -65,12 +65,10 @@ const CreateDonationPage = () => {
   const tomorrow = new Date();
   tomorrow.setDate(tomorrow.getDate() + 1);
 
-  // Step 1: Food Items
   const [items, setItems] = useState([
     { itemName: '', category: 'Cooked Food', quantity: '', unit: 'kg' },
   ]);
 
-  // Step 2: Food Details
   const [details, setDetails] = useState({
     foodType: 'Veg',
     preparationDate: new Date().toISOString().split('T')[0],
@@ -84,10 +82,8 @@ const CreateDonationPage = () => {
   });
   const [imageFile, setImageFile] = useState(null);
 
-  // Step 3: Donation Method
   const [donationMethod, setDonationMethod] = useState('ngo_pickup');
 
-  // Step 4: Pickup/Delivery
   const [pickup, setPickup] = useState({
     pickupDate: new Date().toISOString().split('T')[0],
     pickupTime: '03:00 PM - 06:00 PM',
@@ -100,14 +96,12 @@ const CreateDonationPage = () => {
     contactPhone: user?.phone || '',
   });
 
-  // Step 5: Additional options
   const [options, setOptions] = useState({
     isRecurring: false,
     recurringFrequency: '',
     isAnonymous: false,
   });
 
-  // --- Item Handlers ---
   const addItem = () => {
     setItems([...items, { itemName: '', category: 'Cooked Food', quantity: '', unit: 'kg' }]);
   };
@@ -124,7 +118,6 @@ const CreateDonationPage = () => {
     setItems(updated);
   };
 
-  // --- Navigation ---
   const canGoNext = () => {
     if (step === 0) {
       return items.every((it) => it.itemName.trim() && it.quantity > 0);
@@ -154,7 +147,6 @@ const CreateDonationPage = () => {
     }
   };
 
-  // --- Submit ---
   const handleSubmit = async () => {
     try {
       setLoading(true);
@@ -233,7 +225,6 @@ const CreateDonationPage = () => {
     }
   };
 
-  // --- Step Rendering ---
   const cardStyle = { padding: '2rem' };
   const sectionTitle = (text) => (
     <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1.25rem', color: 'var(--text-main)' }}>{text}</h3>
@@ -325,7 +316,6 @@ const CreateDonationPage = () => {
         <input type="date" className="form-input" value={details.expiryDate} onChange={(e) => setDetails({ ...details, expiryDate: e.target.value })} required />
       </div>
 
-      {/* Food Safety */}
       <div style={{
         border: '1px solid var(--border-color)', borderRadius: 'var(--radius-md)',
         padding: '1.25rem', marginTop: '0.5rem', marginBottom: '1.25rem', background: 'var(--bg-main)',
@@ -493,7 +483,6 @@ const CreateDonationPage = () => {
       <div className="card" style={cardStyle}>
         {sectionTitle('Review & Confirm Your Donation')}
 
-        {/* Additional options */}
         <div style={{
           border: '1px solid var(--border-color)', borderRadius: 'var(--radius-md)',
           padding: '1.25rem', marginBottom: '1.5rem', background: 'var(--bg-main)',
@@ -522,9 +511,7 @@ const CreateDonationPage = () => {
           )}
         </div>
 
-        {/* Summary */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-          {/* Items Summary */}
           <div style={{ border: '1px solid var(--border-color)', borderRadius: 'var(--radius-md)', overflow: 'hidden' }}>
             <div style={{ background: 'var(--primary-50)', padding: '0.75rem 1.25rem', fontWeight: 700, fontSize: '0.9rem', color: 'var(--primary-800)' }}>
               🍱 Food Items ({items.length})
@@ -541,7 +528,6 @@ const CreateDonationPage = () => {
             </div>
           </div>
 
-          {/* Details */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
             {[
               { label: 'Food Type', value: details.foodType },
@@ -560,7 +546,6 @@ const CreateDonationPage = () => {
             ))}
           </div>
 
-          {/* Badges */}
           <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
             {options.isRecurring && <span className="badge badge-scheduled">🔄 Recurring ({options.recurringFrequency})</span>}
             {options.isAnonymous && <span className="badge badge-pending">🕶️ Anonymous</span>}
@@ -577,7 +562,6 @@ const CreateDonationPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '800px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -592,7 +576,6 @@ const CreateDonationPage = () => {
           </button>
         </div>
 
-        {/* Step Progress Bar */}
         <div style={{ display: 'flex', alignItems: 'center', marginBottom: '2rem', gap: '0', overflow: 'hidden', background: 'var(--bg-card)', border: '1px solid var(--border-color)', borderRadius: 'var(--radius-lg)', padding: '0.75rem 1rem' }}>
           {STEPS.map((s, i) => {
             const Icon = s.icon;
@@ -631,7 +614,6 @@ const CreateDonationPage = () => {
           })}
         </div>
 
-        {/* Error */}
         {error && (
           <div style={{
             background: 'var(--rose-50)', color: 'var(--rose-600)', border: '1px solid var(--rose-200)',
@@ -641,12 +623,10 @@ const CreateDonationPage = () => {
           </div>
         )}
 
-        {/* Step Content */}
         <div className="animate-fade-in" key={step}>
           {stepRenderers[step]()}
         </div>
 
-        {/* Navigation Buttons */}
         <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '1.5rem', gap: '1rem' }}>
           {step > 0 ? (
             <button onClick={prevStep} className="btn btn-secondary" style={{ gap: '0.4rem' }}>

@@ -19,7 +19,6 @@ const AdminDonationsPage = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [pagination, setPagination] = useState({ page: 1, totalPages: 1, totalItems: 0 });
 
-  // Delete modal state
   const [selectedDonation, setSelectedDonation] = useState(null);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [deleting, setDeleting] = useState(false);
@@ -81,7 +80,6 @@ const AdminDonationsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -109,12 +107,10 @@ const AdminDonationsPage = () => {
           </div>
         </div>
 
-        {/* Search Bar */}
         <div style={{ marginBottom: '1.5rem' }}>
           <SearchBar onSearch={setSearchTerm} placeholder="Search food title, city, or description..." />
         </div>
 
-        {/* Listings Table */}
         {loading ? (
           <LoadingSpinner text="Loading food records..." />
         ) : donations.length === 0 ? (
@@ -202,7 +198,6 @@ const AdminDonationsPage = () => {
           </div>
         )}
 
-        {/* Pagination */}
         <Pagination
           currentPage={pagination.page}
           totalPages={pagination.totalPages}
@@ -211,7 +206,6 @@ const AdminDonationsPage = () => {
 
       </div>
 
-      {/* Delete Confirmation Modal */}
       <ConfirmationModal
         isOpen={showDeleteModal}
         onClose={() => setShowDeleteModal(false)}

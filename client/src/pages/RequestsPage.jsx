@@ -31,7 +31,6 @@ const RequestsPage = () => {
   const [statusFilter, setStatusFilter] = useState('all');
   const [pagination, setPagination] = useState({ page: 1, totalPages: 1, totalItems: 0 });
 
-  // Modal actions
   const [selectedReq, setSelectedReq] = useState(null);
   const [showApproveModal, setShowApproveModal] = useState(false);
   const [showRejectModal, setShowRejectModal] = useState(false);
@@ -135,7 +134,6 @@ const RequestsPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
         
-        {/* Header & Status Filter Pills */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -153,7 +151,6 @@ const RequestsPage = () => {
             </p>
           </div>
 
-          {/* Status Filters */}
           <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
             {['all', 'Pending', 'Accepted', 'Picked Up', 'Delivered', 'Rejected', 'Cancelled'].map((st) => (
               <button
@@ -168,7 +165,6 @@ const RequestsPage = () => {
           </div>
         </div>
 
-        {/* Requests Table / Cards */}
         {loading ? (
           <LoadingSpinner text="Fetching requests..." />
         ) : requests.length === 0 ? (
@@ -206,7 +202,6 @@ const RequestsPage = () => {
                     </div>
                   </div>
 
-                  {/* Actions according to role */}
                   <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
                     {(isDonor || isAdmin) && req.status === 'Pending' && (
                       <>
@@ -266,7 +261,6 @@ const RequestsPage = () => {
                   </div>
                 </div>
 
-                {/* Message / Details Section */}
                 <div style={{ background: 'var(--bg-main)', padding: '0.85rem 1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-color)', fontSize: '0.875rem' }}>
                   <div style={{ fontWeight: 600, color: 'var(--text-main)', marginBottom: '0.2rem' }}>
                     {isDonor ? `Distribution Note from ${req.receiver?.organizationName || req.receiver?.name}:` : 'Distribution Plan / Note:'}
@@ -274,7 +268,6 @@ const RequestsPage = () => {
                   <p style={{ color: 'var(--text-muted)' }}>"{req.message}"</p>
                 </div>
 
-                {/* Bottom party summary */}
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '1rem', paddingTop: '0.75rem', borderTop: '1px solid var(--border-color)', fontSize: '0.8rem', color: 'var(--text-muted)', flexWrap: 'wrap', gap: '0.75rem' }}>
                   <div style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap' }}>
                     <span>Donor: <strong>{req.donation?.donor?.organizationName || req.donation?.donor?.name}</strong> ({req.donation?.donor?.phone})</span>
@@ -290,7 +283,6 @@ const RequestsPage = () => {
           </div>
         )}
 
-        {/* Pagination */}
         <Pagination
           currentPage={pagination.page}
           totalPages={pagination.totalPages}
@@ -299,7 +291,6 @@ const RequestsPage = () => {
 
       </div>
 
-      {/* Confirmation Modal: Approve */}
       <ConfirmationModal
         isOpen={showApproveModal}
         onClose={() => setShowApproveModal(false)}
@@ -310,7 +301,6 @@ const RequestsPage = () => {
         loading={actionLoading}
       />
 
-      {/* Decline Modal with reason */}
       <Modal
         isOpen={showRejectModal}
         onClose={() => setShowRejectModal(false)}
@@ -336,7 +326,6 @@ const RequestsPage = () => {
         </div>
       </Modal>
 
-      {/* Cancel Request Modal */}
       <ConfirmationModal
         isOpen={showCancelModal}
         onClose={() => setShowCancelModal(false)}

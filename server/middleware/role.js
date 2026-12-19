@@ -1,7 +1,3 @@
-/**
- * Role-Based Access Control middleware
- * @param  {...string} roles - Allowed roles (e.g. 'donor', 'receiver', 'admin')
- */
 const authorize = (...roles) => {
   return (req, res, next) => {
     if (!req.user) {

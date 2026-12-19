@@ -19,7 +19,6 @@ const AdminUsersPage = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [pagination, setPagination] = useState({ page: 1, totalPages: 1, totalItems: 0 });
 
-  // Delete modal state
   const [selectedUser, setSelectedUser] = useState(null);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const [deleting, setDeleting] = useState(false);
@@ -83,7 +82,6 @@ const AdminUsersPage = () => {
     <DashboardLayout>
       <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
         
-        {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '2rem', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--primary-600)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -111,12 +109,10 @@ const AdminUsersPage = () => {
           </div>
         </div>
 
-        {/* Search */}
         <div style={{ marginBottom: '1.5rem' }}>
           <SearchBar onSearch={setSearchTerm} placeholder="Search users by name, email, organization, or phone..." />
         </div>
 
-        {/* Users Table */}
         {loading ? (
           <LoadingSpinner text="Fetching user accounts..." />
         ) : users.length === 0 ? (
@@ -222,7 +218,6 @@ const AdminUsersPage = () => {
           </div>
         )}
 
-        {/* Pagination */}
         <Pagination
           currentPage={pagination.page}
           totalPages={pagination.totalPages}
@@ -231,7 +226,6 @@ const AdminUsersPage = () => {
 
       </div>
 
-      {/* Delete User Modal */}
       <ConfirmationModal
         isOpen={showDeleteModal}
         onClose={() => setShowDeleteModal(false)}

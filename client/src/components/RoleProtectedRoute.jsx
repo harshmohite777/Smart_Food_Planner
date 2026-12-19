@@ -16,7 +16,6 @@ const RoleProtectedRoute = ({ children, allowedRoles = [] }) => {
   }
 
   if (allowedRoles.length > 0 && !allowedRoles.includes(user?.role)) {
-    // If not authorized for this specific role, redirect to appropriate home or dashboard
     if (user?.role === 'admin') return <Navigate to="/admin" replace />;
     if (user?.role === 'donor') return <Navigate to="/donor-dashboard" replace />;
     if (user?.role === 'receiver') return <Navigate to="/receiver-dashboard" replace />;
