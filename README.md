@@ -214,7 +214,7 @@ When using the startup seeder (`startupSeed.js`) or full seeder (`npm run seed`)
 
 ### Short Demonstration
 
-https://github.com/user-attachments/assets/f9681cfc-9688-4c3c-8d60-bb237fbf1cec
+https://github.com/user-attachments/assets/6203217f-c494-4664-96da-437586d57195
 
 ---
 
